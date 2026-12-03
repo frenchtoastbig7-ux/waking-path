@@ -1,0 +1,1 @@
+Fixes: wording slips on six guide pages and an unverified puzzle step now marked as such; a note you are editing survives rotation; screens no longer miss an update after a save; editing a playthrough can't create a duplicate; a stopped AI answer no longer removes the next one.

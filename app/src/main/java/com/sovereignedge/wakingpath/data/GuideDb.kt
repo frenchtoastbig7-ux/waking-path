@@ -7,6 +7,7 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.channels.BufferOverflow
 import kotlinx.coroutines.flow.MutableSharedFlow
 import kotlinx.coroutines.flow.conflate
 import kotlinx.coroutines.flow.map
@@ -218,7 +219,9 @@ private class GuideDb(context: Context) : SQLiteOpenHelper(context, "guide.db", 
 class Repo(context: Context) {
     private val helper = GuideDb(context.applicationContext)
     private val db get() = helper.writableDatabase
-    private val changes = MutableSharedFlow<Unit>(extraBufferCapacity = 1)
+    // Dropping the oldest keeps tryEmit from ever failing: a write that lands while one screen is still querying must
+    // still reach the screens that are idle, and every signal means the same thing ("query again").
+    private val changes = MutableSharedFlow<Unit>(extraBufferCapacity = 1, onBufferOverflow = BufferOverflow.DROP_OLDEST)
 
     private fun changed() {
         changes.tryEmit(Unit)

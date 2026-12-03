@@ -65,6 +65,8 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -338,6 +340,8 @@ private fun NetworkCanvas(
 
     Canvas(
         modifier
+            // The drawing has no per-place controls for a screen reader; say where the same places can be opened.
+            .semantics { contentDescription = "Network map, a drawing of ${graph.nodes.size} places. The same places are listed under Explore." }
             .pointerInput(graph) {
                 detectTransformGestures { centroid, delta, factor, _ ->
                     val next = (zoom * factor).coerceIn(0.25f, 3f)

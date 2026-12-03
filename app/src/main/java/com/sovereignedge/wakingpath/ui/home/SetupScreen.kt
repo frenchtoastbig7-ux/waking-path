@@ -216,7 +216,8 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
             Row(Modifier.fillMaxWidth().padding(vertical = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 if (step > 0) OutlinedButton(onClick = { step-- }, modifier = Modifier.weight(1f).height(52.dp)) { Text("Back") }
                 Button(
-                    enabled = !saving && (step > 0 || name.isNotBlank()),
+                    // An existing playthrough must be loaded before it can be saved over, or a new one would be made instead.
+                    enabled = !saving && (isNew || loaded != null) && (step > 0 || name.isNotBlank()),
                     modifier = Modifier.weight(2f).height(52.dp),
                     onClick = {
                         if (step < STEPS - 1) step++ else if (!saving) scope.launch {

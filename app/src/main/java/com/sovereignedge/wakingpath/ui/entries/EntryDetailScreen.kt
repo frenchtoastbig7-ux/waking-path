@@ -230,7 +230,8 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
 /** The page text as plain Markdown, for the player to write or correct. */
 @Composable
 private fun NotesDialog(initial: String, onDismiss: () -> Unit, onSave: (String) -> Unit) {
-    var text by remember { mutableStateOf(initial) }
+    // Saveable, so a half-written note survives a rotation.
+    var text by rememberSaveable { mutableStateOf(initial) }
     AlertDialog(
         onDismissRequest = onDismiss,
         title = { Text("NOTES") },

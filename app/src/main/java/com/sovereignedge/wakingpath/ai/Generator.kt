@@ -80,9 +80,12 @@ class Generator(
     fun send(question: String) {
         // One answer at a time: a second question while one is streaming would have the old stream fill its bubble.
         if (jobs[ASK]?.isActive == true) return
+        // A stopped answer may still be closing its stream: its empty bubble goes now, so the new one is the only one.
+        _chat.update { list -> list.filterNot { it.isEmptyAnswer() } }
         val history = _chat.value.filterNot { it.notice }
         _chat.update { it + ChatMessage(true, question) + ChatMessage(false, "") }
         run(ASK, "Thinking…") { report ->
+            val mine = currentCoroutineContext()[Job]
             val turns = history.map { Turn(it.isUser, it.text) } + Turn(true, question)
             val snapshot = settings.current
             // Questions are answered for the active playthrough: its play style, build and how far the player is.
@@ -103,7 +106,9 @@ class Generator(
                 }
             } finally {
                 // An answer that never got any text (an error or an early stop) shouldn't stay as an empty bubble.
-                _chat.update { list -> list.filterNot { !it.isUser && !it.notice && it.text.isBlank() } }
+                // Only while this job still owns the chat: after a stop, a newer question's bubble is not ours to remove.
+                val owner = jobs[ASK]
+                if (owner == null || owner === mine) _chat.update { list -> list.filterNot { it.isEmptyAnswer() } }
             }
         }
     }
@@ -112,6 +117,8 @@ class Generator(
         cancel(ASK)
         _chat.value = emptyList()
     }
+
+    private fun ChatMessage.isEmptyAnswer() = !isUser && !notice && text.isBlank()
 
     private fun replaceLastAnswer(change: (String) -> String) = _chat.update { list ->
         val index = list.indexOfLast { !it.isUser && !it.notice }
