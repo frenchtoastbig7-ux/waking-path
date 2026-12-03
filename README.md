@@ -12,6 +12,16 @@ something is not known yet, and nothing in it was taken from the game's files.
 
 > Not affiliated with, endorsed by or sponsored by NightCat Studios. Project DeepWeb: Eternal Nightmare is the property of its owners.
 
+## On the onion
+
+Because a guide to a game about the deep web ought to have one: both guides, as web pages and as app downloads, are
+also on a Tor onion address. Open it in [Tor Browser](https://www.torproject.org/download/):
+
+    http://deepweb6tagkr7ggp6ryrvsb42ec5mjr6rlaprksqxudyedtqwbuetqd.onion
+
+The door is locked. Getting in is a small puzzle in the spirit of the games, with hints if you want them. It guards
+nothing secret; everything behind it is also in this repository and its releases.
+
 ## What it does
 
 - **Network (home).** The game's sites, servers, files and programs drawn as a graph, one chapter at a time (Tutorial,
