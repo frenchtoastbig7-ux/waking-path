@@ -1,0 +1,26 @@
+Waking Path is an unofficial, fan-made companion for Project DeepWeb: Eternal Nightmare. The guide is built in and works offline, with no account.
+
+<b>Map the network</b>
+• Every site, FTP server, file and program drawn as a graph, chapter by chapter, with what leads where
+• Places you have found light up; with the path ahead hidden, the ones you haven't reached stay unnamed
+• Tap a place for its exact address, ready to copy, and what leads to it
+
+<b>Follow the main path</b>
+• Every step from the tutorial to the three known endings, in play order, one objective at a time if you want
+• The Now tab shows the next step, where you get it from, and side places worth opening in your chapter
+
+<b>Puzzles without spoilers</b>
+• Each puzzle opens as a nudge, then a hint, then the answer, one tap at a time
+• Choose how much help shows first when you set up a playthrough
+
+<b>Honest about gaps</b>
+The game is new and little is written about it. Pages say when something is not known yet, and nothing here was taken from the game's files.
+
+<b>Handled with care</b>
+Pages for the game's disturbing sites are written neutrally, say only what you need to move on, and sit behind a content warning.
+
+<b>Optional extras</b>
+• Catch up from your Steam achievements
+• Ask the AI assistant you already use, with your playthrough filled in
+
+Not affiliated with, endorsed by or sponsored by NightCat Studios. The app contains no game artwork.

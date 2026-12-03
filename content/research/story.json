@@ -1,0 +1,363 @@
+[
+ {
+  "kind": "STORY",
+  "layer": "Tutorial",
+  "category": "Story path",
+  "title": "The tutorial",
+  "address": "",
+  "summary": "A guided opening on the fake laptop before Chapter I starts.",
+  "body": "**How you get here:** Starting a new game. You enter a name when the game begins.\n\n**What's here**\n1. Write down the name you type, spelling and capitals included: a Chapter III site asks for it again.\n2. The tutorial teaches the Rafflesia lock puzzle. A later walkthrough step compares its puzzle to the tutorial one, and that is the only thing any public source says about the tutorial's content.\n3. No public source describes the rest of the tutorial.\n\n**Leads to:** Chapter I and the landing page.\n\n**Where players get stuck**: Patch 1.0.2 removed a softlock in the tutorial. If you are stuck on an older build, update the game.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Leave the landing page",
+  "address": "https://t1zijg15xdtcbdytjjdy.ettdi/",
+  "summary": "The first page of Chapter I has one thing to do, and it is easy to skip.",
+  "body": "**How you get here:** Chapter I opens on it.\n\n**What's here**\n1. Scroll all the way down.\n2. Click the link at the foot of the page. It goes to the Ettdi Sleepy Wiki.\n\n**Leads to:** Ettdi Sleepy Wiki (https://ubolq9nqhgujo2sb8jcl.ettdi).\n\n**Where players get stuck**: Do not jump ahead by typing the wiki address. The one public walkthrough warns that some later links stay inactive unless you leave through this link.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Get Payload from the Sleepy Wiki",
+  "address": "https://ubolq9nqhgujo2sb8jcl.ettdi",
+  "summary": "The wiki is the hub of Chapter I, and it hands you your first new program.",
+  "body": "**How you get here:** The link at the foot of the landing page.\n\n**What's here**\n1. Find the advert in the middle of the wiki and click it. The walkthrough quotes its text as CONTROL YOUR INTERNET; our own playthrough notes file it as GET YOUR PAYLOAD (http://payl0ad22f040388f1bx.ettdi/).\n2. On the advert's page press DOWNLOAD NOW!. A Payload icon lands on the desktop.\n3. Return to the wiki.\n\n**Leads to:** Payload, and with it every site that shows a red padlock.\n\n**Where players get stuck**: The advert is not in the wiki's link lists, so reading the lists alone never finds it. Click everything on the page.",
+  "warning": "The directory also lists sites the game presents as extremist forums and suicide encouragement. None of them is needed for the main path.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Patch cyberhooligan",
+  "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/",
+  "summary": "One site in the wiki's strange-links list hides the way forward behind a red padlock.",
+  "body": "**How you get here:** Sleepy Wiki, the strange / unsorted list: cyberhooligan is its first entry.\n\n**What's here**\n1. Open the site and copy its address.\n2. Start Payload, paste the address, press GET.\n3. Tick showDeletedElements, press PATCH, then reload the site.\n4. A link has appeared at the top. It opens the file server hamangyaj_full_dump.\n\n**Leads to:** ftp://39.49.17.18/\n\n**Where players get stuck**: A red padlock is the sign that Payload has something to do on a page. If a patch seems to do nothing, reload the page.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Read the chat logs on the dump server",
+  "address": "ftp://39.49.17.18/",
+  "summary": "A server full of saved chat logs; one of them carries the next address.",
+  "body": "**How you get here:** The link that Payload uncovers on cyberhooligan.\n\n**What's here**\n1. The server holds text files whose names start with DBC and a date. They are saved conversations, and the links inside them are what you are after.\n2. Download DBC_2020_05_13 and open it.\n3. Follow the .ettdi link in it: redrumDt7DopbGrB5vca.ettdi.\n\n**Leads to:** The red-room storefront.\n\n**Where players get stuck**: There are many logs. A second player says the 2nd and the 7th in the list are the ones that move the story; the walkthrough names only DBC_2020_05_13.",
+  "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Map the red-room storefront",
+  "address": "redrumDt7DopbGrB5vca.ettdi",
+  "summary": "The storefront shows nothing useful until Payload exposes its internal pages.",
+  "body": "**How you get here:** The link in DBC_2020_05_13.\n\n**What's here**\n1. Copy the address into Payload and press GET.\n2. Tick showInternalMap, press PATCH, reload.\n3. The page now reads as a list of six internal links.\n4. Open /server.html and follow the address on it: 14.93.27.58.\n5. Keep the list in mind: /redirect_after_purchase.html is needed a few steps on.\n\n**Leads to:** The server 14.93.27.58; later the room-key page.\n\n**Where players get stuck**: You never buy anything here. A purple box asking you to define \"You\" can pop up the first time you reach this site's server; one player reports that typing anything gets past it.",
+  "warning": "The game presents this as a pay-per-view red-room storefront (violence as a story prop). Only the steps below are needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591813764139987199/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Crack the first red-room server",
+  "address": "14.93.27.58",
+  "summary": "A locked file server, opened with the Rafflesia puzzle you met in the tutorial.",
+  "body": "**How you get here:** The address on the storefront's /server.html page.\n\n**What's here**\n1. Open Rafflesia from the desktop, paste 14.93.27.58 and press Start.\n2. Solve the puzzle. The walkthrough says it plays much like the tutorial one.\n3. Inside, open New Folder, then DBC_lstmonth_backup, then the file DBC_2020_08_13.txt.\n4. This log holds a bare IP address, not an .ettdi link: 103.44.31.50.\n\n**Leads to:** The server 103.44.31.50.\n\n**Where players get stuck**: Players scan the logs for .ettdi links and miss the plain number. No public source explains the Rafflesia puzzle rules.",
+  "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Crack the second server and take the room key",
+  "address": "103.44.31.50",
+  "summary": "A second, harder lock guards the log that contains the room key.",
+  "body": "**How you get here:** The IP address in DBC_2020_08_13.txt on the first server.\n\n**What's here**\n1. Paste 103.44.31.50 into Rafflesia and press Start. The walkthrough calls this lock fussier than the earlier ones but still fair.\n2. Download the file DBC_2020_08_13 from this server.\n3. In that log one user sends another a room key. Copy it: $]HK*hM}qv\n\n**Leads to:** The room-key page, once you know its address.\n\n**Where players get stuck**: Two servers hold a log with the same date in its name. The key is in the one on 103.44.31.50.",
+  "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Optional",
+  "title": "Start the MIND purchase",
+  "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+  "summary": "An optional errand, begun now and finished in Chapter III, behind both pill endings.",
+  "body": "**How you get here:** Sleepy Wiki, bottom of the page: two links sit in the last sentence, and one of them is the mind2735 site.\n\n**What's here**\n1. The site has a red padlock. The walkthrough's author patches it in Payload with the option \"Requesting doze\" and admits not knowing whether that is required.\n2. Click \"I need clarity\".\n3. Click \"Purchase a Dose\".\n4. A three-step graphic appears. One step fills; the second keeps loading and will not finish yet.\n5. Leave it. The remaining steps open up in Chapter III.\n\n**Leads to:** Nothing yet. You return in Chapter III.\n\n**Where players get stuck**: The site's riddle names three tasks. A poster answering for the developers explains them as: see the red-room stream, get onto the shadow web, come back. No source says whether beginning in Chapter I is required or merely possible; the walkthrough begins here. Without the pills the game still ends, with Into the Void.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter I",
+  "category": "Story path",
+  "title": "Enter the room key",
+  "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+  "summary": "The storefront's internal map points at the page where the key is used.",
+  "body": "**How you get here:** Back on the patched storefront, open /redirect_after_purchase.html and follow its link.\n\n**What's here**\n1. You land on a password page. The walkthrough writes its address AI4DCbl14RLBgtvgzf2B.ettdi; another player writes https://ai4dcbl14rlbgtvgzf2b.ettdi/. The two differ only in capitals.\n2. Paste the room key from the log: $]HK*hM}qv\n3. Chapter I ends here. From the MIND explanation, a red-room stream plays as a story event. No public source describes it or what the game does between this page and the start of Chapter II.\n\n**Leads to:** Chapter II.\n\n**Where players get stuck**: The storefront only sells keys; the stream lives on a different site. Buyers were sent there after paying, which is why the redirect page has the address.",
+  "warning": "This page is the door to the red-room stream the game stages as a story event. Violence as a story prop.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Find the working I FEEL LUCKY site",
+  "address": "",
+  "summary": "Chapter II starts with a page that throws random sites at you; one of them works.",
+  "body": "**How you get here:** A new link you receive as Chapter II begins. No source says where it shows up.\n\n**What's here**\n1. Press I FEEL LUCKY. Most of the sites it serves are dead.\n2. Keep pressing until the page titled LET THE SHADOW FALL ON YOU loads: https://00q0zbcgz5fqjsukmbpa.ettdi/\n\n**Leads to:** LET THE SHADOW FALL ON YOU.\n\n**Where players get stuck**: The dead results are not a bug and not a puzzle. Only this one result matters for the main path.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Get past LET THE SHADOW FALL ON YOU",
+  "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/",
+  "summary": "The page looks empty of things to do, but part of it can be clicked.",
+  "body": "**How you get here:** The I FEEL LUCKY button.\n\n**What's here**\n1. Hunt for a hidden clickable spot. Sources disagree on its place: the walkthrough says to click the top left over and over; a later player got nothing there and, after many reloads, found the cursor change just below the words.\n2. The page reloads to a dropdown asking \"What do you want?\". Pick LET THE SHADOW FALL ON YOU.\n3. A wall of text follows in which that phrase repeats. Click each occurrence of it.\n4. When the last one is clicked, a new address opens in another tab.\n\n**Leads to:** A locked server (address not printed in any source).\n\n**Where players get stuck**: If nothing responds, reload and sweep the cursor around the title until it turns into a hand. Miss a single repeat in the text wall and the new tab never opens.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/568178748713607971/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Open the .dialogs server",
+  "address": "",
+  "summary": "The address from the text wall is locked, and behind the lock is another stack of chat logs.",
+  "body": "**How you get here:** The tab opened by the wall of text.\n\n**What's here**\n1. Copy the new address into Rafflesia; solving it gives a username and password.\n2. Log in and open the folder named .dialogs.\n3. Open DBC_2020_06_23.txt.\n4. Take the third link in the file. Keep the file: the scrambled text at its end is used later.\n\n**Leads to:** The message site.\n\n**Where players get stuck**: The folder name starts with a dot and is easy to overlook in a list. No source prints this server's address.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Patch the message site",
+  "address": "",
+  "summary": "A page of messages with a red padlock, so Payload comes out again.",
+  "body": "**How you get here:** The third link in DBC_2020_06_23.txt.\n\n**What's here**\n1. Paste the site's address into Payload and press GET.\n2. Tick the checkboxes that are new for this site, press PATCH, reload. The walkthrough does not name the options.\n3. Click the blue bottle that is now on the page.\n4. Go on to the server 30.0.9.291.\n\n**Leads to:** The server 30.0.9.291.\n\n**Where players get stuck**: The walkthrough lists the bottle and the server as consecutive steps without saying whether the bottle shows the address or opens it. No source prints the site's own address.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Search the server 30.0.9.291",
+  "address": "30.0.9.291",
+  "summary": "A file server whose reading matter includes the address of someone to talk to.",
+  "body": "**How you get here:** The message site, after the blue bottle.\n\n**What's here**\n1. If it asks for a login, run the address through Rafflesia. The walkthrough is unsure whether a lock is always there.\n2. Open the folder \"ruk esoteric\".\n3. Open the file \"the shadow internet\".\n4. Note the chat address in it: 13.30.31.19.\n5. Read the other large text files here as well. A player hints that the password you need two steps on stands out in them.\n\n**Leads to:** The contact at 13.30.31.19.\n\n**Where players get stuck**: The address is typed exactly as shown, 291 included, even though no real IP address ends that way.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Talk to the contact",
+  "address": "13.30.31.19",
+  "summary": "A chat contact gives you the proof of payment you never made.",
+  "body": "**How you get here:** The chat address in \"the shadow internet\".\n\n**What's here**\n1. Open a chat with 13.30.31.19.\n2. Answer however you like. The walkthrough's author believes every choice ends the same way.\n3. You come away with a transaction hash and a tx id. Copy both into Notes, along with the contact's IP.\n\n**Leads to:** Restore Purchase at the shadow-web paywall.\n\n**Where players get stuck**: One player describes a second route with no chat: a transaction.txt file turned up by the browser's hidden-file scan on an ordinary site. Nobody names that site, and another player could not make such a file work.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Decrypt the paywall address",
+  "address": "",
+  "summary": "The log you already read has one more thing in it: a block of ciphertext.",
+  "body": "**How you get here:** DBC_2020_06_23.txt, from the .dialogs folder.\n\n**What's here**\n1. Reopen the file and copy the scrambled text at the very bottom.\n2. Paste it into the Decryptor.\n3. The output is a link. Open it.\n4. Press Confirm, click the link that appears, then press Next.\n\n**Leads to:** The shadow-web paywall.\n\n**Where players get stuck**: The page asks for 600 YIQ. Do not try to raise it: no player has reported a way to earn that much, and the game expects you to get round the charge.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter II",
+  "category": "Story path",
+  "title": "Restore Purchase at the paywall",
+  "address": "",
+  "summary": "The 600 YIQ charge is skipped by claiming you have paid already.",
+  "body": "**How you get here:** The decrypted link, after Confirm and Next.\n\n**What's here**\n1. Press Restore Purchase.\n2. Enter the hash and the tx id from the chat.\n3. Enter the contact's IP: 13.30.31.19.\n4. Enter the password. No public source states it. The hints players give: the shape of the password boxes is itself a clue; it stands out in the bigger text files on 30.0.9.291; and it has appeared twice in this chapter, as something you clicked, so look at how the chapter began.\n5. One player solved it by trial: boxes turned white when a letter was right.\n\n**Leads to:** The shadow web and Chapter III. No public source describes the moment of entry.\n\n**Where players get stuck**: Players assume the password is something new to find. Every hint says you have met it already.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter III",
+  "category": "Story path",
+  "title": "Run SHDWseeker",
+  "address": "",
+  "summary": "A background program now does the searching for you, slowly.",
+  "body": "**How you get here:** Chapter III. The walkthrough simply says to download SHDWseeker and start it; no source says which page offers it.\n\n**What's here**\n1. Launch SHDWseeker and leave it running while you browse.\n2. Now and then it calls for attention and sets a short puzzle. Solve it and the search carries on.\n3. Over time it hands you shadow-web addresses. They look different: cosmos:// at the front, .shadow at the end.\n4. Two finds matter: ttt_shift (only for the pill endings) and sdw_butterfly (always).\n\n**Leads to:** ttt_shift and sdw_butterfly.\n\n**Where players get stuck**: This step is mostly waiting. One player reports the program eventually announcing that every site has been found, so the list is finite.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter III",
+  "category": "Optional",
+  "title": "Give your name at ttt_shift",
+  "address": "",
+  "summary": "A shadow site that asks who you are, and counts as the second MIND task.",
+  "body": "**How you get here:** SHDWseeker, once it lists ttt_shift. Only needed if you began the MIND purchase.\n\n**What's here**\n1. Open ttt_shift.\n2. Type your name into the page.\n3. The walkthrough's author thinks it must match, exactly, the name given when the game began.\n\n**Leads to:** Back to MIND for the dose.\n\n**Where players get stuck**: The MIND graphic words its second step as dying; this page is how the walkthrough completes it. The developer-side explanation says reaching the shadow web is what counts, so the visit may not be strictly needed; do it to be safe. No source prints the address of ttt_shift.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter III",
+  "category": "Optional",
+  "title": "Collect the dose from MIND",
+  "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+  "summary": "With the shadow web reached, the purchase begun in Chapter I can be finished.",
+  "body": "**How you get here:** Sleepy Wiki, the link at the bottom, after the ttt_shift step.\n\n**What's here**\n1. Click \"Purchase a Dose\", then \"I need clarity\". All three steps should now fill, followed by a notice that the purchase went through.\n2. Click Proceed.\n3. Click Request a Dose.\n4. A pill bottle appears on the desktop. Nothing more is done with it until the final site.\n\n**Leads to:** The pill choice on the final site.\n\n**Where players get stuck**: If a button does nothing, patch the site in Payload with \"Requesting doze\" and retry. One player was told a second playthrough is needed; a poster answering for the developers says it is not, and that a third box staying empty with SHDWseeker installed is a bug to report.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter III",
+  "category": "Story path",
+  "title": "Wait for sdw_butterfly",
+  "address": "cosmos://v5jqz0b8ld.shadow/",
+  "summary": "The last shadow site you need is one SHDWseeker takes a while to turn up.",
+  "body": "**How you get here:** SHDWseeker, after enough running time.\n\n**What's here**\n1. Open sdw_butterfly: cosmos://v5jqz0b8ld.shadow/\n2. Give the page a few seconds; its content loads late.\n3. Click the last link on it: https://xzzzzzzzzzz0zzzz0zz0.ettdi/\n\n**Leads to:** The final site.\n\n**Where players get stuck**: The links are not there the instant the page opens, so it can look empty. The walkthrough describes the page as having a cheerful, pretty picture.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Chapter III",
+  "category": "Story path",
+  "title": "Confirm on the final site",
+  "address": "https://xzzzzzzzzzz0zzzz0zz0.ettdi/",
+  "summary": "Two button presses end the game, so finish any side business first.",
+  "body": "**How you get here:** The last link on sdw_butterfly.\n\n**What's here**\n1. Decide first whether you want a pill ending. If so, the bottle must already be on your desktop.\n2. Click I’VE BEEN THERE.\n3. Click CONFIRM.\n4. Without the pills the game ends here with Into the Void.\n\n**Leads to:** An ending.\n\n**Where players get stuck**: The walkthroughs list nothing after CONFIRM except the pill prompt, so treat this as the point of no return for the MIND branch.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "STORY",
+  "layer": "Endings",
+  "category": "Optional",
+  "title": "The pill choice",
+  "address": "",
+  "summary": "Players who carry the MIND pills get one last question after confirming.",
+  "body": "**How you get here:** The final site, with the pill bottle on your desktop.\n\n**What's here**\n1. After CONFIRM the game asks whether you take the pill.\n2. \"Take the pill.\" gives the Escape ending.\n3. \"Don’t take the pill.\" gives the Sisyphean Labour ending.\n\n**Leads to:** The end of the game.\n\n**Where players get stuck**: No source says whether you can reload to see the other answer, so plan on a second run or a backup of your save.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ }
+]

@@ -1,0 +1,315 @@
+{
+ "nodes": [
+  {
+   "id": "s_100chan",
+   "title": "100chan",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://RkyP3hqslA1sBDMdBdUw.ettdi",
+   "summary": "An imageboard on the Sleepy Wiki that never lets you past its human check.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_darkface",
+   "title": "DarkFace",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://Kzl6UdmGeuRvT6yh9QUV.ettdi",
+   "summary": "A forum on the Sleepy Wiki whose sign-up form asks for far too much.",
+   "main": false,
+   "warning": "A forum that demands personal details and identity papers, used as a prop. Nothing is needed here; never type real details into the game.",
+   "dead": false
+  },
+  {
+   "id": "s_unkn0wn",
+   "title": "unkn0wn",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://HFMPv5gue1Dbct31WYAx.ettdi",
+   "summary": "An anonymous chat site on the Sleepy Wiki where one stranger has something odd to say.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_richweb",
+   "title": "RichWeb",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://richWebricHT256n8IAk.ettdi",
+   "summary": "The members-only network for the wealthy returns from the first game, entry fee and all.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_drknet_radio",
+   "title": "drknet.radio",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "http://14vnzmujmatxclnkz6nu.ettdi/",
+   "summary": "An internet radio station listed on the Sleepy Wiki.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_photos_ftp",
+   "title": "Photos FTP",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "ftp://99.13.254.204/",
+   "summary": "A photo server listed beside the radio on the Sleepy Wiki.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_only_wait",
+   "title": "Only wait.",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://ao5ihrwkogzl5blcptbc.ettdi/",
+   "summary": "A net-art page on the Sleepy Wiki with a gate and a clock.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_number_battle",
+   "title": "Number Battle",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://uaxsscvrzpcky3feajqf.ettdi/",
+   "summary": "A browser game listed on the Sleepy Wiki.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_minesweeper_ftp",
+   "title": "Minesweeper FTP",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "ftp://98.40.1.23/",
+   "summary": "An FTP server on the Sleepy Wiki that offers a game as a download.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_casino",
+   "title": "PLAY GRAND CASINO",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://to14kqrjdn1j4oeqfi9a.ettdi/",
+   "summary": "A casino listed among the Sleepy Wiki's games.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_save_bronny",
+   "title": "Save Bronny!!!",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "",
+   "summary": "A fundraising page on the Sleepy Wiki whose contact is worth far more if you leave them alone at first.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_rusty_pipes",
+   "title": "rusty pipes",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://sm30tvjmctynukgl8tiv.ettdi/",
+   "summary": "One of the unexplained links in the Sleepy Wiki's odds-and-ends list.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_ftp2",
+   "title": "ftp2",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "ftp://89.200.188.22/",
+   "summary": "An FTP server with a bare label in the Sleepy Wiki's odds-and-ends list.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_sisyphean_grid",
+   "title": "The Sisyphean grid",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://iamie4i1cheguso1jj3s.ettdi/",
+   "summary": "A page of tick boxes on the Sleepy Wiki that matters much later than it appears.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_loading",
+   "title": "Loading...",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://blkkv9znosp70nipia1p.ettdi/",
+   "summary": "A link in the Sleepy Wiki's odds-and-ends list that is named after a progress message.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_unnamed_ftp",
+   "title": "The unnamed FTP",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "ftp://100.40.1.230/",
+   "summary": "An FTP server on the Sleepy Wiki whose link is a row of punctuation.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_footer_site",
+   "title": "The second footer link",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://cs8jyfc2q19pqg9d0vwy.ettdi/",
+   "summary": "The other link at the foot of the Sleepy Wiki, next to MIND.",
+   "main": false,
+   "warning": "A site the game presents as encouraging suicide. Nothing here is needed to finish the game.",
+   "dead": false
+  },
+  {
+   "id": "s_chat_192",
+   "title": "Chat contact 192.168.47.203",
+   "type": "CHAT",
+   "layer": "Chapter I",
+   "address": "chat://192.168.47.203",
+   "summary": "A chat address from the opening area with no description attached.",
+   "main": false,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_tiger",
+   "title": "Tiger.html",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "",
+   "summary": "A page on the red-room storefront's internal map that holds one long string.",
+   "main": false,
+   "warning": "Part of the red-room storefront, a violent prop site on the main path.",
+   "dead": true
+  }
+ ],
+ "edges": [
+  {
+   "from": "sleepy_wiki",
+   "to": "s_100chan",
+   "via": "Forums"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_darkface",
+   "via": "Forums"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_unkn0wn",
+   "via": "Forums"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_richweb",
+   "via": "Forums"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_drknet_radio",
+   "via": "Music & Graphics"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_photos_ftp",
+   "via": "Music & Graphics"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_only_wait",
+   "via": "Net Art"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_number_battle",
+   "via": "Games"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_minesweeper_ftp",
+   "via": "Games"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_casino",
+   "via": "Games"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_save_bronny",
+   "via": "Charity"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_rusty_pipes",
+   "via": "Strange / Unsorted Links"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_ftp2",
+   "via": "Strange / Unsorted Links"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_sisyphean_grid",
+   "via": "Strange / Unsorted Links"
+  },
+  {
+   "from": "s_sisyphean_grid",
+   "to": "redroom_key_page",
+   "via": "can i tell you.txt, the file that follows the grid on the side trail"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_loading",
+   "via": "Strange / Unsorted Links"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_unnamed_ftp",
+   "via": "Strange / Unsorted Links"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_footer_site",
+   "via": "footer link"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "s_chat_192",
+   "via": "chat address filed with the wiki's links in our own playthrough notes"
+  },
+  {
+   "from": "redroom_store",
+   "to": "s_tiger",
+   "via": "one of the storefront's internal pages"
+  }
+ ]
+}

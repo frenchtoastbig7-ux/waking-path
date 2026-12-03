@@ -1,0 +1,88 @@
+[
+ {
+  "name": "The Beginning",
+  "requirement": "Not known yet. Likely: it is awarded during the opening, given how many players have it."
+ },
+ {
+  "name": "Red Room",
+  "requirement": "Not known yet. Likely: reaching the red-room stream that closes Chapter I."
+ },
+ {
+  "name": "Really?",
+  "requirement": "Not known yet. Likely: doing something further on the Chapter I storefront, perhaps its paid extras."
+ },
+ {
+  "name": "Access Granted",
+  "requirement": "Not known yet. Likely: getting into the shadow web, since Steam's hint is that network's address prefix."
+ },
+ {
+  "name": "Bold choice",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "How to get back?",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "Awake and Alive",
+  "requirement": "Not known yet. Likely: the Escape ending, where you hold the MIND pills, confirm on the final site and take the pill."
+ },
+ {
+  "name": "Into the Void",
+  "requirement": "Finish the game on the final site without the MIND pills: press I'VE BEEN THERE, then CONFIRM.",
+  "proves": {
+   "mission": "Confirm on the final site"
+  }
+ },
+ {
+  "name": "Sisyphean Labour",
+  "requirement": "Get the MIND pills, confirm on the final site, and when asked choose not to take the pill.",
+  "proves": {
+   "mission": "The pill choice"
+  }
+ },
+ {
+  "name": "RUSTY PIPES BROKEN",
+  "requirement": "Not known yet. Likely: connected to the \"rusty pipes\" site in the Sleepy Wiki's strange links, going by the name alone."
+ },
+ {
+  "name": "WTF",
+  "requirement": "Not known yet. A file called wtf.txt exists on the side trail, but nobody has tied it to this achievement."
+ },
+ {
+  "name": "eccfE5ldP6behfoPHPNv.ettdi",
+  "requirement": "Not known yet. Likely: ending up with a site of your own inside the game, going by Steam's wording."
+ },
+ {
+  "name": "T A R T A R U S",
+  "requirement": "Not known yet. The only account of how to earn it comes from a player reading the game's files, which this guide does not use."
+ },
+ {
+  "name": "dev.ettdi.ettdi",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "Ugly fast",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "HAHA!",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "VOID",
+  "requirement": "Reported by one player: find the page called VOID, which is one of the results of the four-digit code page. The same player believed you first have to talk to a contact met on that trail, and was not certain."
+ },
+ {
+  "name": "Who was that?",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "Deep branch",
+  "requirement": "Not known yet."
+ },
+ {
+  "name": "So... which one is it?",
+  "requirement": "Use the Decryptor on an \"RSA 4.0\" string from a hidden text file that the browser's scan finds on one side site. At launch the scan did not work on that site; a player reports it working after patch 1.0.3. The route to the site in play has not been written up."
+ }
+]

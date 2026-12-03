@@ -1,0 +1,64 @@
+[
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Endings overview",
+  "address": "",
+  "summary": "Three endings are known, all decided on the final site; whether a fourth exists is unknown.",
+  "body": "**What decides it:** only two things: whether the MIND pill bottle is on your desktop when you confirm on the final site, and, if it is, your answer to the pill prompt.\n\n1. **Into the Void**: no pills.\n2. **Escape**: pills, take the pill.\n3. **Sisyphean Labour**: pills, refuse the pill.\n\n**Order to play:** the author of the public walkthroughs suggests Escape first. The main path is identical for all three, so one careful run with the MIND branch done sets up either pill ending.\n\n**A fourth ending?** Unknown. The walkthrough's author notes that more than one route reaches the same ending, and players kept digging at a long side trail hoping for another, but no public source reports a fourth.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: Into the Void",
+  "address": "",
+  "summary": "The ending players call the normal one, reached without the MIND pills.",
+  "body": "**How to get it:** play the main path to the final site (https://xzzzzzzzzzz0zzzz0zz0.ettdi/) without completing the MIND branch. Click I’VE BEEN THERE, then CONFIRM.\n\n**Note:** players also call it the Void ending. It is not the same thing as the separate \"VOID\" site some of them found on a side trail.\n\n**Result:** no public source describes the ending scene.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: Escape",
+  "address": "",
+  "summary": "The pill ending in which you accept the dose.",
+  "body": "**How to get it:** finish the MIND branch so the pill bottle is on your desktop (start the purchase in Chapter I, give your name at ttt_shift in Chapter III, return to MIND and request the dose). On the final site click I’VE BEEN THERE, then CONFIRM, then \"Take the pill.\"\n\n**Result:** no public source describes the ending scene.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "Endings",
+  "category": "Endings",
+  "title": "Ending: Sisyphean Labour",
+  "address": "",
+  "summary": "The pill ending in which you turn the dose down.",
+  "body": "**How to get it:** exactly as for Escape, up to the last prompt: with the pill bottle on your desktop, click I’VE BEEN THERE, then CONFIRM, then \"Don’t take the pill.\"\n\n**Note:** a player who reached it confirms no extra puzzle is involved, only the refusal, and that an achievement unlocked with it.\n\n**Result:** no public source describes the ending scene.",
+  "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ }
+]

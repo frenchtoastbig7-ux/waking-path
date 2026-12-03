@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A small rounded desktop window holding an opening eye, at the end of a chain of network nodes, inside the 66dp
+     adaptive-icon safe zone. Original artwork; no game assets. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Links between nodes. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:pathData="M32,79L45,72M45,72L58,77M58,77L54,66" />
+    <path android:fillColor="#FFFFFF" android:pathData="M32,75.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M45,68.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M58,73.5a3.5,3.5 0,1 1,0 7a3.5,3.5 0,1 1,0 -7z" />
+    <!-- The window. -->
+    <path android:fillColor="#00000000" android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:pathData="M38,32h32a5,5 0,0 1,5 5v24a5,5 0,0 1,-5 5h-32a5,5 0,0 1,-5 -5v-24a5,5 0,0 1,5 -5z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="1.5" android:pathData="M33,39.5H75" />
+    <!-- The eye, opening. -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2.5" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M41,53Q54,42 67,53Q54,62 41,53z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M54,49a3.6,3.6 0,1 1,0 7.2a3.6,3.6 0,1 1,0 -7.2z" />
+</vector>

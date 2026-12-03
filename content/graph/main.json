@@ -1,0 +1,495 @@
+{
+ "nodes": [
+  {
+   "id": "landing",
+   "title": "The landing page",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://t1zijg15xdtcbdytjjdy.ettdi/",
+   "summary": "Where Chapter I begins.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "sleepy_wiki",
+   "title": "Ettdi Sleepy Wiki",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "https://ubolq9nqhgujo2sb8jcl.ettdi",
+   "summary": "A link directory and the hub of the opening chapter.",
+   "main": true,
+   "warning": "The directory also lists sites the game presents as extremist forums and suicide encouragement. None of them is needed for the main path.",
+   "dead": false
+  },
+  {
+   "id": "payload_page",
+   "title": "Payload download page",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "http://payl0ad22f040388f1bx.ettdi/",
+   "summary": "The advert page that gives you Payload.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "payload",
+   "title": "Payload",
+   "type": "PROGRAM",
+   "layer": "Chapter I",
+   "address": "",
+   "summary": "Patches red-padlock sites to expose hidden parts.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "cyberhooligan",
+   "title": "cyberhooligan",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/",
+   "summary": "A red-padlock site that hides its only useful link.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dump_ftp",
+   "title": "hamangyaj_full_dump",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "ftp://39.49.17.18/",
+   "summary": "A dump of chat logs.",
+   "main": true,
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+   "dead": false
+  },
+  {
+   "id": "dbc_2020_05_13",
+   "title": "DBC_2020_05_13",
+   "type": "FILE",
+   "layer": "Chapter I",
+   "address": "",
+   "summary": "The chat log that points at the storefront.",
+   "main": true,
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+   "dead": false
+  },
+  {
+   "id": "redroom_store",
+   "title": "The red-room storefront",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "redrumDt7DopbGrB5vca.ettdi",
+   "summary": "A key shop for a stream; you need its hidden pages, not its goods.",
+   "main": true,
+   "warning": "The game presents this as a pay-per-view red-room storefront (violence as a story prop). Only the steps below are needed.",
+   "dead": false
+  },
+  {
+   "id": "rafflesia",
+   "title": "Rafflesia",
+   "type": "PROGRAM",
+   "layer": "Tutorial",
+   "address": "",
+   "summary": "Opens locked servers through a puzzle; on the desktop from the start.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "redroom_ftp_a",
+   "title": "Red-room server 14.93.27.58",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "14.93.27.58",
+   "summary": "The first locked server on the storefront trail.",
+   "main": true,
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+   "dead": false
+  },
+  {
+   "id": "redroom_ftp_b",
+   "title": "Red-room server 103.44.31.50",
+   "type": "FTP",
+   "layer": "Chapter I",
+   "address": "103.44.31.50",
+   "summary": "The second locked server, with the log that holds the key.",
+   "main": true,
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+   "dead": false
+  },
+  {
+   "id": "room_key_log",
+   "title": "DBC_2020_08_13 (room key)",
+   "type": "FILE",
+   "layer": "Chapter I",
+   "address": "",
+   "summary": "The chat log in which a room key changes hands.",
+   "main": true,
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+   "dead": false
+  },
+  {
+   "id": "redroom_key_page",
+   "title": "The room-key page",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+   "summary": "A single password box that closes Chapter I.",
+   "main": true,
+   "warning": "This page is the door to the red-room stream the game stages as a story event. Violence as a story prop.",
+   "dead": false
+  },
+  {
+   "id": "mind",
+   "title": "MIND",
+   "type": "SITE",
+   "layer": "Chapter I",
+   "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+   "summary": "A pill seller whose order takes the whole game to fill.",
+   "main": false,
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+   "dead": false
+  },
+  {
+   "id": "lucky_page",
+   "title": "The I FEEL LUCKY page",
+   "type": "SITE",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "A random-site button with one result that matters.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "shadow_fall",
+   "title": "LET THE SHADOW FALL ON YOU",
+   "type": "SITE",
+   "layer": "Chapter II",
+   "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/",
+   "summary": "A near-empty page with a hidden way in.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dialogs_server",
+   "title": "The .dialogs server",
+   "type": "FTP",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "A locked server holding the Chapter II chat logs.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "dbc_2020_06_23",
+   "title": "DBC_2020_06_23.txt",
+   "type": "FILE",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "A chat log you need twice.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "message_site",
+   "title": "The message site",
+   "type": "SITE",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "A page of posted messages with a red padlock.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "esoteric_ftp",
+   "title": "Server 30.0.9.291",
+   "type": "FTP",
+   "layer": "Chapter II",
+   "address": "30.0.9.291",
+   "summary": "A file server of odd reading, with a chat address in it.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "shadow_internet_file",
+   "title": "the shadow internet",
+   "type": "FILE",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "A text file that names a contact.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "s_talk",
+   "title": "S_Talk",
+   "type": "PROGRAM",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "The chat client for chat addresses and bare IPs.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "shadow_contact",
+   "title": "The contact at 13.30.31.19",
+   "type": "CHAT",
+   "layer": "Chapter II",
+   "address": "13.30.31.19",
+   "summary": "A chat contact, not a site: the source of the payment details.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "decryptor",
+   "title": "Decryptor",
+   "type": "PROGRAM",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "Turns pasted ciphertext into plain text.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "shadow_gate",
+   "title": "The shadow-web paywall",
+   "type": "SITE",
+   "layer": "Chapter II",
+   "address": "",
+   "summary": "The gate to the shadow web: 600 YIQ, or proof of an earlier payment.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "shdwseeker",
+   "title": "SHDWseeker",
+   "type": "PROGRAM",
+   "layer": "Chapter III",
+   "address": "",
+   "summary": "Runs in the background and turns up shadow-web addresses.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "ttt_shift",
+   "title": "ttt_shift",
+   "type": "SITE",
+   "layer": "Chapter III",
+   "address": "",
+   "summary": "A shadow site that wants your name.",
+   "main": false,
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+   "dead": false
+  },
+  {
+   "id": "sdw_butterfly",
+   "title": "sdw_butterfly",
+   "type": "SITE",
+   "layer": "Chapter III",
+   "address": "cosmos://v5jqz0b8ld.shadow/",
+   "summary": "The shadow site with the door to the end.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  },
+  {
+   "id": "final_site",
+   "title": "The final site",
+   "type": "SITE",
+   "layer": "Chapter III",
+   "address": "https://xzzzzzzzzzz0zzzz0zz0.ettdi/",
+   "summary": "Where every known ending is decided.",
+   "main": true,
+   "warning": "",
+   "dead": false
+  }
+ ],
+ "edges": [
+  {
+   "from": "landing",
+   "to": "sleepy_wiki",
+   "via": "link at the foot of the page"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "payload_page",
+   "via": "advert in the middle of the page"
+  },
+  {
+   "from": "payload_page",
+   "to": "payload",
+   "via": "DOWNLOAD NOW!"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "cyberhooligan",
+   "via": "strange / unsorted list, first entry"
+  },
+  {
+   "from": "sleepy_wiki",
+   "to": "mind",
+   "via": "link in the bottom sentence"
+  },
+  {
+   "from": "cyberhooligan",
+   "to": "dump_ftp",
+   "via": "Payload: showDeletedElements, link at the top"
+  },
+  {
+   "from": "dump_ftp",
+   "to": "dbc_2020_05_13",
+   "via": "download"
+  },
+  {
+   "from": "dbc_2020_05_13",
+   "to": "redroom_store",
+   "via": "link in the log"
+  },
+  {
+   "from": "redroom_store",
+   "to": "redroom_ftp_a",
+   "via": "Payload: showInternalMap, /server.html"
+  },
+  {
+   "from": "rafflesia",
+   "to": "redroom_ftp_a",
+   "via": "unlocks it"
+  },
+  {
+   "from": "redroom_ftp_a",
+   "to": "redroom_ftp_b",
+   "via": "New Folder > DBC_lstmonth_backup > DBC_2020_08_13.txt"
+  },
+  {
+   "from": "rafflesia",
+   "to": "redroom_ftp_b",
+   "via": "unlocks it"
+  },
+  {
+   "from": "redroom_ftp_b",
+   "to": "room_key_log",
+   "via": "download"
+  },
+  {
+   "from": "redroom_store",
+   "to": "redroom_key_page",
+   "via": "/redirect_after_purchase.html"
+  },
+  {
+   "from": "room_key_log",
+   "to": "redroom_key_page",
+   "via": "room key"
+  },
+  {
+   "from": "redroom_key_page",
+   "to": "lucky_page",
+   "via": "Chapter II begins with a new link (handover not described by sources)"
+  },
+  {
+   "from": "lucky_page",
+   "to": "shadow_fall",
+   "via": "press I FEEL LUCKY until it loads"
+  },
+  {
+   "from": "shadow_fall",
+   "to": "dialogs_server",
+   "via": "hidden click, dropdown, click every repeat of the phrase"
+  },
+  {
+   "from": "rafflesia",
+   "to": "dialogs_server",
+   "via": "gives the username and password"
+  },
+  {
+   "from": "dialogs_server",
+   "to": "dbc_2020_06_23",
+   "via": ".dialogs folder"
+  },
+  {
+   "from": "dbc_2020_06_23",
+   "to": "message_site",
+   "via": "third link"
+  },
+  {
+   "from": "message_site",
+   "to": "esoteric_ftp",
+   "via": "Payload patch, then the blue bottle"
+  },
+  {
+   "from": "esoteric_ftp",
+   "to": "shadow_internet_file",
+   "via": "ruk esoteric folder"
+  },
+  {
+   "from": "shadow_internet_file",
+   "to": "shadow_contact",
+   "via": "chat address in the file"
+  },
+  {
+   "from": "s_talk",
+   "to": "shadow_contact",
+   "via": "open the chat"
+  },
+  {
+   "from": "dbc_2020_06_23",
+   "to": "shadow_gate",
+   "via": "ciphertext at the bottom, Decryptor"
+  },
+  {
+   "from": "decryptor",
+   "to": "shadow_gate",
+   "via": "decrypts the address"
+  },
+  {
+   "from": "shadow_contact",
+   "to": "shadow_gate",
+   "via": "hash and tx id for Restore Purchase"
+  },
+  {
+   "from": "shadow_gate",
+   "to": "shdwseeker",
+   "via": "Chapter III: download it (no source says from which page)"
+  },
+  {
+   "from": "shdwseeker",
+   "to": "ttt_shift",
+   "via": "found after some running time"
+  },
+  {
+   "from": "shdwseeker",
+   "to": "sdw_butterfly",
+   "via": "found after a long run"
+  },
+  {
+   "from": "ttt_shift",
+   "to": "mind",
+   "via": "your player name completes the second step"
+  },
+  {
+   "from": "sdw_butterfly",
+   "to": "final_site",
+   "via": "last link on the page"
+  },
+  {
+   "from": "mind",
+   "to": "final_site",
+   "via": "pill bottle adds the take / don't take prompt"
+  }
+ ]
+}

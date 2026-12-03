@@ -1,0 +1,169 @@
+[
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "ReduxOS Professional",
+  "address": "",
+  "summary": "The pretend operating system the whole game is played inside.",
+  "body": "**What it is:** the laptop's operating system, and the only screen you ever see. Every tool in this guide is a program running on it. The studio describes it as a rebuilt version of the first game's ReduxOS: windows can be resized, the look is new, some old programs return and new ones join them.\n\n**How to use it**\n1. Programs open from icons on the desktop. Rafflesia is there from the start; Payload gets an icon once you download it.\n2. Some programs come preinstalled, others have to be found on the game's internet. The store page says this much and no more; no source lists which is which.\n3. Story items can land on the desktop too: the MIND pill bottle shows up there (one player describes it sitting along the bottom of the screen).\n\n**Where you get it:** it is the game.\n\n**Where players get stuck:** mostly at launch rather than inside the OS. A red block or a black screen on start has a workaround: see Troubleshooting. No source documents keyboard shortcuts or a settings panel for the sequel, so none are listed here.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "https://nightcatstudios.com/projects/pdw-eternal-nightmare",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "ETTDI browser",
+  "address": "",
+  "summary": "The in-game browser: sites, FTP servers, padlocks and the hidden-file scan.",
+  "body": "**What it is:** your window onto the game's internet. Ordinary sites end in `.ettdi`; FTP servers open in it as file lists; late in the game it also opens shadow-web addresses.\n\n**How to use it**\n1. Paste an address into the bar. Links inside downloaded text files are the main way forward, so copy them with care.\n2. **Watch the padlock.** A red one means Payload can change the page. A rainbow one is rarer and odd: see the Padlock colours tip.\n3. **Hidden files.** On some pages the browser announces that it has found hidden files and offers a scan. Accept it: the scan hands you downloads you cannot get any other way.\n4. Some links open in a new tab. Check your tabs after a puzzle seems to do nothing.\n5. FTP folders can be nested, and folder names starting with a dot (such as `.dialogs`) are easy to overlook.\n\n**Where you get it:** every source uses it from the first step, so it appears to be preinstalled. Nobody says so outright.\n\n**Where players get stuck**\n- The pointer normally changes over anything clickable, but at least one side page has a clickable spot with no change of pointer. If a page looks dead, click around.\n- Posters write the same address with different capitalisation, which suggests case may not matter. Our own playthrough notes keep the mixed case, and that is the form used in this guide.\n- One player had the game close without an error whenever a story event shut the browser by force, from a second playthrough on. Starting the game again cleared it each time.\n- Patch 1.0.3 says the browser now handles more kinds of site; the notes do not name them.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "Payload",
+  "address": "",
+  "summary": "A patching tool that rewrites pages marked with a red padlock.",
+  "body": "**What it is:** a small program that fetches a site, shows a list of switches for it, and applies the ones you tick. It is how you see removed content, a site's own page list, and extra buttons.\n\n**How to use it**\n1. Copy the address of a page that shows a red padlock.\n2. Paste it into Payload and press **GET**. A set of checkboxes appears; the set differs from site to site.\n3. Tick what you want, press **PATCH**, then reload the page in the browser.\n4. Options named in sources: `showDeletedElements` (cyberhooligan), `showInternalMap` (the Chapter I storefront), and one labelled \"Requesting doze\" on the MIND site. A Chapter II message site offers further boxes that the guide author simply ticked in full.\n\n**Where you get it:** from an advert on the Ettdi Sleepy Wiki in Chapter I. Our own playthrough notes list it as \"GET YOUR PAYLOAD\" at `http://payl0ad22f040388f1bx.ettdi/`; the one public walkthrough describes the banner as reading CONTROL YOUR INTERNET, with a DOWNLOAD NOW! button behind it. After that the icon is on the desktop.\n\n**Where players get stuck**\n- Not noticing the advert at all: it is not in the wiki's link list.\n- Patching and then forgetting to reload.\n- Trying it once and putting it away. Any red padlock is worth a try.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "Rafflesia",
+  "address": "",
+  "summary": "The lock-breaker for servers and sites that ask for a login.",
+  "body": "**What it is:** the program that gets you past a login. You give it an address, it gives you a puzzle, and solving the puzzle opens the server or returns a username and password.\n\n**How to use it**\n1. Paste the server's address (an FTP IP, or a site link in Chapter II) into Rafflesia.\n2. Press **Start** and solve what it shows you.\n3. The tutorial teaches the puzzle. The first Chapter I lock is said to play much like it; the next is described as fiddlier but still fair.\n\n**Where you get it:** on the desktop from the beginning.\n\n**Where players get stuck:** no public source explains the puzzle's rules, so this guide cannot either. All that is written down is that later locks are harder than the tutorial one. If you are stuck on the mechanics, replaying the tutorial is the only sourced advice.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "Decryptor",
+  "address": "",
+  "summary": "Turns an encrypted string into readable text, usually an address.",
+  "body": "**What it is:** a paste-in, read-out decoding tool. Players often spell it \"decrypter\". The store page's promise that scrambled text can be decoded refers to it.\n\n**How to use it**\n1. Copy the scrambled string from the file or page.\n2. Paste it into the Decryptor and read the result. On the story path the result is a link.\n\n**Where you get it:** not stated anywhere. The walkthrough simply starts using it in Chapter II.\n\n**What no source explains:** whether it has modes, and if so which strings need which. The only cipher name that appears is \"RSA 4.0\", for one string tied to an achievement. Treat anything beyond \"paste and read\" as unknown.\n\n**Where players get stuck**\n- Feeding it hashes. Two long strings in the game look like hashes (one on the storefront's page list is a Tiger hash by its length and label; another is the length of SHA-512). They do not decode, and players who tried outside tools got nothing either. See Dead ends.\n- Missing the string in the first place: the Chapter II one sits at the very end of a chat log you have already read for its links.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://nightcatstudios.com/projects/pdw-eternal-nightmare",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "S_Talk",
+  "address": "",
+  "summary": "The chat client for talking to contacts whose addresses you find.",
+  "body": "**What it is:** a messaging program. Contacts are reached by address: our own playthrough notes show one written as `chat://` plus an IP, and public posts give bare IPs.\n\n**How to use it**\n1. Find a chat address in a text file or at the foot of a site.\n2. Open it in S_Talk. The contact talks; you answer by picking from a short list of replies.\n3. Read what they send: story contacts hand over codes, hashes or tokens in the conversation itself.\n\n**Where you get it:** not stated in any source.\n\n**Where players get stuck**\n- **Timing.** Some contacts say different things depending on how far you are, and at least one closes for good once spoken to: a player who chatted early later got only \"connection terminated\". See the tip on timing before you message everyone you find.\n- One player's impression is that several contacts only respond properly after certain events, so a silent or unhelpful chat may be worth another try later.\n- On the Chapter II story chat the walkthrough author believes any replies work.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Optional",
+  "title": "Notes",
+  "address": "",
+  "summary": "The built-in notepad for keeping addresses and codes.",
+  "body": "**What it is:** a notepad inside the fake OS.\n\n**How to use it:** since version 1.0.2 you can edit a note after writing it and select any stretch of text in it. One player called that change a big help, which says something about how it was before.\n\n**Where you get it:** it appears to be preinstalled; the patch notes treat it as part of the OS.\n\n**Where players get stuck:** around launch, and in the demo, several players could not type into Notes or save a note at the very start. The 1.0.2 notes mention fixes to the app. If it still fails for you, keep notes outside the game: see the Keep notes tip.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/",
+   "https://steamcommunity.com/app/3756870/eventcomments/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Optional",
+  "title": "YIQ wallet",
+  "address": "",
+  "summary": "Holds the game's currency and redeems tokens that contacts give you.",
+  "body": "**What it is:** the wallet for the game's money. Players write the currency as YIQ, yiqun or YiQun; our own playthrough notes spell it Yiquen. Paywalls on sites are charged against it.\n\n**How to use it**\n1. When a contact gives you a token, the wallet will reject it if you paste the token by itself.\n2. Type `yiqun:` first and put the token straight after it with no space, in the shape `yiqun:xxxxxxxx-xxxx-xxxx`.\n3. The balance then goes up and the paywall can be paid.\n\n**Where you get it:** not stated. No source names the program's file or where its icon comes from.\n\n**Where players get stuck**\n- \"Invalid\" on a token: almost always the missing `yiqun:` in front.\n- Assuming a paywall must be paid. The big Chapter II wall is passed without spending anything; one player adds that the wallet only has to exist for that to work, not hold a balance.\n- Expecting to earn real sums. See the Money pages for what is and is not affordable.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/",
+   "https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Optional",
+  "title": "Scavenger 2.0",
+  "address": "",
+  "summary": "A paid program on the side path whose purpose nobody has written down.",
+  "body": "**What it is:** a program sold for YIQ. **No source says what it does.** Players talk about how to pay for it and what they went looking for afterwards, never about its function, its price, or the address of the page that sells it.\n\n**How to use it:** unknown. One player who bought it then went hunting for a set of \"number\" sites; another owned it and still felt stuck with only a few text files. That is all that is recorded.\n\n**Where you get it:** from its sales page, which several in-game links point to. The money comes from the charity site's chat contact, who gives exactly enough if you first speak to them at the right time. See the puzzle on charity chat timing.\n\n**Where players get stuck:** talking to the charity contact too early. On that save the chat is then closed, and players who did so restarted the game to get the program.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "PROGRAM",
+  "layer": "",
+  "category": "Story path",
+  "title": "SHDWseeker",
+  "address": "",
+  "summary": "The Chapter III program that slowly finds shadow-web addresses for you.",
+  "body": "**What it is:** a background searcher. Players also call it Shadow Searcher or ShadowSeeker. Over time it turns up addresses on the shadow web, which use the `cosmos://` scheme and end in `.shadow`.\n\n**How to use it**\n1. Download it, launch it and leave it running. You can keep browsing while it works.\n2. Now and then it stops and asks for you: solve the short puzzle it shows and it carries on.\n3. Each find comes with a label. Two matter in the walkthrough: `ttt_shift` (needed for the MIND branch) and `sdw_butterfly` (the way to the final site).\n4. It eventually reports that it has found everything.\n\n**Where you get it:** in Chapter III, after the shadow-web paywall. No source gives the page it is downloaded from. One bug report mentions the wiki being updated for it, which hints at the Sleepy Wiki, but that is not confirmed.\n\n**Where players get stuck**\n- Impatience. The finds arrive in their own time; there is no sourced way to hurry them.\n- Ignoring its prompts, which pauses the search.\n- A developer-side poster says that having it installed is what the MIND site counts as reaching the shadow web.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/",
+   "https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/"
+  ]
+ }
+]

@@ -1,0 +1,289 @@
+[
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Your first hour",
+  "address": "",
+  "summary": "How the opening fits together and the one early step that is easy to skip.",
+  "body": "- **Landing page first.** The game opens on `https://t1zijg15xdtcbdytjjdy.ettdi/`. Scroll all the way down and take the link at the bottom. The walkthrough warns that skipping it leaves some later links inactive.\n- **The hub** is the Ettdi Sleepy Wiki, `https://ubolq9nqhgujo2sb8jcl.ettdi`. Its list is sorted into sections (forums, music and graphics, net art, games, charity, strange links), and not everything clickable is in the list: an advert on the page is where Payload comes from.\n- **Get Payload, then test it** on every red padlock you meet.\n- **The story's first thread** is cyberhooligan, under the strange/unsorted links.\n- **Read every text file.** Chat logs named `DBC_` plus a date carry most of the addresses in the game, both site links and bare IPs.\n- **Leave the charity contact alone** for now. See the timing tip.\n- **Open \"Only wait.\" once**, early, so its countdown is running while you do everything else.\n- **Start the MIND order** in Chapter I, as the walkthrough does, if you want every ending open to you later.\n- The tutorial teaches the Rafflesia lock. Nothing else about the tutorial is written down in any source.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Padlock colours",
+  "address": "",
+  "summary": "What the padlock in the browser's address bar is telling you.",
+  "body": "- **Red:** the page can be patched. Paste its address into Payload, GET, tick, PATCH, reload. This is how the story moves on at least three sites.\n- **Rainbow:** uncommon, and not the same pages for every player. Loading the page again with `perfp://` at the front, in place of `https://`, reloads it and clears the padlock. On one puzzle page the same swap gives a code. See the perfp:// trick.\n- **Anything else:** no source attaches a meaning to other colours.\n\nA rainbow padlock can vanish on a normal reload, so if you see one and want to test it, do so before refreshing.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Address schemes",
+  "address": "",
+  "summary": "The different prefixes an address can start with, and which program each belongs to.",
+  "body": "| Prefix | What it is | Opens in |\n|---|---|---|\n| `https://`, `http://` | ordinary `.ettdi` sites | ETTDI |\n| `ftp://` | file servers, written as an IP | ETTDI; locked ones need Rafflesia first |\n| `chat://` | a contact; often given as a bare IP | S_Talk |\n| `cosmos://` | shadow-web sites ending in `.shadow`, from Chapter III | the browser |\n| `perfp://` | not a place but a trick: retype a page's prefix as this | the browser |\n\n- A bare IP in a text file could be an FTP server or a chat contact. If one program refuses it, try the other.\n- In-game IPs do not have to be valid real-world ones (one story server is `30.0.9.291`), so do not \"correct\" them.\n- Our own playthrough notes write the hub's sites with a mix of `http://` and `https://`. Copy whichever the game shows.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Keep notes",
+  "address": "",
+  "summary": "What is worth writing down as you play, and where.",
+  "body": "The game expects you to keep track of things yourself. Worth recording:\n\n- every address and IP, with the file or page it came from;\n- anything a chat contact gives you (hashes, ids, tokens), at once, since some chats cannot be reopened;\n- the exact name you typed when the game began;\n- what you typed into any odd prompt;\n- codes shown by pages, including the one from the perfp:// trick.\n\nThe in-game Notes program is the natural place, and since 1.0.2 its notes can be edited and partly selected. Downloaded files stay available too, and players reread them constantly: a log you used for one link often holds something else further down.\n\nAddresses are twenty characters of mixed letters and digits. A single wrong character sends you nowhere, and at least one player lost time to a miscopied link. Copy and paste; do not retype.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Your player name matters later",
+  "address": "",
+  "summary": "The name you enter in the opening is asked for again much later.",
+  "body": "At the very start the game asks for a name. It is not decoration.\n\n- In Chapter III a shadow-web page (the SHDWseeker find `ttt_shift`) asks for your name as part of the MIND branch. The walkthrough author believes it has to match your original entry exactly.\n\nPractical advice: pick something simple, and write it down with its capitalisation and spacing.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Tips",
+  "title": "Things that depend on timing",
+  "address": "",
+  "summary": "Chats and pages that behave differently depending on when you first touch them in a save.",
+  "body": "Some things are fixed for a save by when you first did them.\n\n- **The charity contact.** Message them in Chapter I and the chat is spent. Wait until Chapter II is under way (one source) or until you are into the shadow web (another) and they offer a YIQ token instead. Players who spoke early restarted.\n- **Chat contacts generally.** One player's reading is that several contacts only answer usefully after particular events. A 12 YIQ token is reported from one contact after the player had visited FTP `33.0.90.11`; another player got 12 YIQ for passing a contact the address of an FTP they had been looking for. These may be one and the same reward.\n- **A contact called Ameli (also written Amelia)** can be asked for the \"perfect protocol\" once you have seen the end of Chapter I, per one player.\n- **\"Only wait.\"** Its countdown starts on your first visit and keeps going. One stage is twelve hours.\n- **The landing page's bottom link.** Skip it and some later links stay dead.\n- **MIND.** It is started in Chapter I and cannot be finished before Chapter III.\n- **Rainbow padlocks** come and go; test them when you see them.\n- **Restore Purchase.** Finish it in one sitting without closing the tab.\n\nNo source says whether any of this resets other than by starting a new game.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Lore",
+  "title": "The premise",
+  "address": "",
+  "summary": "Where you are, why you only have a laptop, and what the goal is.",
+  "body": "You are unconscious. The studio's pitch is that the main character is in a coma, caught somewhere between the real world and the digital one, and the only thing within reach is a laptop running an unfamiliar operating system, ReduxOS Professional. The way out is the way down: back into the Deep Internet, through its sites, file servers and the people on them, until you find how to end the nightmare and wake.\n\nThe place you are stuck in has a name the studio uses in its release announcement: the Silent House. The same announcement says how you bring things to an end is your choice, which fits the three endings players have found.\n\nThe studio labels the game a desktop-style exploration adventure with horror, and warns of violence, drugs, and obscene and discriminatory language. Much of that is delivered as fake websites. This guide names those neutrally and gives only the steps.\n\nHow the story itself unfolds between the puzzle steps (the Chapter I stream, what the shadow web reveals, what each ending shows) is not written down in any source used here.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://nightcatstudios.com/projects/pdw-eternal-nightmare",
+   "https://nightcatstudios.com/newsroom",
+   "https://store.steampowered.com/api/appdetails?appids=3756870&l=english",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Lore",
+  "title": "Link to the first game",
+  "address": "",
+  "summary": "How Eternal Nightmare follows on from Project DeepWeb (2020).",
+  "body": "Eternal Nightmare is a direct sequel. The studio says its story picks up immediately after what happened in Project DeepWeb, released in 2020, with a hero who is suffering because of those events.\n\nWhat carries over, as far as sources show:\n- **The setting and tools.** ReduxOS is back in a Professional edition. The studio says some of the old programs return next to new ones, with the familiar way of playing reworked; it does not list which.\n- **The perfect protocol.** A developer-side poster says its lore comes from the first game. In the sequel one page of letter buttons is, by a second-hand report, simply a homage to it, while the `perfp://` prefix has a real use.\n- **RichWeb**, a forum behind a large YIQ fee, is, by our notes, the same idea as in the first game.\n\nWhat is different: the sequel is laid out as a tutorial and three chapters, where the first game used lettered levels, and players have found three endings so far.\n\nThe first game has its own guide, Silent Path.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://nightcatstudios.com/newsroom",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591813764140059198/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Money",
+  "title": "YIQ: what costs what",
+  "address": "",
+  "summary": "The paywalls players have run into and which of them you can ignore.",
+  "body": "YIQ (also written yiqun or YiQun) is the game's currency. Known prices:\n\n| What | Price | Do you need to pay? |\n|---|---|---|\n| Shadow web entry (Chapter II) | 600 | No. Restore Purchase gets you in for nothing |\n| Scavenger 2.0 | not stated | Optional. The charity contact's token covers it exactly |\n| RichWeb forum fee | 2,000 | Nobody has |\n| Extras on the Chapter I storefront | 100 | Optional; an achievement's description refers to it |\n| A pill sold on the hate-group trail | 18 | No: it only shows a thank-you page |\n| Headphones on a shop site | not stated | Optional; the buyer got a joke scene |\n\nThe main story needs **no** YIQ at all.\n\nTokens are redeemed in the wallet as `yiqun:` plus the token, no space.",
+  "warning": "Mentions, without detail, a site the game presents as a hate group's.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/",
+   "https://steamcommunity.com/stats/3756870/achievements"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Money",
+  "title": "Free YIQ from play",
+  "address": "",
+  "summary": "The ways players have actually been given YIQ without cheating.",
+  "body": "Only a few sources of income are reported, each small.\n\n1. **The charity contact.** First spoken to late enough (see the timing puzzle), they hand over a token that is just enough for Scavenger 2.0. The amount is not stated. Two players agree on this.\n2. **12 YIQ from a chat contact.** One player received a 12 YIQ token after visiting FTP `33.0.90.11` and then messaging a contact. Another reports 12 YIQ for giving a contact the address of an FTP server he was searching for. These read like the same reward described twice, but that is not confirmed.\n3. **Mining.** A mining site exists, found through a text file before the shadow web. One player timed it at about 80 real hours for a single YIQ. Treat it as scenery.\n\nThat is everything sourced from play. One player says mining is unnecessary because enough YIQ turns up in other places, but does not list them.\n\nThis guide leaves out redeem codes that were extracted from the game's files.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Money",
+  "title": "What nobody can afford",
+  "address": "",
+  "summary": "The prices that no known amount of legitimate income reaches.",
+  "body": "- **RichWeb's 2,000 YIQ fee.** No player reports paying it or seeing what is behind it.\n- **The 600 YIQ shadow-web price**, if paid honestly. Nobody has. Everyone goes through Restore Purchase.\n- **Buying everything.** Known free income is small: one token sized for a single program and a reward of 12, against prices of 18, 100, 600 and 2,000. A player who wanted to try every paywall concluded it would take more than one save.\n\nPlayers in the main puzzle thread asked why there are paywalls with no way to earn the money. No answer has been posted. Whether a legitimate route to the large sums exists is an **open question**; if you find one, it is new.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Versions",
+  "title": "Version history",
+  "address": "",
+  "summary": "What each released build changed, from launch to 1.0.3.",
+  "body": "| Version | Date | What changed |\n|---|---|---|\n| 1.0.0 | 17 August 2026 | Release on Steam and the Epic Games Store, in English |\n| 1.0.2 | 24 August 2026 | A softlock in the tutorial and one in Chapter 2 fixed. Notes can be edited and text in them selected freely. Small fixes to \"several websites\", not named. Some AI-generated assets removed |\n| 1.0.3 | 14 September 2026 | A Chapter 2 crash fixed. More unnamed website fixes. More AI-generated assets removed. ETTDI gains support for more kinds of site |\n\n- No notes for a 1.0.1 exist in the Steam news feed.\n- The release slipped twice: first announced for late 2025, then 14 July 2026, then 17 August.\n- A free demo covering the first act came out in June 2026. Its last patch notes (v0.5.23) fixed hidden files in ETTDI that could not be clicked and link hit areas on some sites.\n- A Ukrainian translation is promised with no date.\n\nThis guide was written against sources describing 1.0.0 to 1.0.3. Where a step depends on the version, the page says so.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "https://nightcatstudios.com/newsroom",
+   "https://store.steampowered.com/api/appdetails?appids=3756870&l=english",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030340004665/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Versions",
+  "title": "What players noticed after 1.0.3",
+  "address": "",
+  "summary": "Changes players spotted in 1.0.3 that the patch notes do not spell out.",
+  "body": "The 1.0.3 notes only say that several websites were fixed. Players filled in some of it:\n\n- **An achievement became obtainable.** \"So... which one is it?\" depends on a hidden file that the browser's scan would not find on one site at launch. After 1.0.3 a player reports the scan working there and found a way to reach the site in play.\n- **An easier route** to the side-trail page known as the place where information dies was added, according to the same player. They do not describe it.\n- **A new file** appeared on an old FTP server, `10.10.41.14`. The same player again.\n- **A \"dream shop\" page** is described by a second player as new in this patch. It reacts to the `perfp://` trick; nobody knows what for.\n\nThree of these four come from one person, so take them as likely, not certain. If a step in this guide does not behave as described, your version may be the reason.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Troubleshooting",
+  "title": "Launch bugs and workarounds",
+  "address": "",
+  "summary": "Fixes players found for the game not starting properly or not accepting typing.",
+  "body": "- **Large red rectangle in the middle of the screen at start.** Press Alt+Enter twice, then restart the game. If that fails, press Alt+Enter once more and hit a few keys. Found by a player who had the problem on one of two machines.\n- **Black screen with only a cursor after New Game** (the main menu may be black as well). The player who reported it forced the game closed with Alt+F4 and launched it again, and it worked.\n- **Cannot type into username or password boxes on any login page.** No fix is known. The developer asked affected players to e-mail screenshots and details; the address is in the Steam thread and on the studio's site.\n- **Cannot type in Notes or save a note at the start.** Reported around launch and in the demo. 1.0.2 lists Notes fixes; update first.\n- **Game closes with no message when the browser reopens after a story event**, from a second playthrough on. Relaunching fixes it until the next such event. The developer asked for the log files `Player.log` and `Player-prev.log` from the game's folder under AppData\\LocalLow on Windows.\n- **Shadow-web restore interrupted.** A player who closed the tab mid-way saw a wallet error and thought the save was stuck. It was not: they got through on a later try.\n- **Softlocks in the tutorial and Chapter 2** were fixed in 1.0.2, and a Chapter 2 crash in 1.0.3. Update before assuming you are stuck.\n- A text link reading \"here\" on one late page does nothing for two players; one reported it to the developer as a possible bug.",
+  "warning": "",
+  "confidence": "high",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/591817569256604752/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591813110514331350/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591813764140159817/",
+   "https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Dead ends",
+  "title": "Things players agree lead nowhere",
+  "address": "",
+  "summary": "Strings, sites and purchases that several players tried and got nothing from.",
+  "body": "- **The hash strings.** The storefront's internal map lists `/Tiger.html`, which holds a string in the format of a Tiger/192 hash. A second, longer string elsewhere matches SHA-512. Neither works in the Decryptor. A player ran a standard wordlist against them outside the game with no result and concluded both are meant as dead ends.\n- **The mining site.** Around 80 real hours per YIQ by one player's timing.\n- **The 18 YIQ pill** on the site reached through the hate-group trail. Two players bought it. It forwards to a thank-you page with a television on it and nothing else.\n- **The VOID page's input box.** Finding the page gives an achievement, but players who tried many entries got nothing from the box. A player who looked the answer up outside of play says even the right entry only makes a line of text flash.\n- **The letter-buttons page** reached by asking a contact for the perfect protocol. Clicking letters does strange things to your in-game PC and flashes colours. A player relays that the developers called it a homage to the first game.\n- **Addresses seen in the official trailer.** Players typed them in and got errors at launch. At least one FTP shown there is said to be reachable in play by another route.\n- **From our own playthrough notes:** the forum 100chan is an endless captcha, and the forum DarkFace demands personal documents to sign up. Neither has been seen to go further.\n\n\"Dead end\" here means nobody has reported a result, not that the developers have ruled it out.",
+  "warning": "This trail passes a site the game presents as a hate group's, and one it presents as selling a suicide method. Only the steps are given.",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/",
+   "vault:Websites.md"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "Dead ends",
+  "title": "Unsolved pages",
+  "address": "",
+  "summary": "Unsolved: pages and trails that players are still stuck on, with nothing confirmed.",
+  "body": "**Everything on this page is unsolved.** It is listed so you know you are not missing a known answer.\n\n- **The \"TV is broken\" page.** A spinning television. Many files and at least five different routes point to it, one with a note telling you to dig deeper. Clicking, patching and other tools have done nothing.\n- **A coloured code image** that looks something like a JAB code. Scanning fails, and a player notes it uses more colours than that format allows.\n- **The numbered \"binary\" files page.** After reading the others, reopening the entry called \"10 The End\" adds two more files each time, until they overlap the download button. Possibly a bug.\n- **A page with a moving chair** that can be clicked.\n- **The end of the long side trail.** After the checkbox grid and the key-page pictures, the trail reaches the page called the place where information dies, and stalls there. A developer-side poster says every answer for it can be found within this game. What lies beyond is known only from a player reading the game's files, so it is not described here, and nobody has reported where the trail finally ends.\n- **A \"sleeping pills\" page** shown in the trailer and referred to by a chat message. No route to it in play has been posted.\n- **Morse code references** on one FTP server. A player wondered whether they connect to a poem found later; nothing confirmed.\n- **A fourth ending.** Three are known. Players have looked for another along the side trail; none is reported.\n- **What Scavenger 2.0 does**, and what the open \"Only wait.\" gate leads to.",
+  "warning": "",
+  "confidence": "medium",
+  "sources": [
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://steamcommunity.com/app/3756870/discussions/0/591813764140059198/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "layer": "",
+  "category": "About this guide",
+  "title": "About this guide",
+  "address": "",
+  "summary": "What Waking Path covers, how sure it is, and what it deliberately leaves out.",
+  "body": "Waking Path is an unofficial companion written in its own words. It is not made or endorsed by NightCat Studios.\n\n**Coverage is thin, and you should know that.** When this was written there was no wiki and no full walkthrough for the game. What exists is we's own first-hand notes on the opening hub, one player's forum write-up of a single path through all three chapters, and a long forum thread where players worked on puzzles together.\n\n**Known reasonably well:** one main path from the landing page to the final site; the three endings and what decides them; how to pass the shadow-web paywall without paying; how to fund Scavenger 2.0.\n\n**Not known:** what the tutorial contains; what happens in the story between the written-up steps; how the Rafflesia puzzle works; the Decryptor's modes; what Scavenger 2.0 is for; the requirements for more than half the achievements; where the long side trail ends; whether addresses and codes are identical in every save. Pages say \"not known\" in preference to guessing. Confidence marks tell you whether a fact has one source or more.\n\n**What is left out on purpose**\n- **Nothing here comes from the game's files.** Some players posted lists extracted from them (server logins, redeem codes, unlinked addresses). The studio's licence forbids taking the game apart, so the guide prints only what a player can reach and check in play.\n- **No cheat instructions.** A leftover developer chat with debug commands is known to exist. This guide does not explain how to open or use it.\n- **A real phone number.** One in-game site displays a genuine UK phone number, and two players say that texting it led to contact with the developers. That is outside the game. The number is not printed here, and contacting it is entirely your own decision.\n- **Disturbing material.** The game uses fake red-room, pill, hate-group and suicide-themed sites as props. They are named neutrally, flagged with a warning, and only the step you need is given.\n\nIf you are affected by the themes, stop playing and talk to someone you trust or a local helpline.",
+  "warning": "Mentions the game's disturbing themes in general terms.",
+  "confidence": "high",
+  "sources": [
+   "vault:Websites.md",
+   "https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/",
+   "https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/",
+   "https://nightcatstudios.com/games-eula",
+   "https://steamcommunity.com/sharedfiles/filedetails/?id=3788628902",
+   "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0"
+  ]
+ }
+]
