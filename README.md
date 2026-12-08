@@ -71,8 +71,15 @@ project's own words.
 
 ## Building
 
-JDK 21 and the Android SDK. `./gradlew :app:assembleDebug`, tests with `./gradlew :app:testDebugUnitTest`. Release
-signing reads `wakingpath.storeFile`, `wakingpath.storePassword`, `wakingpath.keyAlias` and `wakingpath.keyPassword`
+JDK 21 and the Android SDK. `./gradlew :app:assembleFullDebug`, tests with
+`./gradlew :app:testFullDebugUnitTest :app:testPlayDebugUnitTest`.
+
+There are two editions with the same app id and key. `full` is the whole guide and is what F-Droid and GitHub Releases
+ship. `play` is the Google Play edition (`./gradlew :app:bundlePlayRelease`): its pack is built from the full one by
+`tools/build_play_pack.py` with the rules in `tools/play_pack.json`, which leave out a few optional dead-end pages and
+reword some content warnings. Rerun that script whenever the pack changes; a unit test fails if it is out of date.
+
+Release signing reads `wakingpath.storeFile`, `wakingpath.storePassword`, `wakingpath.keyAlias` and `wakingpath.keyPassword`
 from `~/.gradle/gradle.properties`.
 
 ## Licence

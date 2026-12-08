@@ -46,6 +46,15 @@ android {
         }
     }
 
+    // Two editions of the same app (same id and signing key). `full` is the whole guide, for F-Droid and GitHub
+    // Releases. `play` is for Google Play: it ships app/src/play/assets/content/pack.json, built by
+    // tools/build_play_pack.py, which leaves out a few optional dead-end pages and rewords some content warnings.
+    flavorDimensions += "store"
+    productFlavors {
+        create("full") { dimension = "store" }
+        create("play") { dimension = "store" }
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17

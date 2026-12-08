@@ -1,0 +1,1952 @@
+{
+ "version": 2,
+ "entries": [
+  {
+   "kind": "STORY",
+   "region": "Tutorial",
+   "category": "Story path",
+   "title": "The tutorial",
+   "summary": "A guided opening on the fake laptop before Chapter I starts.",
+   "body": "**How you get here:** Starting a new game. You enter a name when the game begins.\n\n**What's here**\n1. Write down the name you type, spelling and capitals included: a Chapter III site asks for it again.\n2. The tutorial teaches the Rafflesia lock puzzle. A later walkthrough step compares its puzzle to the tutorial one, and that is the only thing any public source says about the tutorial's content.\n3. No public source describes the rest of the tutorial.\n\n**Leads to:** Chapter I and the landing page.\n\n**Where players get stuck**: Patch 1.0.2 removed a softlock in the tutorial. If you are stuck on an older build, update the game.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Leave the landing page",
+   "summary": "The first page of Chapter I has one thing to do, and it is easy to skip.",
+   "body": "**How you get here:** Chapter I opens on it.\n\n**What's here**\n1. Scroll all the way down.\n2. Click the link at the foot of the page. It goes to the Ettdi Sleepy Wiki.\n\n**Leads to:** Ettdi Sleepy Wiki (https://ubolq9nqhgujo2sb8jcl.ettdi).\n\n**Where players get stuck**: Do not jump ahead by typing the wiki address. The one public walkthrough warns that some later links stay inactive unless you leave through this link.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "https://t1zijg15xdtcbdytjjdy.ettdi/"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Get Payload from the Sleepy Wiki",
+   "summary": "The wiki is the hub of Chapter I, and it hands you your first new program.",
+   "body": "**How you get here:** The link at the foot of the landing page.\n\n**What's here**\n1. Find the advert in the middle of the wiki and click it. The walkthrough quotes its text as CONTROL YOUR INTERNET; our own playthrough notes file it as GET YOUR PAYLOAD (http://payl0ad22f040388f1bx.ettdi/).\n2. On the advert's page press DOWNLOAD NOW!. A Payload icon lands on the desktop.\n3. Return to the wiki.\n\n**Leads to:** Payload, and with it every site that shows a red padlock.\n\n**Where players get stuck**: The advert is not in the wiki's link lists, so reading the lists alone never finds it. Click everything on the page.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "https://ubolq9nqhgujo2sb8jcl.ettdi",
+   "warning": "The directory also lists sites the game presents as extremist forums and suicide encouragement. None of them is needed for the main path."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Patch cyberhooligan",
+   "summary": "One site in the wiki's strange-links list hides the way forward behind a red padlock.",
+   "body": "**How you get here:** Sleepy Wiki, the strange / unsorted list: cyberhooligan is its first entry.\n\n**What's here**\n1. Open the site and copy its address.\n2. Start Payload, paste the address, press GET.\n3. Tick showDeletedElements, press PATCH, then reload the site.\n4. A link has appeared at the top. It opens the file server hamangyaj_full_dump.\n\n**Leads to:** ftp://39.49.17.18/\n\n**Where players get stuck**: A red padlock is the sign that Payload has something to do on a page. If a patch seems to do nothing, reload the page.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Read the chat logs on the dump server",
+   "summary": "A server full of saved chat logs; one of them carries the next address.",
+   "body": "**How you get here:** The link that Payload uncovers on cyberhooligan.\n\n**What's here**\n1. The server holds text files whose names start with DBC and a date. They are saved conversations, and the links inside them are what you are after.\n2. Download DBC_2020_05_13 and open it.\n3. Follow the .ettdi link in it: redrumDt7DopbGrB5vca.ettdi.\n\n**Leads to:** The red-room storefront.\n\n**Where players get stuck**: There are many logs. A second player says the 2nd and the 7th in the list are the ones that move the story; the walkthrough names only DBC_2020_05_13.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "ftp://39.49.17.18/",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Map the red-room storefront",
+   "summary": "The storefront shows nothing useful until Payload exposes its internal pages.",
+   "body": "**How you get here:** The link in DBC_2020_05_13.\n\n**What's here**\n1. Copy the address into Payload and press GET.\n2. Tick showInternalMap, press PATCH, reload.\n3. The page now reads as a list of six internal links.\n4. Open /server.html and follow the address on it: 14.93.27.58.\n5. Keep the list in mind: /redirect_after_purchase.html is needed a few steps on.\n\n**Leads to:** The server 14.93.27.58; later the room-key page.\n\n**Where players get stuck**: You never buy anything here. A purple box asking you to define \"You\" can pop up the first time you reach this site's server; one player reports that typing anything gets past it.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764139987199/)",
+   "address": "redrumDt7DopbGrB5vca.ettdi",
+   "warning": "The game presents this as a pay-per-view red-room storefront (violence as a story prop). Only the steps below are needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Crack the first red-room server",
+   "summary": "A locked file server, opened with the Rafflesia puzzle you met in the tutorial.",
+   "body": "**How you get here:** The address on the storefront's /server.html page.\n\n**What's here**\n1. Open Rafflesia from the desktop, paste 14.93.27.58 and press Start.\n2. Solve the puzzle. The walkthrough says it plays much like the tutorial one.\n3. Inside, open New Folder, then DBC_lstmonth_backup, then the file DBC_2020_08_13.txt.\n4. This log holds a bare IP address, not an .ettdi link: 103.44.31.50.\n\n**Leads to:** The server 103.44.31.50.\n\n**Where players get stuck**: Players scan the logs for .ettdi links and miss the plain number. No public source explains the Rafflesia puzzle rules.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "14.93.27.58",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Crack the second server and take the room key",
+   "summary": "A second, harder lock guards the log that contains the room key.",
+   "body": "**How you get here:** The IP address in DBC_2020_08_13.txt on the first server.\n\n**What's here**\n1. Paste 103.44.31.50 into Rafflesia and press Start. The walkthrough calls this lock fussier than the earlier ones but still fair.\n2. Download the file DBC_2020_08_13 from this server.\n3. In that log one user sends another a room key. Copy it: $]HK*hM}qv\n\n**Leads to:** The room-key page, once you know its address.\n\n**Where players get stuck**: Two servers hold a log with the same date in its name. The key is in the one on 103.44.31.50.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/)",
+   "address": "103.44.31.50",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Start the MIND purchase",
+   "summary": "An optional errand, begun now and finished in Chapter III, behind both pill endings.",
+   "body": "**How you get here:** Sleepy Wiki, bottom of the page: two links sit in the last sentence, and one of them is the mind2735 site.\n\n**What's here**\n1. The site has a red padlock. The walkthrough's author patches it in Payload with the option \"Requesting doze\" and admits not knowing whether that is required.\n2. Click \"I need clarity\".\n3. Click \"Purchase a Dose\".\n4. A three-step graphic appears. One step fills; the second keeps loading and will not finish yet.\n5. Leave it. The remaining steps open up in Chapter III.\n\n**Leads to:** Nothing yet. You return in Chapter III.\n\n**Where players get stuck**: The site's riddle names three tasks. A poster answering for the developers explains them as: see the red-room stream, get onto the shadow web, come back. No source says whether beginning in Chapter I is required or merely possible; the walkthrough begins here. Without the pills the game still ends, with Into the Void.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Enter the room key",
+   "summary": "The storefront's internal map points at the page where the key is used.",
+   "body": "**How you get here:** Back on the patched storefront, open /redirect_after_purchase.html and follow its link.\n\n**What's here**\n1. You land on a password page. The walkthrough writes its address AI4DCbl14RLBgtvgzf2B.ettdi; another player writes https://ai4dcbl14rlbgtvgzf2b.ettdi/. The two differ only in capitals.\n2. Paste the room key from the log: $]HK*hM}qv\n3. Chapter I ends here. From the MIND explanation, a red-room stream plays as a story event. No public source describes it or what the game does between this page and the start of Chapter II.\n\n**Leads to:** Chapter II.\n\n**Where players get stuck**: The storefront only sells keys; the stream lives on a different site. Buyers were sent there after paying, which is why the redirect page has the address.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+   "warning": "This page is the door to the red-room stream the game stages as a story event. Violence as a story prop."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Find the working I FEEL LUCKY site",
+   "summary": "Chapter II starts with a page that throws random sites at you; one of them works.",
+   "body": "**How you get here:** A new link you receive as Chapter II begins. No source says where it shows up.\n\n**What's here**\n1. Press I FEEL LUCKY. Most of the sites it serves are dead.\n2. Keep pressing until the page titled LET THE SHADOW FALL ON YOU loads: https://00q0zbcgz5fqjsukmbpa.ettdi/\n\n**Leads to:** LET THE SHADOW FALL ON YOU.\n\n**Where players get stuck**: The dead results are not a bug and not a puzzle. Only this one result matters for the main path.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Get past LET THE SHADOW FALL ON YOU",
+   "summary": "The page looks empty of things to do, but part of it can be clicked.",
+   "body": "**How you get here:** The I FEEL LUCKY button.\n\n**What's here**\n1. Hunt for a hidden clickable spot. Sources disagree on its place: the walkthrough says to click the top left over and over; a later player got nothing there and, after many reloads, found the cursor change just below the words.\n2. The page reloads to a dropdown asking \"What do you want?\". Pick LET THE SHADOW FALL ON YOU.\n3. A wall of text follows in which that phrase repeats. Click each occurrence of it.\n4. When the last one is clicked, a new address opens in another tab.\n\n**Leads to:** A locked server (address not printed in any source).\n\n**Where players get stuck**: If nothing responds, reload and sweep the cursor around the title until it turns into a hand. Miss a single repeat in the text wall and the new tab never opens.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/568178748713607971/)",
+   "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Open the .dialogs server",
+   "summary": "The address from the text wall is locked, and behind the lock is another stack of chat logs.",
+   "body": "**How you get here:** The tab opened by the wall of text.\n\n**What's here**\n1. Copy the new address into Rafflesia; solving it gives a username and password.\n2. Log in and open the folder named .dialogs.\n3. Open DBC_2020_06_23.txt.\n4. Take the third link in the file. Keep the file: the scrambled text at its end is used later.\n\n**Leads to:** The message site.\n\n**Where players get stuck**: The folder name starts with a dot and is easy to overlook in a list. No source prints this server's address.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Patch the message site",
+   "summary": "A page of messages with a red padlock, so Payload comes out again.",
+   "body": "**How you get here:** The third link in DBC_2020_06_23.txt.\n\n**What's here**\n1. Paste the site's address into Payload and press GET.\n2. Tick the checkboxes that are new for this site, press PATCH, reload. The walkthrough does not name the options.\n3. Click the blue bottle that is now on the page.\n4. Go on to the server 30.0.9.291.\n\n**Leads to:** The server 30.0.9.291.\n\n**Where players get stuck**: The walkthrough lists the bottle and the server as consecutive steps without saying whether the bottle shows the address or opens it. No source prints the site's own address.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Search the server 30.0.9.291",
+   "summary": "A file server whose reading matter includes the address of someone to talk to.",
+   "body": "**How you get here:** The message site, after the blue bottle.\n\n**What's here**\n1. If it asks for a login, run the address through Rafflesia. The walkthrough is unsure whether a lock is always there.\n2. Open the folder \"ruk esoteric\".\n3. Open the file \"the shadow internet\".\n4. Note the chat address in it: 13.30.31.19.\n5. Read the other large text files here as well. A player hints that the password you need two steps on stands out in them.\n\n**Leads to:** The contact at 13.30.31.19.\n\n**Where players get stuck**: The address is typed exactly as shown, 291 included, even though no real IP address ends that way.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "30.0.9.291"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Talk to the contact",
+   "summary": "A chat contact gives you the proof of payment you never made.",
+   "body": "**How you get here:** The chat address in \"the shadow internet\".\n\n**What's here**\n1. Open a chat with 13.30.31.19.\n2. Answer however you like. The walkthrough's author believes every choice ends the same way.\n3. You come away with a transaction hash and a tx id. Copy both into Notes, along with the contact's IP.\n\n**Leads to:** Restore Purchase at the shadow-web paywall.\n\n**Where players get stuck**: One player describes a second route with no chat: a transaction.txt file turned up by the browser's hidden-file scan on an ordinary site. Nobody names that site, and another player could not make such a file work.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "13.30.31.19"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Decrypt the paywall address",
+   "summary": "The log you already read has one more thing in it: a block of ciphertext.",
+   "body": "**How you get here:** DBC_2020_06_23.txt, from the .dialogs folder.\n\n**What's here**\n1. Reopen the file and copy the scrambled text at the very bottom.\n2. Paste it into the Decryptor.\n3. The output is a link. Open it.\n4. Press Confirm, click the link that appears, then press Next.\n\n**Leads to:** The shadow-web paywall.\n\n**Where players get stuck**: The page asks for 600 YIQ. Do not try to raise it: no player has reported a way to earn that much, and the game expects you to get round the charge.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Restore Purchase at the paywall",
+   "summary": "The 600 YIQ charge is skipped by claiming you have paid already.",
+   "body": "**How you get here:** The decrypted link, after Confirm and Next.\n\n**What's here**\n1. Press Restore Purchase.\n2. Enter the hash and the tx id from the chat.\n3. Enter the contact's IP: 13.30.31.19.\n4. Enter the password. No public source states it. The hints players give: the shape of the password boxes is itself a clue; it stands out in the bigger text files on 30.0.9.291; and it has appeared twice in this chapter, as something you clicked, so look at how the chapter began.\n5. One player solved it by trial: boxes turned white when a letter was right.\n\n**Leads to:** The shadow web and Chapter III. No public source describes the moment of entry.\n\n**Where players get stuck**: Players assume the password is something new to find. Every hint says you have met it already.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "Run SHDWseeker",
+   "summary": "A background program now does the searching for you, slowly.",
+   "body": "**How you get here:** Chapter III. The walkthrough simply says to download SHDWseeker and start it; no source says which page offers it.\n\n**What's here**\n1. Launch SHDWseeker and leave it running while you browse.\n2. Now and then it calls for attention and sets a short puzzle. Solve it and the search carries on.\n3. Over time it hands you shadow-web addresses. They look different: cosmos:// at the front, .shadow at the end.\n4. Two finds matter: ttt_shift (only for the pill endings) and sdw_butterfly (always).\n\n**Leads to:** ttt_shift and sdw_butterfly.\n\n**Where players get stuck**: This step is mostly waiting. One player reports the program eventually announcing that every site has been found, so the list is finite.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter III",
+   "category": "Optional",
+   "title": "Give your name at ttt_shift",
+   "summary": "A shadow site that asks who you are, and counts as the second MIND task.",
+   "body": "**How you get here:** SHDWseeker, once it lists ttt_shift. Only needed if you began the MIND purchase.\n\n**What's here**\n1. Open ttt_shift.\n2. Type your name into the page.\n3. The walkthrough's author thinks it must match, exactly, the name given when the game began.\n\n**Leads to:** Back to MIND for the dose.\n\n**Where players get stuck**: The MIND graphic words its second step as dying; this page is how the walkthrough completes it. The developer-side explanation says reaching the shadow web is what counts, so the visit may not be strictly needed; do it to be safe. No source prints the address of ttt_shift.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter III",
+   "category": "Optional",
+   "title": "Collect the dose from MIND",
+   "summary": "With the shadow web reached, the purchase begun in Chapter I can be finished.",
+   "body": "**How you get here:** Sleepy Wiki, the link at the bottom, after the ttt_shift step.\n\n**What's here**\n1. Click \"Purchase a Dose\", then \"I need clarity\". All three steps should now fill, followed by a notice that the purchase went through.\n2. Click Proceed.\n3. Click Request a Dose.\n4. A pill bottle appears on the desktop. Nothing more is done with it until the final site.\n\n**Leads to:** The pill choice on the final site.\n\n**Where players get stuck**: If a button does nothing, patch the site in Payload with \"Requesting doze\" and retry. One player was told a second playthrough is needed; a poster answering for the developers says it is not, and that a third box staying empty with SHDWseeker installed is a bug to report.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "Wait for sdw_butterfly",
+   "summary": "The last shadow site you need is one SHDWseeker takes a while to turn up.",
+   "body": "**How you get here:** SHDWseeker, after enough running time.\n\n**What's here**\n1. Open sdw_butterfly: cosmos://v5jqz0b8ld.shadow/\n2. Give the page a few seconds; its content loads late.\n3. Click the last link on it: https://xzzzzzzzzzz0zzzz0zz0.ettdi/\n\n**Leads to:** The final site.\n\n**Where players get stuck**: The links are not there the instant the page opens, so it can look empty. The walkthrough describes the page as having a cheerful, pretty picture.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "cosmos://v5jqz0b8ld.shadow/"
+  },
+  {
+   "kind": "STORY",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "Confirm on the final site",
+   "summary": "Two button presses end the game, so finish any side business first.",
+   "body": "**How you get here:** The last link on sdw_butterfly.\n\n**What's here**\n1. Decide first whether you want a pill ending. If so, the bottle must already be on your desktop.\n2. Click I’VE BEEN THERE.\n3. Click CONFIRM.\n4. Without the pills the game ends here with Into the Void.\n\n**Leads to:** An ending.\n\n**Where players get stuck**: The walkthroughs list nothing after CONFIRM except the pill prompt, so treat this as the point of no return for the MIND branch.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "https://xzzzzzzzzzz0zzzz0zz0.ettdi/"
+  },
+  {
+   "kind": "STORY",
+   "region": "Endings",
+   "category": "Optional",
+   "title": "The pill choice",
+   "summary": "Players who carry the MIND pills get one last question after confirming.",
+   "body": "**How you get here:** The final site, with the pill bottle on your desktop.\n\n**What's here**\n1. After CONFIRM the game asks whether you take the pill.\n2. \"Take the pill.\" gives the Escape ending.\n3. \"Don’t take the pill.\" gives the Sisyphean Labour ending.\n\n**Leads to:** The end of the game.\n\n**Where players get stuck**: No source says whether you can reload to see the other answer, so plan on a second run or a backup of your save.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "The landing page",
+   "summary": "Where Chapter I begins.",
+   "body": "**How you get here:** Chapter I opens on it.\n\n**What's here**\n1. An introduction to the deep internet and its two styles of searching.\n2. At the very bottom: the link to the Ettdi Sleepy Wiki.\n\n**Leads to:** Ettdi Sleepy Wiki.\n\n**Where players get stuck**: Leaving any other way than the bottom link is reported to leave some later links inactive.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "https://t1zijg15xdtcbdytjjdy.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Ettdi Sleepy Wiki",
+   "summary": "A link directory and the hub of the opening chapter.",
+   "body": "**How you get here:** The link at the foot of the landing page.\n\n**What's here**\n1. Link lists by category: forums, music and graphics, net art, games, charity, strange / unsorted.\n2. An advert in the middle of the page: the Payload download.\n3. Strange / unsorted, first entry: cyberhooligan, the main path.\n4. Two links in the closing sentence at the bottom. One is MIND (optional, needed for two endings). The other is a site the game presents as suicide encouragement; the main path does not use it.\n\n**Leads to:** The Payload download page, cyberhooligan, MIND.\n\n**Where players get stuck**: One player clicked every link, tried Payload and was still stuck. The answer given: the server reached through cyberhooligan, and the chat logs on it.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "https://ubolq9nqhgujo2sb8jcl.ettdi",
+   "warning": "The directory also lists sites the game presents as extremist forums and suicide encouragement. None of them is needed for the main path."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Payload download page",
+   "summary": "The advert page that gives you Payload.",
+   "body": "**How you get here:** The advert in the middle of the Sleepy Wiki.\n\n**What's here**\n1. A DOWNLOAD NOW! button. Press it and Payload's icon is placed on the desktop.\n\n**Leads to:** Payload.\n\n**Where players get stuck**: The address comes from our own playthrough notes, which label the advert GET YOUR PAYLOAD; the public walkthrough quotes the advert as CONTROL YOUR INTERNET and gives no address. The wording may differ between builds.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "http://payl0ad22f040388f1bx.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "cyberhooligan",
+   "summary": "A red-padlock site that hides its only useful link.",
+   "body": "**How you get here:** Sleepy Wiki, first entry of the strange / unsorted list.\n\n**What's here**\n1. Red padlock: Payload works here.\n2. Payload option showDeletedElements, then PATCH and reload.\n3. After the patch, a link at the top of the page to the server hamangyaj_full_dump.\n\n**Leads to:** ftp://39.49.17.18/\n\n**Where players get stuck**: Unpatched, the page is a dead end, which is why players leave it too early.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "hamangyaj_full_dump",
+   "summary": "A dump of chat logs.",
+   "body": "**How you get here:** The restored link on cyberhooligan.\n\n**What's here**\n1. Text files named DBC plus a date: saved chats between deep-web users.\n2. DBC_2020_05_13 is the one the walkthrough uses.\n3. A second player singles out the 2nd and 7th files in the list as the important ones.\n\n**Leads to:** The red-room storefront.\n\n**Where players get stuck**: No login is mentioned by either source. Read the logs for links and IP addresses, not for the talk.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "ftp://39.49.17.18/",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "FILE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "DBC_2020_05_13",
+   "summary": "The chat log that points at the storefront.",
+   "body": "**How you get here:** Download it from hamangyaj_full_dump (ftp://39.49.17.18/).\n\n**What's here**\n1. One link matters: redrumDt7DopbGrB5vca.ettdi.\n\n**Leads to:** The red-room storefront.\n\n**Where players get stuck**: The link is buried in conversation; scan for the .ettdi ending.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "The red-room storefront",
+   "summary": "A key shop for a stream; you need its hidden pages, not its goods.",
+   "body": "**How you get here:** The link in DBC_2020_05_13.\n\n**What's here**\n1. Red padlock. Payload option showInternalMap, then PATCH and reload.\n2. The patched page lists six internal links. The walkthrough uses two and does not name the other four.\n3. /server.html: holds the address 14.93.27.58.\n4. /redirect_after_purchase.html: holds the link to the room-key page.\n\n**Leads to:** The server 14.93.27.58 and the room-key page.\n\n**Where players get stuck**: Nothing has to be bought. A \"Define You\" box with five lines may appear on first contact with the site's server; one player got through by typing anything.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764139987199/)",
+   "address": "redrumDt7DopbGrB5vca.ettdi",
+   "warning": "The game presents this as a pay-per-view red-room storefront (violence as a story prop). Only the steps below are needed."
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Red-room server 14.93.27.58",
+   "summary": "The first locked server on the storefront trail.",
+   "body": "**How you get here:** The address on the storefront's /server.html.\n\n**What's here**\n1. Locked: Rafflesia opens it.\n2. New Folder > DBC_lstmonth_backup > DBC_2020_08_13.txt.\n3. That log contains the IP 103.44.31.50.\n\n**Leads to:** Red-room server 103.44.31.50.\n\n**Where players get stuck**: The walkthrough heads this part \"ftp-41985\", which looks like the server's displayed name; it does not say so outright.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "14.93.27.58",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Red-room server 103.44.31.50",
+   "summary": "The second locked server, with the log that holds the key.",
+   "body": "**How you get here:** The IP in DBC_2020_08_13.txt on 14.93.27.58.\n\n**What's here**\n1. Locked: a tougher Rafflesia puzzle.\n2. DBC_2020_08_13: download it. It contains the room key.\n\n**Leads to:** The room key, and so the room-key page.\n\n**Where players get stuck**: No source explains what makes this Rafflesia round harder, only that it is touchier.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "103.44.31.50",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "FILE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "DBC_2020_08_13 (room key)",
+   "summary": "The chat log in which a room key changes hands.",
+   "body": "**How you get here:** Download it from 103.44.31.50.\n\n**What's here**\n1. A line where one user passes a room key to another.\n2. The key: $]HK*hM}qv\n\n**Leads to:** The room-key page.\n\n**Where players get stuck**: A file with nearly the same name sits on 14.93.27.58; that one only holds an IP address.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/)",
+   "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "The room-key page",
+   "summary": "A single password box that closes Chapter I.",
+   "body": "**How you get here:** The link on the storefront's /redirect_after_purchase.html.\n\n**What's here**\n1. A password field. It takes the room key from the chat log.\n2. The key: $]HK*hM}qv\n3. Address spellings differ between posters: AI4DCbl14RLBgtvgzf2B.ettdi in the walkthrough, https://ai4dcbl14rlbgtvgzf2b.ettdi/ from another player. Only the capitals change.\n\n**Leads to:** The red-room stream as a story event, then Chapter II. No public source describes either.\n\n**Where players get stuck**: Players find this page before the key and assume the password is hidden on the page itself. It is in a file two servers away.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/)",
+   "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+   "warning": "This page is the door to the red-room stream the game stages as a story event. Violence as a story prop."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "MIND",
+   "summary": "A pill seller whose order takes the whole game to fill.",
+   "body": "**How you get here:** Sleepy Wiki, one of the two links in the bottom sentence.\n\n**What's here**\n1. Red padlock. Payload offers the option \"Requesting doze\" here; whether patching is required is not settled.\n2. Buttons: \"I need clarity\", \"Purchase a Dose\", later Proceed and Request a Dose.\n3. A three-step progress graphic. In Chapter I only the first step completes.\n4. The three tasks, as explained by a poster answering for the developers: see the red-room stream, get onto the shadow web, return here.\n5. Once all three are done and the dose is requested, a pill bottle sits on the desktop.\n\n**Leads to:** The Escape and Sisyphean Labour endings.\n\n**Where players get stuck**: The walkthrough gives the two opening buttons in one order for Chapter I and the opposite order for Chapter III. If one order does nothing, try the other.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The I FEEL LUCKY page",
+   "summary": "A random-site button with one result that matters.",
+   "body": "**How you get here:** A new link handed to you when Chapter II starts.\n\n**What's here**\n1. A button, I FEEL LUCKY, that opens a random site on each press.\n2. Most results do not load.\n3. The one to wait for: https://00q0zbcgz5fqjsukmbpa.ettdi/\n\n**Leads to:** LET THE SHADOW FALL ON YOU.\n\n**Where players get stuck**: No source prints this page's address or says where the new link appears.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "LET THE SHADOW FALL ON YOU",
+   "summary": "A near-empty page with a hidden way in.",
+   "body": "**How you get here:** The I FEEL LUCKY button.\n\n**What's here**\n1. A hidden click target. Top left according to the walkthrough; beneath the words, after repeated reloads, according to a second player.\n2. Next: a dropdown labelled \"What do you want?\". Choose the option that matches the page's title.\n3. Next: a wall of text. Click the title phrase wherever it occurs.\n4. Result: a new tab with a locked address.\n\n**Leads to:** The .dialogs server.\n\n**Where players get stuck**: The two reports on the hidden spot conflict, so try both places and reload between attempts.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/568178748713607971/)",
+   "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The .dialogs server",
+   "summary": "A locked server holding the Chapter II chat logs.",
+   "body": "**How you get here:** The tab that opens after the wall of text.\n\n**What's here**\n1. Locked: Rafflesia returns a username and password.\n2. A folder named .dialogs.\n3. In it: DBC_2020_06_23.txt.\n\n**Leads to:** The message site and, through the same file, the shadow-web paywall.\n\n**Where players get stuck**: No source prints the address or says outright what kind of server this is; it has folders, so it is listed here as a file server.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "FILE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "DBC_2020_06_23.txt",
+   "summary": "A chat log you need twice.",
+   "body": "**How you get here:** The .dialogs folder.\n\n**What's here**\n1. Several links. The third opens the message site.\n2. At the bottom, a block of ciphertext. The Decryptor turns it into the paywall's address.\n\n**Leads to:** The message site; the shadow-web paywall.\n\n**Where players get stuck**: The ciphertext is easy to take for junk on first reading. The walkthrough sends you back for it only after the chat.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The message site",
+   "summary": "A page of posted messages with a red padlock.",
+   "body": "**How you get here:** The third link in DBC_2020_06_23.txt.\n\n**What's here**\n1. Red padlock. Payload shows checkboxes not seen on earlier sites; tick them, PATCH, reload.\n2. A blue bottle to click after the patch.\n\n**Leads to:** The server 30.0.9.291.\n\n**Where players get stuck**: No source gives the address, the option names, or what the bottle shows.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Server 30.0.9.291",
+   "summary": "A file server of odd reading, with a chat address in it.",
+   "body": "**How you get here:** The message site, after the blue bottle.\n\n**What's here**\n1. May be locked; use Rafflesia if so.\n2. Folder \"ruk esoteric\" > file \"the shadow internet\".\n3. Other large text files. Players point here for the Restore Purchase password, saying it is not buried but hard to miss.\n\n**Leads to:** The contact at 13.30.31.19.\n\n**Where players get stuck**: One player reread everything here without spotting the password and ended up finding it by trial at the paywall.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "30.0.9.291"
+  },
+  {
+   "kind": "FILE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "the shadow internet",
+   "summary": "A text file that names a contact.",
+   "body": "**How you get here:** Server 30.0.9.291, folder \"ruk esoteric\".\n\n**What's here**\n1. A chat address: 13.30.31.19.\n\n**Leads to:** The contact at 13.30.31.19.\n\n**Where players get stuck**: It is a chat address, so it goes into the chat program, not the browser.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The contact at 13.30.31.19",
+   "summary": "A chat contact, not a site: the source of the payment details.",
+   "body": "**How you get here:** The chat address in \"the shadow internet\".\n\n**What's here**\n1. A multiple-choice conversation. The walkthrough's author believes any answers work.\n2. It ends with a transaction hash and a tx id.\n\n**Leads to:** Restore Purchase at the shadow-web paywall, which also asks for this IP.\n\n**Where players get stuck**: The values are not printed in any source and may differ per save. Copy yours down.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "13.30.31.19"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The shadow-web paywall",
+   "summary": "The gate to the shadow web: 600 YIQ, or proof of an earlier payment.",
+   "body": "**How you get here:** Decrypt the text at the bottom of DBC_2020_06_23.txt; press Confirm, follow the revealed link, press Next.\n\n**What's here**\n1. A price of 600 YIQ.\n2. A Restore Purchase button. It wants four things: a hash, a tx id, an IP address, a password.\n3. Hash and tx id: from the chat. IP: 13.30.31.19.\n4. Password: not stated by any source. Hints: the layout of the boxes; the large text files on 30.0.9.291; something clicked earlier in this chapter.\n\n**Leads to:** The shadow web (Chapter III).\n\n**Where players get stuck**: Three players confirm that the wall is bypassed, never paid. The address itself only exists as the Decryptor's output, and no source prints it.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter III",
+   "category": "Optional",
+   "title": "ttt_shift",
+   "summary": "A shadow site that wants your name.",
+   "body": "**How you get here:** SHDWseeker lists it after some running time.\n\n**What's here**\n1. A field for a name. Enter the one you gave when the game began.\n\n**Leads to:** The second step on MIND.\n\n**Where players get stuck**: No source prints its cosmos:// address. The exact-match rule is the walkthrough author's belief, not a tested fact. A developer-side poster describes the second MIND task as simply reaching the shadow web, so the two accounts differ on whether this page is required.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "sdw_butterfly",
+   "summary": "The shadow site with the door to the end.",
+   "body": "**How you get here:** SHDWseeker lists it after a long run.\n\n**What's here**\n1. A page with a bright, pleasant graphic whose content takes a few seconds to appear.\n2. Its last link: https://xzzzzzzzzzz0zzzz0zz0.ettdi/\n\n**Leads to:** The final site.\n\n**Where players get stuck**: sdw_butterfly is the name the walkthrough uses for this find; wait for the page to finish loading before judging it empty.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)",
+   "address": "cosmos://v5jqz0b8ld.shadow/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "The final site",
+   "summary": "Where every known ending is decided.",
+   "body": "**How you get here:** The last link on sdw_butterfly.\n\n**What's here**\n1. A button: I’VE BEEN THERE.\n2. Then: CONFIRM.\n3. With the MIND pill bottle on your desktop, one more prompt: \"Take the pill.\" or \"Don’t take the pill.\"\n\n**Leads to:** Into the Void, Escape or Sisyphean Labour.\n\n**Where players get stuck**: Confirming ends the run. Get the pills first if you want either of the other two endings.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)",
+   "address": "https://xzzzzzzzzzz0zzzz0zz0.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Dead end",
+   "title": "100chan",
+   "summary": "An imageboard on the Sleepy Wiki that never lets you past its human check.",
+   "body": "**How you get here:** Forums list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A captcha, then another, then another. In our playthrough it never ended.\n2. No board was ever reached, so no links or files are recorded.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Solving captchas in the hope that the next one is the last. No source reports getting through; leave after a few tries. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://RkyP3hqslA1sBDMdBdUw.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Dead end",
+   "title": "DarkFace",
+   "summary": "A forum on the Sleepy Wiki whose sign-up form asks for far too much.",
+   "body": "**How you get here:** Forums list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A registration form. According to our playthrough it wants a home address, a description of tattoos and identity documents before it will make an account.\n2. Nothing past the form has been recorded.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Wondering whether an account is required. No source needs one for any ending, and the game never hands you papers to upload. Skip it. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://Kzl6UdmGeuRvT6yh9QUV.ettdi",
+   "warning": "A forum that demands personal details and identity papers, used as a prop. Nothing is needed here; never type real details into the game."
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "unkn0wn",
+   "summary": "An anonymous chat site on the Sleepy Wiki where one stranger has something odd to say.",
+   "body": "**How you get here:** Forums list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A conversation with a single random user. In our playthrough the exchange was strange and the stranger announced that they belong to the game's plot.\n2. No link, file or password came out of it.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Treating the stranger's claim as a clue. No public post ties this chat to a later step. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://HFMPv5gue1Dbct31WYAx.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Dead end",
+   "title": "RichWeb",
+   "summary": "The members-only network for the wealthy returns from the first game, entry fee and all.",
+   "body": "**How you get here:** Forums list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A sign-up that costs 2,000 YIQ. Our notes say it works like its counterpart in the first game.\n2. Nothing behind the fee has been seen by anyone.\n\n**Leads to:** Nothing known.\n\n**Where players get stuck**: Saving up for it. The free YIQ that players have found adds up to a few dozen, and nobody has reported a fair way to reach 2,000. Treat it as a wall for now.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "https://richWebricHT256n8IAk.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "drknet.radio",
+   "summary": "An internet radio station listed on the Sleepy Wiki.",
+   "body": "**How you get here:** Music & Graphics list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. Music that plays in the browser; we liked it.\n2. An unsettling photograph on the page.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "http://14vnzmujmatxclnkz6nu.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Photos FTP",
+   "summary": "A photo server listed beside the radio on the Sleepy Wiki.",
+   "body": "**How you get here:** Music & Graphics list on the Ettdi Sleepy Wiki, under the label Photos.\n\n**What's here**\n1. An FTP server. Our own playthrough notes give the address and defer the details to a separate page that has not been written up yet.\n2. Whether it opens freely or needs Rafflesia is not recorded from play.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "ftp://99.13.254.204/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Only wait.",
+   "summary": "A net-art page on the Sleepy Wiki with a gate and a clock.",
+   "body": "**How you get here:** Net Art list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A picture of a medieval gate with a countdown running beside it.\n2. The timer starts with your first visit and keeps going; coming back later does not restart it. On our later visit the gate stood open.\n3. A player on the forum mentions a stage of the wait that lasts twelve hours, so there is more than one stage.\n\n**Leads to:** Not recorded. No source says what, if anything, lies beyond the open gate.\n\n**Where players get stuck**: Sitting on the page. Open it once early in Chapter I so the clock is running, then get on with the story and look in again later.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "https://ao5ihrwkogzl5blcptbc.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Number Battle",
+   "summary": "A browser game listed on the Sleepy Wiki.",
+   "body": "**How you get here:** Games list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A game by that name. Our own playthrough notes record the address and nothing else.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://uaxsscvrzpcky3feajqf.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Minesweeper FTP",
+   "summary": "An FTP server on the Sleepy Wiki that offers a game as a download.",
+   "body": "**How you get here:** Games list on the Ettdi Sleepy Wiki; the link is labelled `ftp_minesweeper.rdx`.\n\n**What's here**\n1. An FTP server. Going by the label it holds a program file, `ftp_minesweeper.rdx`.\n2. Nobody has written down what the program does once it runs.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "ftp://98.40.1.23/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "PLAY GRAND CASINO",
+   "summary": "A casino listed among the Sleepy Wiki's games.",
+   "body": "**How you get here:** Games list on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. A casino site. Our own playthrough notes record the address and nothing else.\n2. No player has reported winning YIQ here, or losing it.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n**Where players get stuck**: Hoping it is the missing source of money. No source says it pays out; the known free YIQ comes from chats.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://to14kqrjdn1j4oeqfi9a.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Save Bronny!!!",
+   "summary": "A fundraising page on the Sleepy Wiki whose contact is worth far more if you leave them alone at first.",
+   "body": "**How you get here:** Charity list on the Ettdi Sleepy Wiki. Our own playthrough notes have the link's name but not its address; the wiki link is the way in.\n\n**What's here**\n1. A donation appeal with a chat address for the person behind it. Use S_Talk for that address; it is printed on the page itself.\n2. **Do not open that chat in Chapter I.** If your first conversation happens later, the contact talks differently and ends by offering four choices. One of them asks for YiQun, and the reply is a token.\n3. Type the token into the wallet with `yiqun:` in front and no space, or the wallet rejects it.\n4. Players say the amount covers Scavenger 2.0 almost exactly.\n5. One player saw the padlock turn rainbow after donating.\n\n**Leads to:** Money for Scavenger 2.0, and through it the optional text-file trail.\n\n**Where players get stuck**: Chatting too early. Players who did found the line closed for good on that save and had to start a new game. Sources differ on the earliest safe moment: one says once Chapter II has begun, another says once you are inside the shadow web. Waiting for the shadow web satisfies both. You do not have to donate anything. The name is spelled Bronny in our first-hand notes; forum posts use both Bonny and Bronny.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "rusty pipes",
+   "summary": "One of the unexplained links in the Sleepy Wiki's odds-and-ends list.",
+   "body": "**How you get here:** Strange / Unsorted Links on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. Our own playthrough notes record the address and nothing else.\n2. A hidden Steam achievement is called RUSTY PIPES BROKEN and most players have it. No source says what earns it, so the connection to this page is only a matching name.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/stats/3756870/achievements)",
+   "address": "https://sm30tvjmctynukgl8tiv.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "ftp2",
+   "summary": "An FTP server with a bare label in the Sleepy Wiki's odds-and-ends list.",
+   "body": "**How you get here:** Strange / Unsorted Links on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. An FTP server. Our own playthrough notes record the address and nothing else.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "ftp://89.200.188.22/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Secret",
+   "title": "The Sisyphean grid",
+   "summary": "A page of tick boxes on the Sleepy Wiki that matters much later than it appears.",
+   "body": "**How you get here:** Strange / Unsorted Links on the Ettdi Sleepy Wiki; the label is cut short as \"sisyphean lab...\".\n\n**What's here**\n1. A square field of tick boxes, roughly sixteen a side. Ticking every one spells out the page's full name.\n2. One player remembers finding a few boxes already ticked on a first visit.\n3. Late in the optional trail, a file called `HappyToKnowYou.txt` sends you back here with directions for which boxes to tick.\n\n**Leads to:** The next file on the side trail, `can i tell you.txt`, which points at the red-room password page.\n\n**Where players get stuck**: The directions in the file. Posters disagreed about the starting box (one read it as B-10, a later post says that only orients you and the real start is column 8 of the second row) and about the second corner (lower right wiped the board for one player, lower left held for another). A wrong tick clears everything. The puzzle page gives the sequence that was finally posted. The page has nothing to do with the ending of the same name.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)",
+   "address": "https://iamie4i1cheguso1jj3s.ettdi/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Loading...",
+   "summary": "A link in the Sleepy Wiki's odds-and-ends list that is named after a progress message.",
+   "body": "**How you get here:** Strange / Unsorted Links on the Ettdi Sleepy Wiki.\n\n**What's here**\n1. Our own playthrough notes record the address and nothing else.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "https://blkkv9znosp70nipia1p.ettdi/"
+  },
+  {
+   "kind": "FTP",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "The unnamed FTP",
+   "summary": "An FTP server on the Sleepy Wiki whose link is a row of punctuation.",
+   "body": "**How you get here:** Strange / Unsorted Links on the Ettdi Sleepy Wiki. The link text is `._.._,,-.` rather than a name.\n\n**What's here**\n1. An FTP server. Our own playthrough notes record the address and nothing else.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*",
+   "address": "ftp://100.40.1.230/"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "Chat contact 192.168.47.203",
+   "summary": "A chat address from the opening area with no description attached.",
+   "body": "**How you get here:** Our own playthrough notes file this address with the Ettdi Sleepy Wiki's links, without saying where on the wiki it is printed.\n\n**What's here**\n1. A contact for S_Talk. Who answers has not been written down.\n2. It may or may not be the fundraising page's contact; the notes do not say.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n**Where players get stuck**: Opening every chat as soon as you see it. Several contacts in this game answer differently, or stop answering, depending on when you first write to them, and the fundraising contact must be left alone in Chapter I. Until this address is identified, the careful choice is to wait.\n\n*Not yet cross-checked against a second source.*",
+   "address": "chat://192.168.47.203"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter I",
+   "category": "Dead end",
+   "title": "Tiger.html",
+   "summary": "A page on the red-room storefront's internal map that holds one long string.",
+   "body": "**How you get here:** Patch the red-room storefront with Payload so that its internal pages are listed. `/Tiger.html` is in that list.\n\n**What's here**\n1. A single line of hexadecimal with a short tag after it.\n2. The Decryptor refuses it. Players identified it as a Tiger hash with 192 bits, which is a fingerprint and cannot be turned back into text.\n\n**Leads to:** Nothing.\n\n**Where players get stuck**: Trying to crack it. One player ran a large public password list against it with no hit. A second string elsewhere in the game is a SHA-512 hash and behaves the same way. Players treat both as scenery.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/)",
+   "warning": "Part of the red-room storefront, a violent prop site on the main path."
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Dead end",
+   "title": "The mining site",
+   "summary": "A site that pays YIQ for leaving it open, at a rate that makes it pointless.",
+   "body": "**How you get here:** A text file gives the address. The one player who recalls it places that file before the shadow web and is not sure which file it was.\n\n**What's here**\n1. A miner that slowly earns YIQ while the page stays open.\n2. One player timed it and worked out roughly eighty hours of real time for a single YIQ.\n\n**Leads to:** Nothing.\n\n**Where players get stuck**: Leaving the PC on overnight. The yield is too small to matter; the money for Scavenger 2.0 comes from the fundraising page's contact.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The four-digit code page",
+   "summary": "A page crowded with concealed text that hands out different files for different codes.",
+   "body": "**How you get here:** Not recorded. Players describe it as the page with lots of hidden text and never say which link or file led them to it. The address is given as posted, without a scheme.\n\n**What's here**\n1. An input for a four-digit code.\n2. The digits are 0, 2, 4 and 9 in some order. About five of the twenty-four orders are accepted, and each accepted order gives something different.\n3. One order gives `wtf.txt`, the file that leads on to the hate-group site.\n4. The VOID page comes from here as well.\n5. One player links this page to a `transaction.txt` route around the shadow-web paywall, from memory.\n\n**Leads to:** `wtf.txt`, the hate-group site, the VOID page.\n\n**Where players get stuck**: Stopping after the first code that works. Try every order and keep each file. Posters write the digits in different orders and none of them says which order gives which file.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)",
+   "address": "hf9f7rypdefvj2nijmn7.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Dead end",
+   "title": "The VOID page",
+   "summary": "A page with one input box that a hidden achievement is named after.",
+   "body": "**How you get here:** Through the four-digit code page: one of its accepted codes puts you on the trail to it. One player believes a chat contact met on the hate-group trail is involved. No address has been posted.\n\n**What's here**\n1. An input box.\n2. Arriving seems to be the point: the hidden achievement VOID is reported for finding the page, though the player who says so is not certain of the exact trigger.\n\n**Leads to:** Nothing.\n\n**Where players get stuck**: The input. Players tried many phrases. The only answer known was read out of the game's files rather than found in play, and its poster says all it does is flash a line of text. This page is also not the Into the Void ending.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Optional",
+   "title": "The hate-group site",
+   "summary": "A recruitment site for a hate group, used by the game as a waypoint on the optional trail.",
+   "body": "**How you get here:** Through `wtf.txt`, which you get from one accepted code on the four-digit code page. The file carries the address; players did not post it.\n\n**What's here**\n1. A site the game presents as the web presence of a white-supremacist group. It is a prop.\n2. The group also has an FTP server with a login. Its credentials have only been published from the game's files, so they are not given here.\n3. A fake browser-history page and a pill shop belong to the same branch.\n\n**Leads to:** The nickname form, where the name from the shadow-web hint is used; and, by one player's recollection, the FTP that the trailer shows.\n\n**Where players get stuck**: Reading the site for clues. Only the onward link and the server matter.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)",
+   "warning": "A site the game presents as belonging to a racist hate group. Take the link you came for and move on."
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Optional",
+   "title": "The fake browser-history page",
+   "summary": "A page dressed up as a list of visited sites.",
+   "body": "**How you get here:** Not recorded. It is mentioned once, as something most players on the hate-group branch will have seen.\n\n**What's here**\n1. A page laid out like a browser's history.\n2. The last entry in the list is a link to the pill shop.\n\n**Leads to:** a dead end.\n\n**Where players get stuck**: Nothing reported. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The symbols page",
+   "summary": "A page of symbols that looks inert and is not.",
+   "body": "**How you get here:** Not recorded. Players name the page as where a hint file comes from, not what linked to it.\n\n**What's here**\n1. A set of symbols. The pointer does not change shape over them, which is why at least one player wrote the page off.\n2. Click every symbol and let the sound guide you. The reward is `hello.txt`.\n3. The file is a hint that names a numbered site and a nickname.\n\n**Leads to:** `hello.txt`, and through it the nickname form.\n\n**Where players get stuck**: The address. Two spellings were posted: `ujalus1mjpjj2gaexwi2.ettdi` and `ujalus1mipjj2gaexwi2.ettid`, differing in one letter and in the ending. The second has a mistyped ending, since the game's sites end in `.ettdi`; which middle letter is right has to be settled in play.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "ujalus1mjpjj2gaexwi2.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The nickname form",
+   "summary": "A form that wants a nickname and an IP address before it gives anything up.",
+   "body": "**How you get here:** A link reached through `wtf.txt`. Copy the address with its capitals; the player who posted it had mistyped it several times before it loaded.\n\n**What's here**\n1. Two fields: a nickname to change to, and an IP.\n2. The nickname is the one named in the hint that speaks of site 59; players give it as `tired`.\n3. The IP is your own, as written in `link.txt`. One player recalls that file as an early find from the hidden-file scan on the red-room password page.\n4. With both entered you receive `HappyToKnowYou.txt`.\n\n**Leads to:** `HappyToKnowYou.txt`, then the Sisyphean grid.\n\n**Where players get stuck**: Arriving without `link.txt`, or with the address in the wrong case.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)",
+   "address": "PoJpwZttOQ3tDsVTISzH.ettdi"
+  },
+  {
+   "kind": "FILE",
+   "region": "",
+   "category": "Secret",
+   "title": "HappyToKnowYou.txt",
+   "summary": "A text file with cryptic directions for a page you saw at the very start.",
+   "body": "**How you get here:** Fill in the nickname form correctly.\n\n**What's here**\n1. Directions for the Sisyphean grid on the Sleepy Wiki, written as a riddle about a bend, a figure and two corners.\n2. A picture drawn in text characters that only fits when the viewer window is wide enough.\n3. A scrambled row of letters. A player unscrambled it into a four-word phrase about a destination; nobody found a use for it.\n\n**Leads to:** The Sisyphean grid, and after it `can i tell you.txt`.\n\n**Where players get stuck**: The grid reference in the riddle. See the Sisyphean grid page for how posters read it.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)"
+  },
+  {
+   "kind": "FILE",
+   "region": "",
+   "category": "Secret",
+   "title": "can i tell you.txt",
+   "summary": "A text file that sends you back to a password page from Chapter I.",
+   "body": "**How you get here:** It follows the Sisyphean grid on the side trail.\n\n**What's here**\n1. A riddle about a site with a password. The site meant is the page where you typed the key that unlocked the red-room stream.\n2. Go back there. Something on that page responds to the pointer, and the pictures that show up can be clicked.\n3. The player who solved it says the digits in the password give the order. That is unverified: the room key posted by players has no digits in it, so the password meant may be a different one.\n\n**Leads to:** A hint toward the place where information dies. It does not hand over that address.\n\n**Where players get stuck**: Looking for a new site. Everything happens on the old password page. The puzzle page has the stepped hints.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The place where information dies",
+   "summary": "The destination the optional trail has been hinting at since Chapter II.",
+   "body": "**How you get here:** A text file gives the first and last parts of the address and leaves out the middle. The player who got in recognised the name in their own browser history. Since version 1.0.3 a second, easier route is said to exist, with no details given.\n\n**What's here**\n1. Four inputs that must all be right.\n2. One of them is a code you get on the universal filter page by loading it with `perfp://` in place of its usual scheme. The other three are covered on the puzzle page.\n3. Success gives a file telling you to buy a domain. Buying one gives a further file. Nobody has reported what that last file is for.\n4. A shop item about listening to a container is tied to this address by one post; see The container shop.\n\n**Leads to:** The domain purchase, then an end nobody has documented.\n\n**Where players get stuck**: The address. Two spellings exist: `t00v050b00olg00lu0j.ettdi` from the player who reached it in play, and `t00v050b00oplg00lu0j.ettdi` from a player who was reading the game's files. They differ by a single letter and neither poster commented on the other. A forum account that seems to belong to the studio says every answer about this place is inside the game.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764140059198/)",
+   "address": "t00v050b00olg00lu0j.ettdi"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The container shop",
+   "summary": "A late shop where one purchase is reported to unlock a hidden achievement.",
+   "body": "**How you get here:** Not recorded from play. The only address in circulation comes from a post built on reading the game's files, so it is not printed here.\n\n**What's here**\n1. An item whose name is about hearing a container. The file-reading player says buying it awards the hidden achievement T A R T A R U S, but had not bought it.\n2. Headphones. A different player bought those and reports an amusing exchange.\n\n**Leads to:** Nothing known beyond the achievement.\n\n**Where players get stuck**: Price. The same thread lists small items at 12 to 18 YIQ, and free YIQ is limited, so decide what you want before spending anywhere.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The dream shop",
+   "summary": "A shop page that players believe arrived with version 1.0.3.",
+   "body": "**How you get here:** Not recorded. One player mentions it as new after the September patch.\n\n**What's here**\n1. A shop. What it sells is not described.\n2. Loading it with `perfp://` in place of its usual scheme changes the address bar and blurs the page. The player who tried this did not find out what to do next.\n\n**Leads to:** Unsolved. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "Chapter II",
+   "category": "Secret",
+   "title": "The perfect protocol page",
+   "summary": "A poem and four letter buttons that play tricks on your in-game desktop.",
+   "body": "**How you get here:** Talk to the contact players call Ameli or Amelia after you have seen the red-room stream, and ask her for the perfect protocol. Her chat address is not given in any source.\n\n**What's here**\n1. A poem, then buttons for the letters I, C, A and T.\n2. Each button does something odd to the in-game computer. Certain combinations make the screen flash colours.\n3. It is the one known page whose address starts with `perfp://`.\n\n**Leads to:** Nothing directly. The scheme itself is the useful part: it is the key to the universal filter page.\n\n**Where players get stuck**: Hunting for a button sequence. A player passing on a developer's remark says the page is a tribute to the first game and nothing more. That is second-hand.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The universal filter page",
+   "summary": "A puzzle page that stumped players until they changed something outside the page itself.",
+   "body": "**How you get here:** Not recorded. A text file mentions it, and players call it the great filter or the universal filter.\n\n**What's here**\n1. A page with no obvious way to interact.\n2. A hint elsewhere says to let the perfect protocol guide you. Retype the page's address with `perfp://` at the front in place of `https://` or `http://`.\n3. The reloaded page shows a code. It is one of the four inputs at the place where information dies.\n\n**Leads to:** The place where information dies.\n\n**Where players get stuck**: Looking for something to click. The answer is in the address bar. Rainbow padlocks are a related oddity: reloading such a page with `perfp://` removes the padlock, and which pages get one seems to vary between playthroughs.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Dead end",
+   "title": "The \"TV is broken\" page",
+   "summary": "A spinning television that half the game's files seem to point at. Unsolved.",
+   "body": "**How you get here:** Many routes. One player counted about five. One is `secret.txt` on the meat eaters FTP, which carries the link and a two-word nudge to keep digging.\n\n**What's here**\n1. A rotating television and a line saying it is broken.\n2. Clicking it, patching it with Payload and feeding the address to a decoder have all been tried without result.\n\n**Leads to:** Unsolved. Nobody has got anything out of it.\n\n**Where players get stuck**: Assuming you missed something. Everyone is stuck here. Nothing more is known yet.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "SITE",
+   "region": "",
+   "category": "Secret",
+   "title": "The moving chair and the binary files",
+   "summary": "A page with a chair that moves, and a list of numbered files that keeps growing. Unsolved.",
+   "body": "**How you get here:** One player says it starts from an FTP server called guess, which gives a site with a black-hole theme, which has a hidden file. The post is brief and it is not clear which step yields this address.\n\n**What's here**\n1. A chair that moves and can be clicked.\n2. The same player later posted a second address for this find, `wcompllsdesdsbuof6wg.ettdi`. There a list of numbered entries ends in one called \"10 The End\".\n3. Reopen \"10 The End\" after reading the rest and two more entries with binary in their names appear. Repeat and the list keeps growing until it runs over the download button.\n4. Entry 10 talks about the great filter.\n\n**Leads to:** Unsolved. The growing list may be a bug or a puzzle; the players could not tell.\n\n**Where players get stuck**: Working out how the two addresses relate. The thread does not say whether the chair leads to the list or they are one page seen at different times.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "vxg9kxvteoljg0wgs7yr.ettdi"
+  },
+  {
+   "kind": "FILE",
+   "region": "",
+   "category": "Dead end",
+   "title": "The coloured code image",
+   "summary": "A picture that looks like a colour barcode and has resisted every scanner. Unsolved.",
+   "body": "**How you get here:** Not recorded. The players who discuss it do not say which site or file shows it.\n\n**What's here**\n1. A block of coloured squares that resembles a QR code or a JAB code.\n2. It does not scan. One player points out that it uses more colours than the JAB format allows, so it may not hold data at all.\n\n**Leads to:** Unsolved. Nothing more is known yet.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "FTP",
+   "region": "",
+   "category": "Optional",
+   "title": "The meat eaters FTP",
+   "summary": "An FTP server that one chat contact is looking for.",
+   "body": "**How you get here:** Not recorded. The player who found it does not give the address or the login.\n\n**What's here**\n1. `secret.txt`, which links to the \"TV is broken\" page.\n2. A chat contact has been searching for this server. Send them its address and they pay 12 YIQ.\n3. Separately, another player got a 12 YIQ code from the contact at `30.0.9.291` after visiting FTP `33.0.90.11`, and suspects such chats only respond once certain events have happened. This may be the same server and the same reward. The login for that address has only been published from the game's files and is not given here.\n\n**Leads to:** The \"TV is broken\" page, and 12 YIQ.\n\n**Where players get stuck**: Messaging the contact before visiting the server.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "FTP",
+   "region": "",
+   "category": "Secret",
+   "title": "The trailer FTP",
+   "summary": "An FTP address that players first read off the official trailer.",
+   "body": "**How you get here:** One player recalls reaching it through the hate-group site's FTP server. Another only knew it from the trailer and asked how to find it in play.\n\n**What's here**\n1. Not described by anyone.\n\n**Leads to:** Nothing known. Nothing more is known yet.\n\n**Where players get stuck**: Typing in addresses from the trailer. A player who tried the trailer's site addresses got errors, so some of what the trailer shows may not be reachable that way.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "ftp://178.173.242.105/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Patching a red-padlock site",
+   "summary": "The cyberhooligan page looks finished, but its padlock says otherwise.",
+   "body": "**Where:** cyberhooligan, `http://nhpuqgtyaeygtcut4pjh.ettdi/`, the first entry under the Sleepy Wiki's strange/unsorted links.\n\n**Nudge:** look at the padlock colour in the address bar, and think about what you downloaded from the wiki's advert.\n\n**Hint:** red means Payload works here. Fetch the page in Payload and look for an option about things that were removed.\n\n**Answer:** paste the address into Payload, press GET, tick `showDeletedElements`, press PATCH and reload the site. A link now sits at the top of the page. It opens an FTP dump at `ftp://39.49.17.18/` full of chat logs whose names start with `DBC_`. A second player says the 2nd and 7th logs there are the ones that matter; the walkthrough uses `DBC_2020_05_13`.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)",
+   "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "The storefront's internal map",
+   "summary": "A one-page shop front hides several pages you are not meant to see.",
+   "body": "**Where:** `redrumDt7DopbGrB5vca.ettdi`, a site the game presents as selling keys to a red-room stream. The link is inside the chat log `DBC_2020_05_13` on `ftp://39.49.17.18/`.\n\n**Nudge:** the padlock is red again.\n\n**Hint:** Payload offers a different option on this site, one about the site's own structure.\n\n**Answer:** fetch the address in Payload, tick `showInternalMap`, PATCH, reload. The page becomes a list of six internal pages. Two are needed:\n- `/server.html` gives the FTP address `14.93.27.58`, the next step of the chain.\n- `/redirect_after_purchase.html` gives the page where a room key is typed in. Come back for it once you hold the key.\n\n`/Tiger.html` is on the list too. It shows a hash that nobody has turned into anything: see Dead ends.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/)",
+   "address": "redrumDt7DopbGrB5vca.ettdi",
+   "warning": "Passes through a site the game presents as a pay-per-view red room. Nothing graphic is described here."
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "\"Define 'You'?\" prompt",
+   "summary": "A purple box with five empty lines appears and seems to want a precise answer.",
+   "body": "**Where:** it pops up the first time you reach the storefront's server in Chapter I.\n\n**Nudge:** players searched for five correct answers and did not find any.\n\n**Hint:** it may not be checking what you write.\n\n**Answer:** according to the one player who answered the question, typing anything at all moved them on. They were not sure whether the text is used for something later, and no one has followed up. If you care about that possibility, write down what you entered.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764139987199/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "Rafflesia locks on the FTP chain",
+   "summary": "Two servers in a row refuse you until Rafflesia is satisfied.",
+   "body": "**Where:** FTP `14.93.27.58` (from the storefront's `/server.html`) and then FTP `103.44.31.50`.\n\n**Nudge:** you already did this once, before Chapter I began.\n\n**Hint:** both are opened with Rafflesia, and the way from the first to the second is a chat log a few folders down.\n\n**Answer**\n1. Paste `14.93.27.58` into Rafflesia, press Start and solve it. The walkthrough likens this one to the tutorial lock.\n2. Inside, open `New Folder`, then `DBC_lstmonth_backup`, then `DBC_2020_08_13.txt`. It contains the address `103.44.31.50`.\n3. Run Rafflesia on `103.44.31.50`. This lock is described as touchier than the earlier ones but fair.\n4. Download `DBC_2020_08_13` from that second server. It holds the room key.\n\nNo source describes how the Rafflesia puzzle itself works, so the solving is left to you.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Story path",
+   "title": "The room key",
+   "summary": "You hold a key but the shop only sells them; the door is somewhere else.",
+   "body": "**Where:** the password page `AI4DCbl14RLBgtvgzf2B.ettdi` (one poster writes the same address in lower case, `ai4dcbl14rlbgtvgzf2b.ettdi`).\n\n**Nudge:** where does the shop send a customer once they have paid?\n\n**Hint:** the storefront's internal map has a page for exactly that. The key itself is in the chat log you took from `103.44.31.50`.\n\n**Answer:** on the patched storefront open `/redirect_after_purchase.html` and follow its link to the password page. In `DBC_2020_08_13` one user sends another a room key. Paste it in:\n\n`$]HK*hM}qv`\n\nTwo unrelated players give this same string. No source describes what follows; the walkthrough picks up again at the start of Chapter II.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207879244/)",
+   "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+   "warning": "Passes through a site the game presents as a pay-per-view red room. Nothing graphic is described here."
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The hidden click on the shadow page",
+   "summary": "A page with one line of text and apparently nothing to press.",
+   "body": "**Where:** `https://00q0zbcgz5fqjsukmbpa.ettdi/`, the LET THE SHADOW FALL ON YOU page. You reach it from the new link Chapter II opens with: press I FEEL LUCKY until this page comes up. Most other results are dead sites.\n\n**Nudge:** the page has a spot that can be clicked. It is not marked.\n\n**Hint:** sweep the pointer slowly and watch for it turning into a hand. If it never does, reload and try again.\n\n**Answer:** the two accounts **disagree on where the spot is**. The walkthrough says to click repeatedly in the top left corner until the page changes. A later player got nothing there; after many reloads the pointer changed just below the words, and clicking that worked. Try below the text first, then the top left, reloading between attempts. Success is a new page with a dropdown asking what you want.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/568178748713607971/)",
+   "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Click every phrase",
+   "summary": "A wall of text where one sentence keeps coming back.",
+   "body": "**Where:** the page behind the dropdown on `https://00q0zbcgz5fqjsukmbpa.ettdi/`.\n\n**Nudge:** the dropdown offers a phrase you have just been staring at.\n\n**Hint:** choose it, then treat the repeated sentence in the wall of text as a set of buttons.\n\n**Answer:** pick LET THE SHADOW FALL ON YOU in the dropdown. On the page that loads, click each and every occurrence of that sentence. When the last one is done a link opens in a **new tab**. Paste that link into Rafflesia to get a username and password, and log in. The server has a `.dialogs` folder with the chapter's chat logs.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "The ciphertext in the chat log",
+   "summary": "A chat log you have already mined for links has one more thing in it.",
+   "body": "**Where:** `DBC_2020_06_23.txt` in the `.dialogs` folder.\n\n**Nudge:** scroll past the conversation.\n\n**Hint:** the last lines are not chat. One of your programs exists for strings like that.\n\n**Answer:** copy the block of text at the very bottom of `DBC_2020_06_23.txt` and paste it into the Decryptor. The output is a link. Open it, press Confirm, follow the link that appears and press Next. You are now at the shadow-web paywall: see the Restore Purchase puzzle.\n\nThe same log's third link is the other half of the chapter: a red-padlock message site. Patch it with Payload (tick the boxes offered), reload and click the blue bottle. That leads to FTP `30.0.9.291` (Rafflesia may be needed). In the folder `ruk esoteric`, the file `the shadow internet` gives a chat address, `13.30.31.19`. Talk to that contact and keep the transaction hash and tx id they give you.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter II",
+   "category": "Story path",
+   "title": "Restore Purchase at the shadow-web paywall",
+   "summary": "The shadow web costs far more YIQ than you will ever have.",
+   "body": "**Where:** the paywall page reached from the decrypted link. It asks for 600 YIQ.\n\n**Nudge:** you are not meant to pay. Someone else already did.\n\n**Hint:** press **Restore Purchase** rather than paying. It wants proof of an earlier payment, and a chat contact gave you exactly that. The last field is a password you have met before.\n\n**Answer**\n1. Press Restore Purchase.\n2. Enter the hash and the tx id from the chat with `13.30.31.19`.\n3. Enter that contact's IP: `13.30.31.19`.\n4. Enter the password.\n\n**The password is not stated in any source, only hinted,** so this guide cannot print it. The hints, from several players:\n- The way the password boxes are laid out is itself a clue to its shape.\n- It stands out in some of the larger text files on FTP `30.0.9.291`.\n- It has turned up twice in this chapter already, you have clicked on it, and the chapter's opening is the place to look.\n- One player found that boxes turned white when a guessed letter was right, and worked it out letter by letter. Another did the same.\n\nA second route is mentioned by one player: files named `transaction.txt`, found through the browser's hidden-file scan on an ordinary site, carry the purchase details as well.\n\nDo not close the tab halfway. One player did and met a wallet error, though they recovered and later called it their own mistake.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter III",
+   "category": "Story path",
+   "title": "Waiting on SHDWseeker",
+   "summary": "The last stretch of the game is gated by a program that works at its own pace.",
+   "body": "**Where:** SHDWseeker, running on your desktop in Chapter III.\n\n**Nudge:** nothing is wrong. It is meant to take a while.\n\n**Hint:** leave it open, answer it whenever it calls for you, and read the label on each address it returns.\n\n**Answer:** keep it running until it returns the find labelled `sdw_butterfly`, at `cosmos://v5jqz0b8ld.shadow/`. Open that page and give it a few seconds to finish loading. The last link on it goes to the final site, `https://xzzzzzzzzzz0zzzz0zz0.ettdi/`. There, I'VE BEEN THERE and then CONFIRM end the game.\n\nBefore you confirm, decide whether you want the MIND pills: two of the three known endings need them. That branch uses a different find, `ttt_shift`.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)",
+   "address": "cosmos://v5jqz0b8ld.shadow/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter III",
+   "category": "Optional",
+   "title": "MIND: three conditions",
+   "summary": "The pill site shows three steps and will not say plainly what they are.",
+   "body": "**Where:** MIND, `http://mind2735qt5zpmgw8wly.ettdi/`, one of two links in the last sentence at the foot of the Sleepy Wiki. Red padlock.\n\n**Nudge:** the three steps are three things you do elsewhere in the game, in story order. The site is only keeping score.\n\n**Hint:** the first is something you watch late in Chapter I. The second is about getting somewhere Chapter II ends. The third is simply returning. Start the order early so the site begins counting.\n\n**Answer**\n1. **Chapter I:** open MIND, click \"I need clarity.\" and then \"Purchase a Dose.\" A three-step graphic appears: one step completes and the second keeps loading. Leave it.\n2. A developer-side poster spells the riddle out: watch the red-room stream, reach the shadow web, come back.\n3. **Chapter III:** run SHDWseeker until it returns `ttt_shift`. On that page type your player name, spelled as you entered it when the game began (the walkthrough author thinks it must match exactly).\n4. Go back to MIND. \"Purchase a Dose.\", then \"I need clarity.\": all three steps fill and a success message appears. Press Proceed, then **Request a Dose**. A pill bottle appears on your desktop.\n\n**If a step will not move:** the walkthrough suggests patching MIND with Payload using the option \"Requesting doze\". Its author does not know whether that is required.\n\n**Disagreement:** one player says the pills need a second playthrough. The developer-side poster says they do not, and that a third step refusing to complete with SHDWseeker installed is a bug worth reporting.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+   "warning": "Involves a site the game presents as selling pills, with drug and self-harm imagery used as a story prop."
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter II",
+   "category": "Optional",
+   "title": "Charity chat timing",
+   "summary": "One contact will fund a purchase for you, but only if you have left them alone until now.",
+   "body": "**Where:** the charity site in the Sleepy Wiki's Charity section. Our own playthrough notes title it \"Save Bronny!!!\"; posters write both Bonny and Bronny. It lists a chat contact.\n\n**Nudge:** if you have not messaged this contact yet, good. Do not, until the story has moved on.\n\n**Hint:** the conversation is different later in the game, and the late version includes a reply about money.\n\n**Answer:** leave the contact completely alone through Chapter I. Sources **differ on when it becomes safe**: one says once Chapter II has begun, another says after you are into the shadow web. Waiting for the later of the two costs nothing. Then open the chat, sit through what they say, and of the four replies choose the one about giving YiQun. They send a token; redeem it in the wallet with `yiqun:` typed in front and no space. It is just enough for Scavenger 2.0. You do not need to donate anything.\n\nIf you already spoke to them early, the chat only reports that the connection is terminated, and players in that position started a new game.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "Chapter I",
+   "category": "Optional",
+   "title": "The \"Only wait.\" gate",
+   "summary": "A gate, a countdown, and no instructions beyond the title.",
+   "body": "**Where:** \"Only wait.\", `https://ao5ihrwkogzl5blcptbc.ettdi/`, under Net Art on the Sleepy Wiki.\n\n**Nudge:** the title is the instruction.\n\n**Hint:** the timer starts the first time you open the link and does not start over when you come back, so open it early.\n\n**Answer:** visit once and let real time pass. Our own playthrough notes record a picture of a medieval-style gate with a countdown, and the gate standing open on a later visit. One player mentions a stage that lasts twelve hours. **What the open gate gives you is not recorded anywhere**, so this page can only tell you how to get it open.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207779483/)",
+   "address": "https://ao5ihrwkogzl5blcptbc.ettdi/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "",
+   "category": "Secret",
+   "title": "The perfp:// trick",
+   "summary": "Some pages react when you change the very front of their address.",
+   "body": "**Where:** any page showing a rainbow padlock, and one puzzle page that players call the great filter or universal filter.\n\n**Nudge:** a hint in the game tells you to be guided by the perfect protocol. That is a protocol in the address-bar sense.\n\n**Hint:** addresses start with `https://`. One page in the game is known to start with something else.\n\n**Answer:** in the address bar replace `https://` (or `http://`) with `perfp://` and load the page.\n- On a rainbow-padlock page this reloads it and the rainbow padlock goes away. Nothing else has been seen to change.\n- On the filter page it produces a code. The player who found this in play says the code is needed later on the side trail. Write down what your game shows.\n\nWhich pages carry a rainbow padlock seems to vary between playthroughs, and the padlock can vanish on a plain reload. One player saw the charity site turn rainbow after donating to it. After patch 1.0.3 a \"dream shop\" page is said to respond to `perfp://` as well, with no known use. Players suspect other prefixes do things on other pages; one reports that swapping in `shadow` also reloads a page. None of that has led anywhere yet.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "",
+   "category": "Optional",
+   "title": "The four-digit code",
+   "summary": "A page of hidden text wants four digits, and more than one answer works.",
+   "body": "**Where:** `hf9f7rypdefvj2nijmn7.ettdi`, which players describe as the site with lots of hidden text.\n\n**Nudge:** you have the right digits. The question is the order.\n\n**Hint:** the digits are 0, 2, 4 and 9. Different orders are different answers, each with its own reward.\n\n**Answer:** try the orderings of 0, 2, 4, 9. Players quote the code as both `2409` and `0249`, and nobody lists which order gives what, so work through all 24. About five are said to work. Between them they give:\n- `wtf.txt`, which is the file the side trail continues from;\n- the page called VOID;\n- a site the game presents as belonging to a hate group.\n\nFrom `wtf.txt` the trail goes to a form at `PoJpwZttOQ3tDsVTISzH.ettdi` that asks for a nickname and an IP. The nickname comes from a hint about \"site59\" (posters also write \"tsite59\") found on the shadow web; the IP is the one in your `link.txt`, an early file from scanning the room-key page. By players' accounts that is how `hello.txt` is dealt with and `HappyToKnowYou.txt` obtained, and the second file points at the checkbox grid.\n\nSources are fragmentary here: several steps rest on one player's memory.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "hf9f7rypdefvj2nijmn7.ettdi",
+   "warning": "This trail passes a site the game presents as a hate group's, and one it presents as selling a suicide method. Only the steps are given."
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "",
+   "category": "Secret",
+   "title": "The checkbox grid",
+   "summary": "A grid of tick boxes on a wiki-linked site, and a text file with directions that read like a riddle.",
+   "body": "**Where:** the site the Sleepy Wiki lists as \"sisyphean lab...\", `https://iamie4i1cheguso1jj3s.ettdi/`: a grid of roughly 16 by 16 checkboxes. Ticking every box only reveals the site's name. The real instructions are in `HappyToKnowYou.txt`.\n\n**Nudge:** the file gives a starting square and a direction, then two corners.\n\n**Hint:** read letters as rows and numbers as columns. You are filling one column downwards, not the whole grid. A wrong move clears everything.\n\n**Answer:** the posted coordinates **conflict**, so both are given.\n- **Start square:** the file's wording was first read as B-10. The player who later solved it says B-10 is a red herring and the column to fill is 8: start at **B-8** (second row from the top, middle of the grid) and tick only that column on the way down. Their final note gives it as rows B to N in column 8.\n- **Corners:** the file names the top left corner and then the bottom right. One player found bottom right wiped the grid; another pressed top left and then **bottom left**, and that held. The solver's final sequence agrees with bottom left: `A.1`, then `O.1`.\n- **Last move:** a box \"around\" `K.15`, which the solver could not reproduce exactly afterwards.\n\nSo the best-supported sequence is: column 8 from B to N, then A.1, then O.1, then near K.15. Expect to experiment on the last step. Solving it yields the next file, `can i tell you.txt`.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)",
+   "address": "https://iamie4i1cheguso1jj3s.ettdi/"
+  },
+  {
+   "kind": "PUZZLE",
+   "region": "",
+   "category": "Secret",
+   "title": "Pictures on the key page",
+   "summary": "The page where you typed the room key has a second puzzle that only a late text file points to.",
+   "body": "**Where:** the Chapter I room-key page, `AI4DCbl14RLBgtvgzf2B.ettdi`. The pointer to it is `can i tell you.txt`, the reward from the checkbox grid.\n\n**Nudge:** a bar on the page responds to something you are doing without noticing.\n\n**Hint:** move the mouse around the page. Pictures come into view. Count them, then look again at the password.\n\n**Answer:** as the solver describes it, the pictures can be clicked, and the digits in the password tell you which pictures to click and in what order.\n\n**A gap to be honest about:** the room key as two players posted it contains no digits. The solver does not say which password they mean, and nobody else has written this step up. It may be a different password from the file, or a detail lost in the retelling. This step is unverified.\n\nAfter it, players went looking for the page they call the place where information dies. Two spellings of its address are posted, one letter apart: `t00v050b00olg00lu0j.ettdi` (from a player who found it in play) and `t00v050b00oplg00lu0j.ettdi`. The first is one character short of the usual twenty, so the second may be the right one; neither is confirmed here.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+   "warning": "Passes through a site the game presents as a pay-per-view red room. Nothing graphic is described here."
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "ReduxOS Professional",
+   "summary": "The pretend operating system the whole game is played inside.",
+   "body": "**What it is:** the laptop's operating system, and the only screen you ever see. Every tool in this guide is a program running on it. The studio describes it as a rebuilt version of the first game's ReduxOS: windows can be resized, the look is new, some old programs return and new ones join them.\n\n**How to use it**\n1. Programs open from icons on the desktop. Rafflesia is there from the start; Payload gets an icon once you download it.\n2. Some programs come preinstalled, others have to be found on the game's internet. The store page says this much and no more; no source lists which is which.\n3. Story items can land on the desktop too: the MIND pill bottle shows up there (one player describes it sitting along the bottom of the screen).\n\n**Where you get it:** it is the game.\n\n**Where players get stuck:** mostly at launch rather than inside the OS. A red block or a black screen on start has a workaround: see Troubleshooting. No source documents keyboard shortcuts or a settings panel for the sequel, so none are listed here.\n\n### Sources\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [nightcatstudios.com](https://nightcatstudios.com/projects/pdw-eternal-nightmare)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "ETTDI browser",
+   "summary": "The in-game browser: sites, FTP servers, padlocks and the hidden-file scan.",
+   "body": "**What it is:** your window onto the game's internet. Ordinary sites end in `.ettdi`; FTP servers open in it as file lists; late in the game it also opens shadow-web addresses.\n\n**How to use it**\n1. Paste an address into the bar. Links inside downloaded text files are the main way forward, so copy them with care.\n2. **Watch the padlock.** A red one means Payload can change the page. A rainbow one is rarer and odd: see the Padlock colours tip.\n3. **Hidden files.** On some pages the browser announces that it has found hidden files and offers a scan. Accept it: the scan hands you downloads you cannot get any other way.\n4. Some links open in a new tab. Check your tabs after a puzzle seems to do nothing.\n5. FTP folders can be nested, and folder names starting with a dot (such as `.dialogs`) are easy to overlook.\n\n**Where you get it:** every source uses it from the first step, so it appears to be preinstalled. Nobody says so outright.\n\n**Where players get stuck**\n- The pointer normally changes over anything clickable, but at least one side page has a clickable spot with no change of pointer. If a page looks dead, click around.\n- Posters write the same address with different capitalisation, which suggests case may not matter. Our own playthrough notes keep the mixed case, and that is the form used in this guide.\n- One player had the game close without an error whenever a story event shut the browser by force, from a second playthrough on. Starting the game again cleared it each time.\n- Patch 1.0.3 says the browser now handles more kinds of site; the notes do not name them.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "Payload",
+   "summary": "A patching tool that rewrites pages marked with a red padlock.",
+   "body": "**What it is:** a small program that fetches a site, shows a list of switches for it, and applies the ones you tick. It is how you see removed content, a site's own page list, and extra buttons.\n\n**How to use it**\n1. Copy the address of a page that shows a red padlock.\n2. Paste it into Payload and press **GET**. A set of checkboxes appears; the set differs from site to site.\n3. Tick what you want, press **PATCH**, then reload the page in the browser.\n4. Options named in sources: `showDeletedElements` (cyberhooligan), `showInternalMap` (the Chapter I storefront), and one labelled \"Requesting doze\" on the MIND site. A Chapter II message site offers further boxes that the guide author simply ticked in full.\n\n**Where you get it:** from an advert on the Ettdi Sleepy Wiki in Chapter I. Our own playthrough notes list it as \"GET YOUR PAYLOAD\" at `http://payl0ad22f040388f1bx.ettdi/`; the one public walkthrough describes the banner as reading CONTROL YOUR INTERNET, with a DOWNLOAD NOW! button behind it. After that the icon is on the desktop.\n\n**Where players get stuck**\n- Not noticing the advert at all: it is not in the wiki's link list.\n- Patching and then forgetting to reload.\n- Trying it once and putting it away. Any red padlock is worth a try.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "Rafflesia",
+   "summary": "The lock-breaker for servers and sites that ask for a login.",
+   "body": "**What it is:** the program that gets you past a login. You give it an address, it gives you a puzzle, and solving the puzzle opens the server or returns a username and password.\n\n**How to use it**\n1. Paste the server's address (an FTP IP, or a site link in Chapter II) into Rafflesia.\n2. Press **Start** and solve what it shows you.\n3. The tutorial teaches the puzzle. The first Chapter I lock is said to play much like it; the next is described as fiddlier but still fair.\n\n**Where you get it:** on the desktop from the beginning.\n\n**Where players get stuck:** no public source explains the puzzle's rules, so this guide cannot either. All that is written down is that later locks are harder than the tutorial one. If you are stuck on the mechanics, replaying the tutorial is the only sourced advice.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "Decryptor",
+   "summary": "Turns an encrypted string into readable text, usually an address.",
+   "body": "**What it is:** a paste-in, read-out decoding tool. Players often spell it \"decrypter\". The store page's promise that scrambled text can be decoded refers to it.\n\n**How to use it**\n1. Copy the scrambled string from the file or page.\n2. Paste it into the Decryptor and read the result. On the story path the result is a link.\n\n**Where you get it:** not stated anywhere. The walkthrough simply starts using it in Chapter II.\n\n**What no source explains:** whether it has modes, and if so which strings need which. The only cipher name that appears is \"RSA 4.0\", for one string tied to an achievement. Treat anything beyond \"paste and read\" as unknown.\n\n**Where players get stuck**\n- Feeding it hashes. Two long strings in the game look like hashes (one on the storefront's page list is a Tiger hash by its length and label; another is the length of SHA-512). They do not decode, and players who tried outside tools got nothing either. See Dead ends.\n- Missing the string in the first place: the Chapter II one sits at the very end of a chat log you have already read for its links.\n\n### Sources\n- [nightcatstudios.com](https://nightcatstudios.com/projects/pdw-eternal-nightmare)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "S_Talk",
+   "summary": "The chat client for talking to contacts whose addresses you find.",
+   "body": "**What it is:** a messaging program. Contacts are reached by address: our own playthrough notes show one written as `chat://` plus an IP, and public posts give bare IPs.\n\n**How to use it**\n1. Find a chat address in a text file or at the foot of a site.\n2. Open it in S_Talk. The contact talks; you answer by picking from a short list of replies.\n3. Read what they send: story contacts hand over codes, hashes or tokens in the conversation itself.\n\n**Where you get it:** not stated in any source.\n\n**Where players get stuck**\n- **Timing.** Some contacts say different things depending on how far you are, and at least one closes for good once spoken to: a player who chatted early later got only \"connection terminated\". See the tip on timing before you message everyone you find.\n- One player's impression is that several contacts only respond properly after certain events, so a silent or unhelpful chat may be worth another try later.\n- On the Chapter II story chat the walkthrough author believes any replies work.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Optional",
+   "title": "Notes",
+   "summary": "The built-in notepad for keeping addresses and codes.",
+   "body": "**What it is:** a notepad inside the fake OS.\n\n**How to use it:** since version 1.0.2 you can edit a note after writing it and select any stretch of text in it. One player called that change a big help, which says something about how it was before.\n\n**Where you get it:** it appears to be preinstalled; the patch notes treat it as part of the OS.\n\n**Where players get stuck:** around launch, and in the demo, several players could not type into Notes or save a note at the very start. The 1.0.2 notes mention fixes to the app. If it still fails for you, keep notes outside the game: see the Keep notes tip.\n\n### Sources\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/eventcomments/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Optional",
+   "title": "YIQ wallet",
+   "summary": "Holds the game's currency and redeems tokens that contacts give you.",
+   "body": "**What it is:** the wallet for the game's money. Players write the currency as YIQ, yiqun or YiQun; our own playthrough notes spell it Yiquen. Paywalls on sites are charged against it.\n\n**How to use it**\n1. When a contact gives you a token, the wallet will reject it if you paste the token by itself.\n2. Type `yiqun:` first and put the token straight after it with no space, in the shape `yiqun:xxxxxxxx-xxxx-xxxx`.\n3. The balance then goes up and the paywall can be paid.\n\n**Where you get it:** not stated. No source names the program's file or where its icon comes from.\n\n**Where players get stuck**\n- \"Invalid\" on a token: almost always the missing `yiqun:` in front.\n- Assuming a paywall must be paid. The big Chapter II wall is passed without spending anything; one player adds that the wallet only has to exist for that to work, not hold a balance.\n- Expecting to earn real sums. See the Money pages for what is and is not affordable.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/583929927904204055/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Optional",
+   "title": "Scavenger 2.0",
+   "summary": "A paid program on the side path whose purpose nobody has written down.",
+   "body": "**What it is:** a program sold for YIQ. **No source says what it does.** Players talk about how to pay for it and what they went looking for afterwards, never about its function, its price, or the address of the page that sells it.\n\n**How to use it:** unknown. One player who bought it then went hunting for a set of \"number\" sites; another owned it and still felt stuck with only a few text files. That is all that is recorded.\n\n**Where you get it:** from its sales page, which several in-game links point to. The money comes from the charity site's chat contact, who gives exactly enough if you first speak to them at the right time. See the puzzle on charity chat timing.\n\n**Where players get stuck:** talking to the charity contact too early. On that save the chat is then closed, and players who did so restarted the game to get the program.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "PROGRAM",
+   "region": "",
+   "category": "Story path",
+   "title": "SHDWseeker",
+   "summary": "The Chapter III program that slowly finds shadow-web addresses for you.",
+   "body": "**What it is:** a background searcher. Players also call it Shadow Searcher or ShadowSeeker. Over time it turns up addresses on the shadow web, which use the `cosmos://` scheme and end in `.shadow`.\n\n**How to use it**\n1. Download it, launch it and leave it running. You can keep browsing while it works.\n2. Now and then it stops and asks for you: solve the short puzzle it shows and it carries on.\n3. Each find comes with a label. Two matter in the walkthrough: `ttt_shift` (needed for the MIND branch) and `sdw_butterfly` (the way to the final site).\n4. It eventually reports that it has found everything.\n\n**Where you get it:** in Chapter III, after the shadow-web paywall. No source gives the page it is downloaded from. One bug report mentions the wiki being updated for it, which hints at the Sleepy Wiki, but that is not confirmed.\n\n**Where players get stuck**\n- Impatience. The finds arrive in their own time; there is no sourced way to hurry them.\n- Ignoring its prompts, which pauses the search.\n- A developer-side poster says that having it installed is what the MIND site counts as reaching the shadow web.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "Endings",
+   "category": "Endings",
+   "title": "Endings overview",
+   "summary": "Three endings are known, all decided on the final site; whether a fourth exists is unknown.",
+   "body": "**What decides it:** only two things: whether the MIND pill bottle is on your desktop when you confirm on the final site, and, if it is, your answer to the pill prompt.\n\n1. **Into the Void**: no pills.\n2. **Escape**: pills, take the pill.\n3. **Sisyphean Labour**: pills, refuse the pill.\n\n**Order to play:** the author of the public walkthroughs suggests Escape first. The main path is identical for all three, so one careful run with the MIND branch done sets up either pill ending.\n\n**A fourth ending?** Unknown. The walkthrough's author notes that more than one route reaches the same ending, and players kept digging at a long side trail hoping for another, but no public source reports a fourth.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "Endings",
+   "category": "Endings",
+   "title": "Ending: Into the Void",
+   "summary": "The ending players call the normal one, reached without the MIND pills.",
+   "body": "**How to get it:** play the main path to the final site (https://xzzzzzzzzzz0zzzz0zz0.ettdi/) without completing the MIND branch. Click I’VE BEEN THERE, then CONFIRM.\n\n**Note:** players also call it the Void ending. It is not the same thing as the separate \"VOID\" site some of them found on a side trail.\n\n**Result:** no public source describes the ending scene.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395440195/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "Endings",
+   "category": "Endings",
+   "title": "Ending: Escape",
+   "summary": "The pill ending in which you accept the dose.",
+   "body": "**How to get it:** finish the MIND branch so the pill bottle is on your desktop (start the purchase in Chapter I, give your name at ttt_shift in Chapter III, return to MIND and request the dose). On the final site click I’VE BEEN THERE, then CONFIRM, then \"Take the pill.\"\n\n**Result:** no public source describes the ending scene.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "Endings",
+   "category": "Endings",
+   "title": "Ending: Sisyphean Labour",
+   "summary": "The pill ending in which you turn the dose down.",
+   "body": "**How to get it:** exactly as for Escape, up to the last prompt: with the pill bottle on your desktop, click I’VE BEEN THERE, then CONFIRM, then \"Don’t take the pill.\"\n\n**Note:** a player who reached it confirms no extra puzzle is involved, only the refusal, and that an achievement unlocked with it.\n\n**Result:** no public source describes the ending scene.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439928/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)",
+   "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed."
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Your first hour",
+   "summary": "How the opening fits together and the one early step that is easy to skip.",
+   "body": "- **Landing page first.** The game opens on `https://t1zijg15xdtcbdytjjdy.ettdi/`. Scroll all the way down and take the link at the bottom. The walkthrough warns that skipping it leaves some later links inactive.\n- **The hub** is the Ettdi Sleepy Wiki, `https://ubolq9nqhgujo2sb8jcl.ettdi`. Its list is sorted into sections (forums, music and graphics, net art, games, charity, strange links), and not everything clickable is in the list: an advert on the page is where Payload comes from.\n- **Get Payload, then test it** on every red padlock you meet.\n- **The story's first thread** is cyberhooligan, under the strange/unsorted links.\n- **Read every text file.** Chat logs named `DBC_` plus a date carry most of the addresses in the game, both site links and bare IPs.\n- **Leave the charity contact alone** for now. See the timing tip.\n- **Open \"Only wait.\" once**, early, so its countdown is running while you do everything else.\n- **Start the MIND order** in Chapter I, as the walkthrough does, if you want every ending open to you later.\n- The tutorial teaches the Rafflesia lock. Nothing else about the tutorial is written down in any source.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030340090105/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Padlock colours",
+   "summary": "What the padlock in the browser's address bar is telling you.",
+   "body": "- **Red:** the page can be patched. Paste its address into Payload, GET, tick, PATCH, reload. This is how the story moves on at least three sites.\n- **Rainbow:** uncommon, and not the same pages for every player. Loading the page again with `perfp://` at the front, in place of `https://`, reloads it and clears the padlock. On one puzzle page the same swap gives a code. See the perfp:// trick.\n- **Anything else:** no source attaches a meaning to other colours.\n\nA rainbow padlock can vanish on a normal reload, so if you see one and want to test it, do so before refreshing.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Address schemes",
+   "summary": "The different prefixes an address can start with, and which program each belongs to.",
+   "body": "| Prefix | What it is | Opens in |\n|---|---|---|\n| `https://`, `http://` | ordinary `.ettdi` sites | ETTDI |\n| `ftp://` | file servers, written as an IP | ETTDI; locked ones need Rafflesia first |\n| `chat://` | a contact; often given as a bare IP | S_Talk |\n| `cosmos://` | shadow-web sites ending in `.shadow`, from Chapter III | the browser |\n| `perfp://` | not a place but a trick: retype a page's prefix as this | the browser |\n\n- A bare IP in a text file could be an FTP server or a chat contact. If one program refuses it, try the other.\n- In-game IPs do not have to be valid real-world ones (one story server is `30.0.9.291`), so do not \"correct\" them.\n- Our own playthrough notes write the hub's sites with a mix of `http://` and `https://`. Copy whichever the game shows.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Keep notes",
+   "summary": "What is worth writing down as you play, and where.",
+   "body": "The game expects you to keep track of things yourself. Worth recording:\n\n- every address and IP, with the file or page it came from;\n- anything a chat contact gives you (hashes, ids, tokens), at once, since some chats cannot be reopened;\n- the exact name you typed when the game began;\n- what you typed into any odd prompt;\n- codes shown by pages, including the one from the perfp:// trick.\n\nThe in-game Notes program is the natural place, and since 1.0.2 its notes can be edited and partly selected. Downloaded files stay available too, and players reread them constantly: a log you used for one link often holds something else further down.\n\nAddresses are twenty characters of mixed letters and digits. A single wrong character sends you nowhere, and at least one player lost time to a miscopied link. Copy and paste; do not retype.\n\n### Sources\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Your player name matters later",
+   "summary": "The name you enter in the opening is asked for again much later.",
+   "body": "At the very start the game asks for a name. It is not decoration.\n\n- In Chapter III a shadow-web page (the SHDWseeker find `ttt_shift`) asks for your name as part of the MIND branch. The walkthrough author believes it has to match your original entry exactly.\n\nPractical advice: pick something simple, and write it down with its capitalisation and spacing.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Tips",
+   "title": "Things that depend on timing",
+   "summary": "Chats and pages that behave differently depending on when you first touch them in a save.",
+   "body": "Some things are fixed for a save by when you first did them.\n\n- **The charity contact.** Message them in Chapter I and the chat is spent. Wait until Chapter II is under way (one source) or until you are into the shadow web (another) and they offer a YIQ token instead. Players who spoke early restarted.\n- **Chat contacts generally.** One player's reading is that several contacts only answer usefully after particular events. A 12 YIQ token is reported from one contact after the player had visited FTP `33.0.90.11`; another player got 12 YIQ for passing a contact the address of an FTP they had been looking for. These may be one and the same reward.\n- **A contact called Ameli (also written Amelia)** can be asked for the \"perfect protocol\" once you have seen the end of Chapter I, per one player.\n- **\"Only wait.\"** Its countdown starts on your first visit and keeps going. One stage is twelve hours.\n- **The landing page's bottom link.** Skip it and some later links stay dead.\n- **MIND.** It is started in Chapter I and cannot be finished before Chapter III.\n- **Rainbow padlocks** come and go; test them when you see them.\n- **Restore Purchase.** Finish it in one sitting without closing the tab.\n\nNo source says whether any of this resets other than by starting a new game.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Lore",
+   "title": "The premise",
+   "summary": "Where you are, why you only have a laptop, and what the goal is.",
+   "body": "You are unconscious. The studio's pitch is that the main character is in a coma, caught somewhere between the real world and the digital one, and the only thing within reach is a laptop running an unfamiliar operating system, ReduxOS Professional. The way out is the way down: back into the Deep Internet, through its sites, file servers and the people on them, until you find how to end the nightmare and wake.\n\nThe place you are stuck in has a name the studio uses in its release announcement: the Silent House. The same announcement says how you bring things to an end is your choice, which fits the three endings players have found.\n\nThe studio labels the game a desktop-style exploration adventure with horror, and warns of violence, drugs, and obscene and discriminatory language. Much of that is delivered as fake websites. This guide names those neutrally and gives only the steps.\n\nHow the story itself unfolds between the puzzle steps (the Chapter I stream, what the shadow web reveals, what each ending shows) is not written down in any source used here.\n\n### Sources\n- [nightcatstudios.com](https://nightcatstudios.com/projects/pdw-eternal-nightmare)\n- [nightcatstudios.com](https://nightcatstudios.com/newsroom)\n- [store.steampowered.com](https://store.steampowered.com/api/appdetails?appids=3756870&l=english)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Lore",
+   "title": "Link to the first game",
+   "summary": "How Eternal Nightmare follows on from Project DeepWeb (2020).",
+   "body": "Eternal Nightmare is a direct sequel. The studio says its story picks up immediately after what happened in Project DeepWeb, released in 2020, with a hero who is suffering because of those events.\n\nWhat carries over, as far as sources show:\n- **The setting and tools.** ReduxOS is back in a Professional edition. The studio says some of the old programs return next to new ones, with the familiar way of playing reworked; it does not list which.\n- **The perfect protocol.** A developer-side poster says its lore comes from the first game. In the sequel one page of letter buttons is, by a second-hand report, simply a homage to it, while the `perfp://` prefix has a real use.\n- **RichWeb**, a forum behind a large YIQ fee, is, by our notes, the same idea as in the first game.\n\nWhat is different: the sequel is laid out as a tutorial and three chapters, where the first game used lettered levels, and players have found three endings so far.\n\nThe first game has its own guide, Silent Path.\n\n### Sources\n- [nightcatstudios.com](https://nightcatstudios.com/newsroom)\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764140059198/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Money",
+   "title": "YIQ: what costs what",
+   "summary": "The paywalls players have run into and which of them you can ignore.",
+   "body": "YIQ (also written yiqun or YiQun) is the game's currency. Known prices:\n\n| What | Price | Do you need to pay? |\n|---|---|---|\n| Shadow web entry (Chapter II) | 600 | No. Restore Purchase gets you in for nothing |\n| Scavenger 2.0 | not stated | Optional. The charity contact's token covers it exactly |\n| RichWeb forum fee | 2,000 | Nobody has |\n| Extras on the Chapter I storefront | 100 | Optional; an achievement's description refers to it |\n| A pill sold on the hate-group trail | 18 | No: it only shows a thank-you page |\n| Headphones on a shop site | not stated | Optional; the buyer got a joke scene |\n\nThe main story needs **no** YIQ at all.\n\nTokens are redeemed in the wallet as `yiqun:` plus the token, no space.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)",
+   "warning": "Mentions, without detail, a site the game presents as a hate group's."
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Money",
+   "title": "Free YIQ from play",
+   "summary": "The ways players have actually been given YIQ without cheating.",
+   "body": "Only a few sources of income are reported, each small.\n\n1. **The charity contact.** First spoken to late enough (see the timing puzzle), they hand over a token that is just enough for Scavenger 2.0. The amount is not stated. Two players agree on this.\n2. **12 YIQ from a chat contact.** One player received a 12 YIQ token after visiting FTP `33.0.90.11` and then messaging a contact. Another reports 12 YIQ for giving a contact the address of an FTP server he was searching for. These read like the same reward described twice, but that is not confirmed.\n3. **Mining.** A mining site exists, found through a text file before the shadow web. One player timed it at about 80 real hours for a single YIQ. Treat it as scenery.\n\nThat is everything sourced from play. One player says mining is unnecessary because enough YIQ turns up in other places, but does not list them.\n\nThis guide leaves out redeem codes that were extracted from the game's files.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207905783/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207875937/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Money",
+   "title": "What nobody can afford",
+   "summary": "The prices that no known amount of legitimate income reaches.",
+   "body": "- **RichWeb's 2,000 YIQ fee.** No player reports paying it or seeing what is behind it.\n- **The 600 YIQ shadow-web price**, if paid honestly. Nobody has. Everyone goes through Restore Purchase.\n- **Buying everything.** Known free income is small: one token sized for a single program and a reward of 12, against prices of 18, 100, 600 and 2,000. A player who wanted to try every paywall concluded it would take more than one save.\n\nPlayers in the main puzzle thread asked why there are paywalls with no way to earn the money. No answer has been posted. Whether a legitimate route to the large sums exists is an **open question**; if you find one, it is new.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Versions",
+   "title": "Version history",
+   "summary": "What each released build changed, from launch to 1.0.3.",
+   "body": "| Version | Date | What changed |\n|---|---|---|\n| 1.0.0 | 17 August 2026 | Release on Steam and the Epic Games Store, in English |\n| 1.0.2 | 24 August 2026 | A softlock in the tutorial and one in Chapter 2 fixed. Notes can be edited and text in them selected freely. Small fixes to \"several websites\", not named. Some AI-generated assets removed |\n| 1.0.3 | 14 September 2026 | A Chapter 2 crash fixed. More unnamed website fixes. More AI-generated assets removed. ETTDI gains support for more kinds of site |\n\n- No notes for a 1.0.1 exist in the Steam news feed.\n- The release slipped twice: first announced for late 2025, then 14 July 2026, then 17 August.\n- A free demo covering the first act came out in June 2026. Its last patch notes (v0.5.23) fixed hidden files in ETTDI that could not be clicked and link hit areas on some sites.\n- A Ukrainian translation is promised with no date.\n\nThis guide was written against sources describing 1.0.0 to 1.0.3. Where a step depends on the version, the page says so.\n\n### Sources\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [nightcatstudios.com](https://nightcatstudios.com/newsroom)\n- [store.steampowered.com](https://store.steampowered.com/api/appdetails?appids=3756870&l=english)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Versions",
+   "title": "What players noticed after 1.0.3",
+   "summary": "Changes players spotted in 1.0.3 that the patch notes do not spell out.",
+   "body": "The 1.0.3 notes only say that several websites were fixed. Players filled in some of it:\n\n- **An achievement became obtainable.** \"So... which one is it?\" depends on a hidden file that the browser's scan would not find on one site at launch. After 1.0.3 a player reports the scan working there and found a way to reach the site in play.\n- **An easier route** to the side-trail page known as the place where information dies was added, according to the same player. They do not describe it.\n- **A new file** appeared on an old FTP server, `10.10.41.14`. The same player again.\n- **A \"dream shop\" page** is described by a second player as new in this patch. It reacts to the `perfp://` trick; nobody knows what for.\n\nThree of these four come from one person, so take them as likely, not certain. If a step in this guide does not behave as described, your version may be the reason.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [api.steampowered.com](https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=3756870&count=50&maxlength=0)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Troubleshooting",
+   "title": "Launch bugs and workarounds",
+   "summary": "Fixes players found for the game not starting properly or not accepting typing.",
+   "body": "- **Large red rectangle in the middle of the screen at start.** Press Alt+Enter twice, then restart the game. If that fails, press Alt+Enter once more and hit a few keys. Found by a player who had the problem on one of two machines.\n- **Black screen with only a cursor after New Game** (the main menu may be black as well). The player who reported it forced the game closed with Alt+F4 and launched it again, and it worked.\n- **Cannot type into username or password boxes on any login page.** No fix is known. The developer asked affected players to e-mail screenshots and details; the address is in the Steam thread and on the studio's site.\n- **Cannot type in Notes or save a note at the start.** Reported around launch and in the demo. 1.0.2 lists Notes fixes; update first.\n- **Game closes with no message when the browser reopens after a story event**, from a second playthrough on. Relaunching fixes it until the next such event. The developer asked for the log files `Player.log` and `Player-prev.log` from the game's folder under AppData\\LocalLow on Windows.\n- **Shadow-web restore interrupted.** A player who closed the tab mid-way saw a wallet error and thought the save was stuck. It was not: they got through on a later try.\n- **Softlocks in the tutorial and Chapter 2** were fixed in 1.0.2, and a Chapter 2 crash in 1.0.3. Update before assuming you are stuck.\n- A text link reading \"here\" on one late page does nothing for two players; one reported it to the developer as a possible bug.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817569256604752/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813110514331350/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764140159817/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Dead ends",
+   "title": "Things players agree lead nowhere",
+   "summary": "Strings, sites and purchases that several players tried and got nothing from.",
+   "body": "- **The hash strings.** The storefront's internal map lists `/Tiger.html`, which holds a string in the format of a Tiger/192 hash. A second, longer string elsewhere matches SHA-512. Neither works in the Decryptor. A player ran a standard wordlist against them outside the game with no result and concluded both are meant as dead ends.\n- **The mining site.** Around 80 real hours per YIQ by one player's timing.\n- **The 18 YIQ pill** on the site reached through the hate-group trail. Two players bought it. It forwards to a thank-you page with a television on it and nothing else.\n- **The VOID page's input box.** Finding the page gives an achievement, but players who tried many entries got nothing from the box. A player who looked the answer up outside of play says even the right entry only makes a line of text flash.\n- **The letter-buttons page** reached by asking a contact for the perfect protocol. Clicking letters does strange things to your in-game PC and flashes colours. A player relays that the developers called it a homage to the first game.\n- **Addresses seen in the official trailer.** Players typed them in and got errors at launch. At least one FTP shown there is said to be reachable in play by another route.\n- **From our own playthrough notes:** the forum 100chan is an endless captcha, and the forum DarkFace demands personal documents to sign up. Neither has been seen to go further.\n\n\"Dead end\" here means nobody has reported a result, not that the developers have ruled it out.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528764739481768129/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/528765047224218247/)",
+   "warning": "This trail passes a site the game presents as a hate group's, and one it presents as selling a suicide method. Only the steps are given."
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "Dead ends",
+   "title": "Unsolved pages",
+   "summary": "Unsolved: pages and trails that players are still stuck on, with nothing confirmed.",
+   "body": "**Everything on this page is unsolved.** It is listed so you know you are not missing a known answer.\n\n- **The \"TV is broken\" page.** A spinning television. Many files and at least five different routes point to it, one with a note telling you to dig deeper. Clicking, patching and other tools have done nothing.\n- **A coloured code image** that looks something like a JAB code. Scanning fails, and a player notes it uses more colours than that format allows.\n- **The numbered \"binary\" files page.** After reading the others, reopening the entry called \"10 The End\" adds two more files each time, until they overlap the download button. Possibly a bug.\n- **A page with a moving chair** that can be clicked.\n- **The end of the long side trail.** After the checkbox grid and the key-page pictures, the trail reaches the page called the place where information dies, and stalls there. A developer-side poster says every answer for it can be found within this game. What lies beyond is known only from a player reading the game's files, so it is not described here, and nobody has reported where the trail finally ends.\n- **A \"sleeping pills\" page** shown in the trailer and referred to by a chat message. No route to it in play has been posted.\n- **Morse code references** on one FTP server. A player wondered whether they connect to a poem found later; nothing confirmed.\n- **A fourth ending.** Three are known. Players have looked for another along the side trail; none is reported.\n- **What Scavenger 2.0 does**, and what the open \"Only wait.\" gate leads to.\n\n*Not yet cross-checked against a second source.*\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591813764140059198/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939340207930629/)"
+  },
+  {
+   "kind": "REFERENCE",
+   "region": "",
+   "category": "About this guide",
+   "title": "About this guide",
+   "summary": "What Waking Path covers, how sure it is, and what it deliberately leaves out.",
+   "body": "Waking Path is an unofficial companion written in its own words. It is not made or endorsed by NightCat Studios.\n\n**Coverage is thin, and you should know that.** When this was written there was no wiki and no full walkthrough for the game. What exists is our own first-hand notes on the opening hub, one player's forum write-up of a single path through all three chapters, and a long forum thread where players worked on puzzles together.\n\n**Known reasonably well:** one main path from the landing page to the final site; the three endings and what decides them; how to pass the shadow-web paywall without paying; how to fund Scavenger 2.0.\n\n**Not known:** what the tutorial contains; what happens in the story between the written-up steps; how the Rafflesia puzzle works; the Decryptor's modes; what Scavenger 2.0 is for; the requirements for more than half the achievements; where the long side trail ends; whether addresses and codes are identical in every save. Pages say \"not known\" in preference to guessing. Confidence marks tell you whether a fact has one source or more.\n\n**What is left out on purpose**\n- **Nothing here comes from the game's files.** Some players posted lists extracted from them (server logins, redeem codes, unlinked addresses). The studio's licence forbids taking the game apart, so the guide prints only what a player can reach and check in play.\n- **No cheat instructions.** A leftover developer chat with debug commands is known to exist. This guide does not explain how to open or use it.\n- **A real phone number.** One in-game site displays a genuine UK phone number, and two players say that texting it led to contact with the developers. That is outside the game. The number is not printed here, and contacting it is entirely your own decision.\n- **Disturbing material.** The game uses fake red-room, pill, hate-group and suicide-themed sites as props. They are named neutrally, flagged with a warning, and only the step you need is given.\n\nIf you are affected by the themes, stop playing and talk to someone you trust or a local helpline.\n\n### Sources\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/591817300395439246/)\n- [steamcommunity.com](https://steamcommunity.com/app/3756870/discussions/0/592939030339922058/)\n- [nightcatstudios.com](https://nightcatstudios.com/games-eula)",
+   "warning": "Mentions the game's disturbing themes in general terms."
+  }
+ ],
+ "graph": {
+  "nodes": [
+   {
+    "id": "landing",
+    "title": "The landing page",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://t1zijg15xdtcbdytjjdy.ettdi/",
+    "summary": "Where Chapter I begins.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "sleepy_wiki",
+    "title": "Ettdi Sleepy Wiki",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://ubolq9nqhgujo2sb8jcl.ettdi",
+    "summary": "A link directory and the hub of the opening chapter.",
+    "main": true,
+    "warning": "The directory also lists sites the game presents as extremist forums and suicide encouragement. None of them is needed for the main path.",
+    "dead": false
+   },
+   {
+    "id": "payload_page",
+    "title": "Payload download page",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "http://payl0ad22f040388f1bx.ettdi/",
+    "summary": "The advert page that gives you Payload.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "payload",
+    "title": "Payload",
+    "type": "PROGRAM",
+    "layer": "Chapter I",
+    "address": "",
+    "summary": "Patches red-padlock sites to expose hidden parts.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "cyberhooligan",
+    "title": "cyberhooligan",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "http://nhpuqgtyaeygtcut4pjh.ettdi/",
+    "summary": "A red-padlock site that hides its only useful link.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "dump_ftp",
+    "title": "hamangyaj_full_dump",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "ftp://39.49.17.18/",
+    "summary": "A dump of chat logs.",
+    "main": true,
+    "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+    "dead": false
+   },
+   {
+    "id": "dbc_2020_05_13",
+    "title": "DBC_2020_05_13",
+    "type": "FILE",
+    "layer": "Chapter I",
+    "address": "",
+    "summary": "The chat log that points at the storefront.",
+    "main": true,
+    "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+    "dead": false
+   },
+   {
+    "id": "redroom_store",
+    "title": "The red-room storefront",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "redrumDt7DopbGrB5vca.ettdi",
+    "summary": "A key shop for a stream; you need its hidden pages, not its goods.",
+    "main": true,
+    "warning": "The game presents this as a pay-per-view red-room storefront (violence as a story prop). Only the steps below are needed.",
+    "dead": false
+   },
+   {
+    "id": "rafflesia",
+    "title": "Rafflesia",
+    "type": "PROGRAM",
+    "layer": "Tutorial",
+    "address": "",
+    "summary": "Opens locked servers through a puzzle; on the desktop from the start.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "redroom_ftp_a",
+    "title": "Red-room server 14.93.27.58",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "14.93.27.58",
+    "summary": "The first locked server on the storefront trail.",
+    "main": true,
+    "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+    "dead": false
+   },
+   {
+    "id": "redroom_ftp_b",
+    "title": "Red-room server 103.44.31.50",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "103.44.31.50",
+    "summary": "The second locked server, with the log that holds the key.",
+    "main": true,
+    "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+    "dead": false
+   },
+   {
+    "id": "room_key_log",
+    "title": "DBC_2020_08_13 (room key)",
+    "type": "FILE",
+    "layer": "Chapter I",
+    "address": "",
+    "summary": "The chat log in which a room key changes hands.",
+    "main": true,
+    "warning": "Chat logs between fictional users; some discuss the red-room site. Only the link is needed.",
+    "dead": false
+   },
+   {
+    "id": "redroom_key_page",
+    "title": "The room-key page",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "AI4DCbl14RLBgtvgzf2B.ettdi",
+    "summary": "A single password box that closes Chapter I.",
+    "main": true,
+    "warning": "This page is the door to the red-room stream the game stages as a story event. Violence as a story prop.",
+    "dead": false
+   },
+   {
+    "id": "mind",
+    "title": "MIND",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "http://mind2735qt5zpmgw8wly.ettdi/",
+    "summary": "A pill seller whose order takes the whole game to fill.",
+    "main": false,
+    "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+    "dead": false
+   },
+   {
+    "id": "lucky_page",
+    "title": "The I FEEL LUCKY page",
+    "type": "SITE",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "A random-site button with one result that matters.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "shadow_fall",
+    "title": "LET THE SHADOW FALL ON YOU",
+    "type": "SITE",
+    "layer": "Chapter II",
+    "address": "https://00q0zbcgz5fqjsukmbpa.ettdi/",
+    "summary": "A near-empty page with a hidden way in.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "dialogs_server",
+    "title": "The .dialogs server",
+    "type": "FTP",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "A locked server holding the Chapter II chat logs.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "dbc_2020_06_23",
+    "title": "DBC_2020_06_23.txt",
+    "type": "FILE",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "A chat log you need twice.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "message_site",
+    "title": "The message site",
+    "type": "SITE",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "A page of posted messages with a red padlock.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "esoteric_ftp",
+    "title": "Server 30.0.9.291",
+    "type": "FTP",
+    "layer": "Chapter II",
+    "address": "30.0.9.291",
+    "summary": "A file server of odd reading, with a chat address in it.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "shadow_internet_file",
+    "title": "the shadow internet",
+    "type": "FILE",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "A text file that names a contact.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_talk",
+    "title": "S_Talk",
+    "type": "PROGRAM",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "The chat client for chat addresses and bare IPs.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "shadow_contact",
+    "title": "The contact at 13.30.31.19",
+    "type": "CHAT",
+    "layer": "Chapter II",
+    "address": "13.30.31.19",
+    "summary": "A chat contact, not a site: the source of the payment details.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "decryptor",
+    "title": "Decryptor",
+    "type": "PROGRAM",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "Turns pasted ciphertext into plain text.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "shadow_gate",
+    "title": "The shadow-web paywall",
+    "type": "SITE",
+    "layer": "Chapter II",
+    "address": "",
+    "summary": "The gate to the shadow web: 600 YIQ, or proof of an earlier payment.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "shdwseeker",
+    "title": "SHDWseeker",
+    "type": "PROGRAM",
+    "layer": "Chapter III",
+    "address": "",
+    "summary": "Runs in the background and turns up shadow-web addresses.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "ttt_shift",
+    "title": "ttt_shift",
+    "type": "SITE",
+    "layer": "Chapter III",
+    "address": "",
+    "summary": "A shadow site that wants your name.",
+    "main": false,
+    "warning": "A pill-selling site with drug and self-harm imagery as a story prop. Only the button presses below are needed.",
+    "dead": false
+   },
+   {
+    "id": "sdw_butterfly",
+    "title": "sdw_butterfly",
+    "type": "SITE",
+    "layer": "Chapter III",
+    "address": "cosmos://v5jqz0b8ld.shadow/",
+    "summary": "The shadow site with the door to the end.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "final_site",
+    "title": "The final site",
+    "type": "SITE",
+    "layer": "Chapter III",
+    "address": "https://xzzzzzzzzzz0zzzz0zz0.ettdi/",
+    "summary": "Where every known ending is decided.",
+    "main": true,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_100chan",
+    "title": "100chan",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://RkyP3hqslA1sBDMdBdUw.ettdi",
+    "summary": "An imageboard on the Sleepy Wiki that never lets you past its human check.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_darkface",
+    "title": "DarkFace",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://Kzl6UdmGeuRvT6yh9QUV.ettdi",
+    "summary": "A forum on the Sleepy Wiki whose sign-up form asks for far too much.",
+    "main": false,
+    "warning": "A forum that demands personal details and identity papers, used as a prop. Nothing is needed here; never type real details into the game.",
+    "dead": false
+   },
+   {
+    "id": "s_unkn0wn",
+    "title": "unkn0wn",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://HFMPv5gue1Dbct31WYAx.ettdi",
+    "summary": "An anonymous chat site on the Sleepy Wiki where one stranger has something odd to say.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_richweb",
+    "title": "RichWeb",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://richWebricHT256n8IAk.ettdi",
+    "summary": "The members-only network for the wealthy returns from the first game, entry fee and all.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_drknet_radio",
+    "title": "drknet.radio",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "http://14vnzmujmatxclnkz6nu.ettdi/",
+    "summary": "An internet radio station listed on the Sleepy Wiki.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_photos_ftp",
+    "title": "Photos FTP",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "ftp://99.13.254.204/",
+    "summary": "A photo server listed beside the radio on the Sleepy Wiki.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_only_wait",
+    "title": "Only wait.",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://ao5ihrwkogzl5blcptbc.ettdi/",
+    "summary": "A net-art page on the Sleepy Wiki with a gate and a clock.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_number_battle",
+    "title": "Number Battle",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://uaxsscvrzpcky3feajqf.ettdi/",
+    "summary": "A browser game listed on the Sleepy Wiki.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_minesweeper_ftp",
+    "title": "Minesweeper FTP",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "ftp://98.40.1.23/",
+    "summary": "An FTP server on the Sleepy Wiki that offers a game as a download.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_casino",
+    "title": "PLAY GRAND CASINO",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://to14kqrjdn1j4oeqfi9a.ettdi/",
+    "summary": "A casino listed among the Sleepy Wiki's games.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_save_bronny",
+    "title": "Save Bronny!!!",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "",
+    "summary": "A fundraising page on the Sleepy Wiki whose contact is worth far more if you leave them alone at first.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_rusty_pipes",
+    "title": "rusty pipes",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://sm30tvjmctynukgl8tiv.ettdi/",
+    "summary": "One of the unexplained links in the Sleepy Wiki's odds-and-ends list.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_ftp2",
+    "title": "ftp2",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "ftp://89.200.188.22/",
+    "summary": "An FTP server with a bare label in the Sleepy Wiki's odds-and-ends list.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_sisyphean_grid",
+    "title": "The Sisyphean grid",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://iamie4i1cheguso1jj3s.ettdi/",
+    "summary": "A page of tick boxes on the Sleepy Wiki that matters much later than it appears.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_loading",
+    "title": "Loading...",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "https://blkkv9znosp70nipia1p.ettdi/",
+    "summary": "A link in the Sleepy Wiki's odds-and-ends list that is named after a progress message.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_unnamed_ftp",
+    "title": "The unnamed FTP",
+    "type": "FTP",
+    "layer": "Chapter I",
+    "address": "ftp://100.40.1.230/",
+    "summary": "An FTP server on the Sleepy Wiki whose link is a row of punctuation.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_chat_192",
+    "title": "Chat contact 192.168.47.203",
+    "type": "CHAT",
+    "layer": "Chapter I",
+    "address": "chat://192.168.47.203",
+    "summary": "A chat address from the opening area with no description attached.",
+    "main": false,
+    "warning": "",
+    "dead": false
+   },
+   {
+    "id": "s_tiger",
+    "title": "Tiger.html",
+    "type": "SITE",
+    "layer": "Chapter I",
+    "address": "",
+    "summary": "A page on the red-room storefront's internal map that holds one long string.",
+    "main": false,
+    "warning": "Part of the red-room storefront, a violent prop site on the main path.",
+    "dead": true
+   }
+  ],
+  "edges": [
+   {
+    "from": "landing",
+    "to": "sleepy_wiki",
+    "via": "link at the foot of the page"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "payload_page",
+    "via": "advert in the middle of the page"
+   },
+   {
+    "from": "payload_page",
+    "to": "payload",
+    "via": "DOWNLOAD NOW!"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "cyberhooligan",
+    "via": "strange / unsorted list, first entry"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "mind",
+    "via": "link in the bottom sentence"
+   },
+   {
+    "from": "cyberhooligan",
+    "to": "dump_ftp",
+    "via": "Payload: showDeletedElements, link at the top"
+   },
+   {
+    "from": "dump_ftp",
+    "to": "dbc_2020_05_13",
+    "via": "download"
+   },
+   {
+    "from": "dbc_2020_05_13",
+    "to": "redroom_store",
+    "via": "link in the log"
+   },
+   {
+    "from": "redroom_store",
+    "to": "redroom_ftp_a",
+    "via": "Payload: showInternalMap, /server.html"
+   },
+   {
+    "from": "rafflesia",
+    "to": "redroom_ftp_a",
+    "via": "unlocks it"
+   },
+   {
+    "from": "redroom_ftp_a",
+    "to": "redroom_ftp_b",
+    "via": "New Folder > DBC_lstmonth_backup > DBC_2020_08_13.txt"
+   },
+   {
+    "from": "rafflesia",
+    "to": "redroom_ftp_b",
+    "via": "unlocks it"
+   },
+   {
+    "from": "redroom_ftp_b",
+    "to": "room_key_log",
+    "via": "download"
+   },
+   {
+    "from": "redroom_store",
+    "to": "redroom_key_page",
+    "via": "/redirect_after_purchase.html"
+   },
+   {
+    "from": "room_key_log",
+    "to": "redroom_key_page",
+    "via": "room key"
+   },
+   {
+    "from": "redroom_key_page",
+    "to": "lucky_page",
+    "via": "Chapter II begins with a new link (handover not described by sources)"
+   },
+   {
+    "from": "lucky_page",
+    "to": "shadow_fall",
+    "via": "press I FEEL LUCKY until it loads"
+   },
+   {
+    "from": "shadow_fall",
+    "to": "dialogs_server",
+    "via": "hidden click, dropdown, click every repeat of the phrase"
+   },
+   {
+    "from": "rafflesia",
+    "to": "dialogs_server",
+    "via": "gives the username and password"
+   },
+   {
+    "from": "dialogs_server",
+    "to": "dbc_2020_06_23",
+    "via": ".dialogs folder"
+   },
+   {
+    "from": "dbc_2020_06_23",
+    "to": "message_site",
+    "via": "third link"
+   },
+   {
+    "from": "message_site",
+    "to": "esoteric_ftp",
+    "via": "Payload patch, then the blue bottle"
+   },
+   {
+    "from": "esoteric_ftp",
+    "to": "shadow_internet_file",
+    "via": "ruk esoteric folder"
+   },
+   {
+    "from": "shadow_internet_file",
+    "to": "shadow_contact",
+    "via": "chat address in the file"
+   },
+   {
+    "from": "s_talk",
+    "to": "shadow_contact",
+    "via": "open the chat"
+   },
+   {
+    "from": "dbc_2020_06_23",
+    "to": "shadow_gate",
+    "via": "ciphertext at the bottom, Decryptor"
+   },
+   {
+    "from": "decryptor",
+    "to": "shadow_gate",
+    "via": "decrypts the address"
+   },
+   {
+    "from": "shadow_contact",
+    "to": "shadow_gate",
+    "via": "hash and tx id for Restore Purchase"
+   },
+   {
+    "from": "shadow_gate",
+    "to": "shdwseeker",
+    "via": "Chapter III: download it (no source says from which page)"
+   },
+   {
+    "from": "shdwseeker",
+    "to": "ttt_shift",
+    "via": "found after some running time"
+   },
+   {
+    "from": "shdwseeker",
+    "to": "sdw_butterfly",
+    "via": "found after a long run"
+   },
+   {
+    "from": "ttt_shift",
+    "to": "mind",
+    "via": "your player name completes the second step"
+   },
+   {
+    "from": "sdw_butterfly",
+    "to": "final_site",
+    "via": "last link on the page"
+   },
+   {
+    "from": "mind",
+    "to": "final_site",
+    "via": "pill bottle adds the take / don't take prompt"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_100chan",
+    "via": "Forums"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_darkface",
+    "via": "Forums"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_unkn0wn",
+    "via": "Forums"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_richweb",
+    "via": "Forums"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_drknet_radio",
+    "via": "Music & Graphics"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_photos_ftp",
+    "via": "Music & Graphics"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_only_wait",
+    "via": "Net Art"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_number_battle",
+    "via": "Games"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_minesweeper_ftp",
+    "via": "Games"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_casino",
+    "via": "Games"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_save_bronny",
+    "via": "Charity"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_rusty_pipes",
+    "via": "Strange / Unsorted Links"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_ftp2",
+    "via": "Strange / Unsorted Links"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_sisyphean_grid",
+    "via": "Strange / Unsorted Links"
+   },
+   {
+    "from": "s_sisyphean_grid",
+    "to": "redroom_key_page",
+    "via": "can i tell you.txt, the file that follows the grid on the side trail"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_loading",
+    "via": "Strange / Unsorted Links"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_unnamed_ftp",
+    "via": "Strange / Unsorted Links"
+   },
+   {
+    "from": "sleepy_wiki",
+    "to": "s_chat_192",
+    "via": "chat address filed with the wiki's links in our own playthrough notes"
+   },
+   {
+    "from": "redroom_store",
+    "to": "s_tiger",
+    "via": "one of the storefront's internal pages"
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "drop": [
+    "The second footer link",
+    "The pill shop",
+    "The sleeping-pills page",
+    "The questions page"
+  ],
+  "replace": [
+    [
+      "\\*\\*Leads to:\\*\\* The pill shop\\.",
+      "**Leads to:** a dead end."
+    ]
+  ],
+  "forbid": [
+    "child",
+    "underage",
+    "pedo",
+    "\\bCSAM\\b"
+  ]
+}
