@@ -5,7 +5,7 @@ the app and works offline: the main path in play order, every site, FTP server a
 with help that opens one step at a time, and a map of the game's fake internet that lights up as you go. AI is an
 optional extra on top, never a requirement. The app contains no game artwork.
 
-It covers the sequel only. The first game has its own guide, [Silent Path](https://github.com/frenchtoastbig7-ux/silent-path).
+It covers the sequel only. The first game has its own guide, [Silent Path](https://github.com/sovereign-edge/silent-path).
 
 The game is new and little has been written about it, so this guide is honest about its gaps: pages say when
 something is not known yet, and nothing in it was taken from the game's files.
