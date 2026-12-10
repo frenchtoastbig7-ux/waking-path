@@ -36,7 +36,7 @@ def build_graph(titles: set[str]) -> dict:
     files.sort(key=lambda p: p.name != "main.json")
     raw_edges = []
     for path in files:
-        data = json.loads(path.read_text())
+        data = json.loads(path.read_text(encoding="utf-8"))
         for n in data.get("nodes", []):
             nid = str(n.get("id", "")).strip()
             if not nid or nid in ids:
@@ -68,7 +68,7 @@ def main() -> None:
     version = int(sys.argv[1])
     entries, seen, dropped = [], set(), {"low": 0, "bad": 0, "duplicate": 0}
     for path in sys.argv[2:]:
-        for row in json.loads(Path(path).read_text()):
+        for row in json.loads(Path(path).read_text(encoding="utf-8")):
             kind, title = str(row.get("kind", "")), str(row.get("title", "")).strip()
             layer = str(row.get("layer", "")).strip()
             if kind not in KINDS or not title or layer not in LAYERS:
@@ -100,14 +100,14 @@ def main() -> None:
             entries.append(entry)
     graph = build_graph({e["title"] for e in entries})
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"version": version, "entries": entries, "graph": graph}, ensure_ascii=False, indent=1) + "\n")
+    OUT.write_text(json.dumps({"version": version, "entries": entries, "graph": graph}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     # The achievement table ships beside the pack, without its research fields. A rule naming a story step the pack
     # does not carry is kept, but proves nothing.
     table = ROOT / "content/research/achievements.json"
     if table.exists():
         story = {e["title"] for e in entries if e["kind"] == "STORY"}
         rules = []
-        for row in json.loads(table.read_text()):
+        for row in json.loads(table.read_text(encoding="utf-8")):
             if str(row.get("confidence", "medium")).lower() == "low":
                 continue
             rule = {"name": row["name"], "requirement": row.get("requirement", "")}
@@ -115,7 +115,7 @@ def main() -> None:
             if step in story:
                 rule["proves"] = {"mission": step}
             rules.append(rule)
-        (OUT.parent / "achievements.json").write_text(json.dumps(rules, ensure_ascii=False, indent=1) + "\n")
+        (OUT.parent / "achievements.json").write_text(json.dumps(rules, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"{len(rules)} achievements, {sum(1 for r in rules if 'proves' in r)} that prove progress")
     by_kind = {}
     for e in entries:

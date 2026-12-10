@@ -32,8 +32,8 @@ def rewrite(value, rules):
 
 
 def main() -> int:
-    pack = json.loads(SRC.read_text())
-    cfg = json.loads(RULES.read_text())
+    pack = json.loads(SRC.read_text(encoding="utf-8"))
+    cfg = json.loads(RULES.read_text(encoding="utf-8"))
     drop = set(cfg["drop"])
     rules = [(re.compile(p, re.I), r) for p, r in cfg["replace"]]
 
@@ -54,7 +54,7 @@ def main() -> int:
         return 1
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n")
+    OUT.write_text(json.dumps(pack, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{OUT.relative_to(ROOT)}: {len(pack['entries'])} pages, {len(pack['graph']['nodes'])} map nodes "
           f"(dropped {len(drop)} pages, {len(gone)} nodes)")
     return 0

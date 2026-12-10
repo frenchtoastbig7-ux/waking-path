@@ -27,6 +27,7 @@ data class SettingsSnapshot(
 /** Non-secret preferences, with a StateFlow so Compose screens recompose on change. */
 class Settings(context: Context, private val secrets: SecretStore) {
     private val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
+    private val lock = Any()
     private val _state = MutableStateFlow(snapshot())
     val state: StateFlow<SettingsSnapshot> = _state
     val current: SettingsSnapshot get() = _state.value
@@ -37,30 +38,31 @@ class Settings(context: Context, private val secrets: SecretStore) {
     fun setWebSearch(on: Boolean) = edit { putBoolean(K_WEB, on) }
     fun setSpoilerFree(on: Boolean) = edit { putBoolean(K_SPOILER, on) }
     fun setActivePlaythrough(id: Long) = edit { putLong(K_PLAY, id) }
-    fun setRegionAnchor(region: String, x: Float, y: Float) = edit {
-        putString(K_ANCHORS, (current.regionAnchors + (region to (x to y))).entries.joinToString(";") { "${it.key}=${it.value.first},${it.value.second}" })
+    fun setRegionAnchor(region: String, x: Float, y: Float) = edit { state ->
+        putString(K_ANCHORS, (state.regionAnchors + (region to (x to y))).entries.joinToString(";") { "${it.key}=${it.value.first},${it.value.second}" })
     }
     fun setPackVersion(version: Int) = edit { putInt(K_PACK, version) }
-    fun bumpMapVersion() = edit { putInt(K_MAP, current.mapVersion + 1) }
+    fun bumpMapVersion() = edit { state -> putInt(K_MAP, state.mapVersion + 1) }
 
-    fun setApiKey(key: String) {
+    fun setApiKey(key: String) = synchronized(lock) {
         secrets.putApiKey(key)
-        refresh()
+        refreshLocked()
     }
 
-    fun clearApiKey() {
+    fun clearApiKey() = synchronized(lock) {
         secrets.clearApiKey()
-        refresh()
+        refreshLocked()
     }
 
     fun apiKey(): String? = secrets.apiKey()
 
-    private fun edit(block: android.content.SharedPreferences.Editor.() -> Unit) {
-        prefs.edit().apply(block).apply()
-        refresh()
+    private fun edit(block: android.content.SharedPreferences.Editor.(SettingsSnapshot) -> Unit) = synchronized(lock) {
+        val currentState = _state.value
+        prefs.edit().apply { block(currentState) }.apply()
+        refreshLocked()
     }
 
-    private fun refresh() {
+    private fun refreshLocked() {
         _state.value = snapshot()
     }
 
